@@ -8,7 +8,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Horizontal bars showing counts by research subfield, with the corpus total in the title."
+    }
   },
   "fig:subfield_distribution": {
     "figure_id": "figure_001",
@@ -19,7 +21,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Pie chart of the share of corpus papers by research subfield."
+    }
   },
   "fig:growth_curve": {
     "figure_id": "figure_002",
@@ -30,7 +34,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Annual publication counts as bars and cumulative counts as a line over time."
+    }
   },
   "fig:subfield_timeline": {
     "figure_id": "figure_003",
@@ -41,7 +47,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Stacked publication counts by year, with a series for each subfield."
+    }
   },
   "fig:citation_network": {
     "figure_id": "figure_004",
@@ -52,7 +60,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Papers as nodes and citations as directed edges, with node colors identifying communities."
+    }
   },
   "fig:degree_distribution": {
     "figure_id": "figure_005",
@@ -63,7 +73,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Histogram of citation network in-degrees, with lines marking the mean and median."
+    }
   },
   "fig:hypothesis_dashboard": {
     "figure_id": "figure_006",
@@ -74,7 +86,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Evidence score dashboard for the configured hypotheses."
+    }
   },
   "fig:word_cloud": {
     "figure_id": "figure_007",
@@ -85,7 +99,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Terms from the topic model sized by their weights."
+    }
   },
   "fig:topic_term_bars": {
     "figure_id": "figure_008",
@@ -96,7 +112,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "A panel of horizontal bars per topic, with lengths encoding term weights."
+    }
   },
   "fig:pca_embeddings": {
     "figure_id": "figure_009",
@@ -107,7 +125,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Scatter plot of documents projected into two principal components and grouped by subfield."
+    }
   },
   "fig:term_heatmap": {
     "figure_id": "figure_010",
@@ -118,7 +138,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Grid of terms and research subfields with color encoding the mean TF-IDF weight."
+    }
   },
   "fig:dendrogram": {
     "figure_id": "figure_011",
@@ -129,7 +151,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Branching tree of subfield centroids with merge heights indicating dissimilarity."
+    }
   },
   "fig:cooccurrence_matrix": {
     "figure_id": "figure_012",
@@ -140,7 +164,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Symmetric grid with color encoding how often pairs of terms appear together."
+    }
   },
   "fig:citation_distribution": {
     "figure_id": "figure_013",
@@ -151,7 +177,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Histogram of citation counts across corpus papers, with the Gini coefficient annotated."
+    }
   },
   "fig:top_venues": {
     "figure_id": "figure_014",
@@ -162,7 +190,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Horizontal bars ranking venues by the number of corpus papers."
+    }
   },
   "fig:author_productivity": {
     "figure_id": "figure_015",
@@ -173,7 +203,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Horizontal bars ranking authors by their corpus publication count."
+    }
   },
   "fig:entity_bar_chart": {
     "figure_id": "figure_016",
@@ -184,7 +216,9 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Horizontal bars ranking named entities by occurrence in corpus text."
+    }
   },
   "fig:similarity_heatmap": {
     "figure_id": "figure_017",
@@ -195,6 +229,8 @@
     "width": "0.8\\textwidth",
     "placement": "h",
     "generated_by": "04_generate_figures.py",
-    "metadata": {}
+    "metadata": {
+      "alt_text": "Horizontal bars ranking document pairs by cosine similarity."
+    }
   }
 }
