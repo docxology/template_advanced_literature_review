@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.10.1" />
+  <meta name="generator" content="pandoc 3.14" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="author" content="Daniel Ari Friedman" />
   <meta name="description" content="Synthetic Fixture Exemplar with Source-Aware Retrieval and Optional LLM Analysis" />
@@ -14,7 +14,10 @@ Exoplanet Atmospheres</title>
     */
     html {
       color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
       background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
     }
     body {
       margin: 0 auto;
@@ -37,30 +40,11 @@ Exoplanet Atmospheres</title>
         font-size: 1.8em;
       }
     }
-    @media print {
-      html {
-        background-color: white;
-      }
-      body {
-        background-color: transparent;
-        color: black;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }
     p {
       margin: 1em 0;
     }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
+    a, a:visited {
+      color: inherit;
     }
     img {
       max-width: 100%;
@@ -89,8 +73,11 @@ Exoplanet Atmospheres</title>
     blockquote {
       margin: 1em 0 1em 1.7em;
       padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
       color: #606060;
+      color: light-dark(#606060, #b6b6b6);
     }
     code {
       white-space: pre-wrap;
@@ -114,7 +101,7 @@ Exoplanet Atmospheres</title>
     }
     hr {
       border: none;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       height: 1px;
       margin: 1em 0;
     }
@@ -131,11 +118,11 @@ Exoplanet Atmospheres</title>
     }
     tbody {
       margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
     }
     th {
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       padding: 0.25em 0.5em 0.25em 0.5em;
     }
     td {
@@ -158,6 +145,12 @@ Exoplanet Atmospheres</title>
       text-decoration: none;
     }
     span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
     div.columns{display: flex; gap: 1.5em;}
     div.column{flex: auto;}
     @media screen {
@@ -258,12 +251,104 @@ Exoplanet Atmospheres</title>
     }
     div.csl-indent {
       margin-left: 2em;
+    }@media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
     }  </style>
   <script data-template-mathjax-config>
 window.MathJax = window.MathJax || {};
 window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
   fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
   dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
 });
 window.normalizeTemplateMathJaxAria = function () {
   document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
@@ -275,14 +360,46 @@ window.normalizeTemplateMathJaxAria = function () {
 };
 window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
   ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
     window.MathJax.startup.defaultReady();
-    window.MathJax.startup.promise.then(window.normalizeTemplateMathJaxAria);
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
   }
 });
 </script>
 <script defer=""
-  src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js"
-  type="text/javascript" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
 
 <link data-template-favicon rel="icon" href="favicon.ico">
 
@@ -313,6 +430,55 @@ window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
 .theorem-box.definition { border-left-style: dashed; }
 .theorem-box > p:first-child { margin-top: 0; }
 .theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 100%; width: 100%; }
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -330,7 +496,16 @@ body {
   padding: 20px;
   background-color: #f8f8f8;
   color: #1a1a1a;
-  overflow-x: visible;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
 }
 
 .skip-link {
@@ -388,6 +563,8 @@ code {
   padding: 2px 4px;
   border-radius: 3px;
   font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 pre {
@@ -395,13 +572,72 @@ pre {
   color: #ecf0f1;
   padding: 15px;
   border-radius: 5px;
-  overflow-x: auto;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
 table {
   border-collapse: collapse;
   width: 100%;
   margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 100%;
+  width: 100%;
 }
 
 figure {
@@ -418,6 +654,15 @@ th, td {
 th {
   background-color: #1f6f8b;
   color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 img {
@@ -479,11 +724,18 @@ a:focus-visible {
   font-size: 1.1em;
 }
 
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
 mjx-container[display="true"] {
   display: block;
   max-width: 100%;
   overflow-x: auto;
-  overflow-y: hidden;
   padding-bottom: 0.25rem;
 }
 
@@ -500,6 +752,49 @@ mjx-container[display="true"] {
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
 .figure-caption {
   font-style: italic;
   color: #4b5563;
@@ -507,7 +802,14 @@ mjx-container[display="true"] {
   text-align: center;
 }
 
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 </style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -849,6 +1151,7 @@ class="toc-section-number">23</span> References</a></li>
 </ul>
 </nav>
 <main id="main-content" tabindex="-1">
+
 <h1 data-number="1" id="abstract"><span
 class="header-section-number">1</span> Abstract</h1>
 <p>We specify a reproducible advanced literature-review workflow for
@@ -887,7 +1190,9 @@ source-backed review.</p>
 pipeline, systematic-review reporting, multi-phase search, LLM
 filtering, James Webb Space Telescope, atmospheric composition, transit
 spectroscopy, bibliometrics, cross-validation</p>
+
 <hr />
+
 <h1 data-number="2" id="introduction"><span
 class="header-section-number">2</span> Introduction</h1>
 <p>Rapidly changing fields require literature reviews that preserve the
@@ -941,7 +1246,9 @@ even when all deterministic gates pass.</p>
 artifact listed in the manifest and be traceable to the relevant method
 stage. Missing, stale, or misclassified evidence is a release finding,
 not a value to be filled by hand.</p>
+
 <hr />
+
 <h1 data-number="3" id="methods-overview"><span
 class="header-section-number">3</span> Methods Overview</h1>
 <p>The project is an eleven-stage, file-system-backed pipeline.
@@ -1005,14 +1312,16 @@ timestamp-free serializers are used where the pipeline supports exact
 replay.</p>
 <h2 data-number="3.3" id="configuration-surface"><span
 class="header-section-number">3.3</span> Configuration surface</h2>
-<p><code>manuscript/config.yaml</code> owns search terms, engines, phase
-boundaries, filters, sampling seeds, full-text policy, embedding
+<p><code>docs/manuscript/config.yaml</code> owns search terms, engines,
+phase boundaries, filters, sampling seeds, full-text policy, embedding
 settings, knowledge-graph settings, hypotheses, and subfield taxonomy.
 <code>domain_profile.yaml</code> owns package and gate expectations;
 <code>experiment_plan.yaml</code> records the review design;
 <code>data/claim_ledger.yaml</code> records the provenance tier and
 fixture/synthetic status of manuscript-facing claims.</p>
+
 <hr />
+
 <h1 data-number="4" id="retrieval-and-de-duplication"><span
 class="header-section-number">4</span> Retrieval and De-duplication</h1>
 <p>Retrieval dispatches the configured query across 4 independent
@@ -1062,7 +1371,7 @@ URL constant, a pure <code>_parse_*</code> parser function, and a
 error handling. All functions accept an injectable <code>base_url</code>
 parameter for hermetic testing with <code>pytest-httpserver</code> — no
 engine hardcodes its URL inside the function body.</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <colgroup>
 <col style="width: 25%" />
 <col style="width: 25%" />
@@ -1133,7 +1442,7 @@ engine hardcodes its URL inside the function body.</p>
 <td>Keyless</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Every new search writes
 <code>output/data/retrieval_report.json</code>, a timestamp-free report
 that records each attempted, skipped, or failed source with fetched,
@@ -1168,7 +1477,9 @@ composition). Keywords are matched case-insensitively; an empty keyword
 list is treated as no filter to avoid silently wiping the corpus. A year
 filter then excludes papers published before the configured start year
 (2010).</p>
+
 <hr />
+
 <h1 data-number="5" id="full-text-language-and-embeddings"><span
 class="header-section-number">5</span> Full Text, Language, and
 Embeddings</h1>
@@ -1231,7 +1542,9 @@ two visualizations: a PCA two-dimensional projection ((Figure pca
 embeddings)) that maps the topical geography of the literature, and a
 hierarchical clustering dendrogram ((Figure dendrogram)) that reveals
 the similarity structure of the document collection.</p>
+
 <hr />
+
 <h1 data-number="6" id="bibliometric-and-temporal-analysis"><span
 class="header-section-number">6</span> Bibliometric and Temporal
 Analysis</h1>
@@ -1245,11 +1558,9 @@ of 63.3% and a doubling time of 1.4 years. The peak publication year is
 <h2 data-number="6.1" id="growth-metrics"><span
 class="header-section-number">6.1</span> Growth Metrics</h2>
 <p>The compound annual growth rate (CAGR) is computed as:</p>
-<p><span class="math display">\[
-\text{CAGR} =
+<p><span class="math display">\[\text{CAGR} =
 \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(\text{year
-span})} - 1
-\]</span></p>
+span})} - 1\]</span></p>
 <p>where <span class="math inline">\(N_{\text{start}}\)</span> is the
 publication count in the first year (2010) and <span
 class="math inline">\(N_{\text{end}}\)</span> is the count in the last
@@ -1294,7 +1605,9 @@ class="citation" data-cites="page2021prisma">(<a
 href="#ref-page2021prisma" role="doc-biblioref"><span
 class="nocase">Page et al.</span> 2021</a>)</span>, with every figure
 and statistic traceable to a committed artifact.</p>
+
 <hr />
+
 <h1 data-number="7" id="optional-knowledge-graph-layer"><span
 class="header-section-number">7</span> Optional Knowledge-Graph
 Layer</h1>
@@ -1328,12 +1641,10 @@ the asserting paper</li>
 </ul>
 <p>The evidence score for hypothesis <span
 class="math inline">\(H\)</span> is:</p>
-<p><span class="math display">\[
-\text{score}(H) = \frac{\sum_{a \in A(H)^+} c_a \cdot \log(1 +
-n_{\text{cites}}(a)) -
+<p><span class="math display">\[\text{score}(H) = \frac{\sum_{a \in
+A(H)^+} c_a \cdot \log(1 + n_{\text{cites}}(a)) -
 \sum_{a \in A(H)^-} c_a \cdot \log(1 + n_{\text{cites}}(a))}
-{\sum_{a \in A(H)} c_a \cdot \log(1 + n_{\text{cites}}(a))}
-\]</span></p>
+{\sum_{a \in A(H)} c_a \cdot \log(1 + n_{\text{cites}}(a))}\]</span></p>
 <p>where <span class="math inline">\(A(H)^+\)</span> is the set of
 supporting assertions and <span class="math inline">\(A(H)^-\)</span>
 the contradicting ones. The score ranges from <span
@@ -1360,7 +1671,9 @@ whether scoring has run.</p>
 <p>The hypotheses explored in this instance are: H1 JWST Atmospheric
 Characterization; H2 Molecular Diversity Detection; H3 Cross-Method
 Consistency; H4 Theoretical-Observational Agreement.</p>
+
 <hr />
+
 <h1 data-number="8" id="visualization-and-manuscript-injection"><span
 class="header-section-number">8</span> Visualization and Manuscript
 Injection</h1>
@@ -1411,8 +1724,8 @@ values and re-targets the prose automatically.</p>
 <p>The injection system computes variables from the configuration and
 generated artifacts, including:</p>
 <ol type="1">
-<li><code>manuscript/config.yaml</code>: search term, engine roster,
-subfield taxonomy, hypotheses</li>
+<li><code>docs/manuscript/config.yaml</code>: search term, engine
+roster, subfield taxonomy, hypotheses</li>
 <li><code>corpus.jsonl</code>: corpus size</li>
 <li><code>temporal_analysis.json</code>: year range, CAGR, peak year,
 doubling time</li>
@@ -1425,7 +1738,9 @@ directions</li>
 <li><code>hypothesis_scores.json</code>: per-hypothesis evidence
 scores</li>
 </ol>
+
 <hr />
+
 <h1 data-number="9" id="multi-phase-search-strategy-and-results"><span
 class="header-section-number">9</span> Multi-Phase Search Strategy and
 Results</h1>
@@ -1535,11 +1850,13 @@ primarily focused on detecting and measuring specific atmospheric
 molecules.</p></li>
 </ol>
 <p>These filters are configurable through
-<code>manuscript/config.yaml</code> and can be enabled for specific
+<code>docs/manuscript/config.yaml</code> and can be enabled for specific
 phases or applied across the entire corpus. When enabled, they use a
 local Ollama LLM instance for cost-effective, privacy-preserving content
 classification.</p>
+
 <hr />
+
 <h1 data-number="10" id="results-hypotheses-and-evidence"><span
 class="header-section-number">10</span> Results: Hypotheses and
 Evidence</h1>
@@ -1547,7 +1864,7 @@ Evidence</h1>
 research. Their names, scopes, relevant phases, and scores are emitted
 from the knowledge-graph artifacts rather than typed into the
 manuscript.</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>ID</th>
@@ -1582,7 +1899,7 @@ manuscript.</p>
 <td>pending</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Scores are descriptive evidence summaries, not calibrated
 probabilities or causal effects. If the knowledge-graph stage is
 disabled, if a live language model is not available, or if the corpus is
@@ -1608,7 +1925,9 @@ model predictions compared with observed spectroscopic features?</li>
 interpretation requires the claim ledger, source tier, freshness, and
 domain review. A fixture run can test schema, phase linkage, and
 serializer behavior, but cannot establish any of these hypotheses.</p>
+
 <hr />
+
 <h1 data-number="11" id="results-field-overview"><span
 class="header-section-number">11</span> Results: Field Overview</h1>
 <p>The de-duplicated corpus for <strong>Exoplanet Atmospheres</strong>
@@ -1620,8 +1939,9 @@ first-order descriptive summary of the retained corpus; it is not a
 field-wide estimate of research activity.</p>
 <!-- FIGURE: growth_curve.png -->
 <figure id="fig:growth_curve">
-<img src="../figures/growth_curve.png" title="Publication Growth Curve"
-alt="Figure 1: Publication growth curve for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/growth_curve.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 1, Publication growth curve for Exoplanet Atmospheres."><img src="../figures/growth_curve.png"
+title="Publication Growth Curve"
+alt="Annual publication counts as bars and cumulative counts as a line over time." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 1: Publication growth curve for
 Exoplanet Atmospheres. Annual publication counts (bars) and cumulative
 total (line) show sustained growth from 2010 through 2023, peaking in
@@ -1638,7 +1958,7 @@ that count may reflect both publication activity and delays or
 differences in source indexing, so it should not be interpreted as a
 causal trend without a live coverage audit.</p>
 <p><strong>Table 1. Top publication years.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Year</th>
@@ -1687,7 +2007,7 @@ causal trend without a live coverage audit.</p>
 <td>9</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 data-number="11.2" id="rq2-subfield-composition"><span
 class="header-section-number">11.2</span> RQ2: Subfield Composition</h2>
 <p>Records distribute across the 4 configured subfields as shown in
@@ -1697,7 +2017,7 @@ Methods is a property of the configured taxonomy and retained corpus. It
 is not a domain prevalence estimate without a live, source-backed review
 and a documented coverage assessment.</p>
 <p><strong>Table 2. Subfield distribution.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Subfield</th>
@@ -1727,11 +2047,11 @@ and a documented coverage assessment.</p>
 <td>15.2%</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: field_summary.png -->
 <figure id="fig:field_summary">
-<img src="../figures/field_summary.png" title="Field Summary"
-alt="Figure 2: Field summary dashboard for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/field_summary.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 2, Field summary dashboard for Exoplanet Atmospheres."><img src="../figures/field_summary.png" title="Field Summary"
+alt="Horizontal bars showing counts by research subfield, with the corpus total in the title." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 2: Field summary dashboard for
 Exoplanet Atmospheres. The dashboard combines corpus size, temporal
 range, subfield distribution, and key bibliometric indicators in a
@@ -1739,9 +2059,9 @@ single overview panel.</figcaption>
 </figure>
 <!-- FIGURE: subfield_distribution.png -->
 <figure id="fig:subfield_distribution">
-<img src="../figures/subfield_distribution.png"
+<a class="figure-full-size-link" href="../figures/subfield_distribution.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 3, Subfield distribution for Exoplanet Atmospheres."><img src="../figures/subfield_distribution.png"
 title="Subfield Distribution"
-alt="Figure 3: Subfield distribution for Exoplanet Atmospheres." />
+alt="Pie chart of the share of corpus papers by research subfield." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 3: Subfield distribution for
 Exoplanet Atmospheres. The 4-bucket taxonomy shows the relative weight
 of each configured sub-area, with Observational Methods dominant at
@@ -1749,8 +2069,9 @@ of each configured sub-area, with Observational Methods dominant at
 </figure>
 <!-- FIGURE: subfield_timeline.png -->
 <figure id="fig:subfield_timeline">
-<img src="../figures/subfield_timeline.png" title="Subfield Timeline"
-alt="Figure 4: Subfield timeline for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/subfield_timeline.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 4, Subfield timeline for Exoplanet Atmospheres."><img src="../figures/subfield_timeline.png"
+title="Subfield Timeline"
+alt="Stacked publication counts by year, with a series for each subfield." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 4: Subfield timeline for Exoplanet
 Atmospheres. Stacked annual publication counts by subfield show how each
 sub-area has evolved over time, revealing emerging and declining
@@ -1774,7 +2095,7 @@ The Gini coefficient of citation concentration is 0.474. This statistic
 describes concentration within the retained corpus and should not be
 generalized to citation behavior in the field.</p>
 <p><strong>Table 3. Citation count distribution.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Citations</th>
@@ -1807,12 +2128,12 @@ generalized to citation behavior in the field.</p>
 <td>0</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: citation_distribution.png -->
 <figure id="fig:citation_distribution">
-<img src="../figures/citation_distribution.png"
+<a class="figure-full-size-link" href="../figures/citation_distribution.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 5, Citation distribution for Exoplanet Atmospheres."><img src="../figures/citation_distribution.png"
 title="Citation Distribution"
-alt="Figure 5: Citation distribution for Exoplanet Atmospheres." />
+alt="Histogram of citation counts across corpus papers, with the Gini coefficient annotated." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 5: Citation distribution for
 Exoplanet Atmospheres. The histogram shows the number of papers in each
 citation-count bucket, with the Gini coefficient annotated. The
@@ -1820,7 +2141,7 @@ distribution is a descriptive property of the retained
 corpus.</figcaption>
 </figure>
 <p><strong>Table 4. Top publication venues.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Venue</th>
@@ -1861,18 +2182,18 @@ corpus.</figcaption>
 <td>4</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: top_venues.png -->
 <figure id="fig:top_venues">
-<img src="../figures/top_venues.png" title="Top Venues"
-alt="Figure 6: Top publication venues for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/top_venues.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 6, Top publication venues for Exoplanet Atmospheres."><img src="../figures/top_venues.png" title="Top Venues"
+alt="Horizontal bars ranking venues by the number of corpus papers." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 6: Top publication venues for
 Exoplanet Atmospheres. The horizontal bar chart shows the venues with
 the most retained records; it describes this corpus rather than the
 complete field.</figcaption>
 </figure>
 <p><strong>Table 5. Top authors by publication count.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Rank</th>
@@ -1932,18 +2253,20 @@ complete field.</figcaption>
 <td>2</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: author_productivity.png -->
 <figure id="fig:author_productivity">
-<img src="../figures/author_productivity.png"
+<a class="figure-full-size-link" href="../figures/author_productivity.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 7, Author productivity for Exoplanet Atmospheres."><img src="../figures/author_productivity.png"
 title="Author Productivity"
-alt="Figure 7: Author productivity for Exoplanet Atmospheres." />
+alt="Horizontal bars ranking authors by their corpus publication count." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 7: Author productivity for
 Exoplanet Atmospheres. The horizontal bar chart shows authors with the
 most retained records; names and counts depend on source coverage and
 deduplication.</figcaption>
 </figure>
+
 <hr />
+
 <h1 data-number="12" id="results-subfield-structure"><span
 class="header-section-number">12</span> Results: Subfield Structure</h1>
 <p>The subfield taxonomy is configuration-owned. For this instance it
@@ -1964,7 +2287,7 @@ keyword lists, and phase relevance should be reviewed together.</p>
 and annual breakdown. Where the fixture corpus is used, these values
 demonstrate classification behavior only and are marked synthetic in the
 evidence registry.</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Subfield</th>
@@ -1994,8 +2317,10 @@ evidence registry.</p>
 <td>15.2%</td>
 </tr>
 </tbody>
-</table>
+</table></div>
+
 <hr />
+
 <h1 data-number="13" id="results-language-topics-and-embeddings"><span
 class="header-section-number">13</span> Results: Language, Topics, and
 Embeddings</h1>
@@ -2010,7 +2335,7 @@ atmospheric, uncertainty, spectra, temperature, abundance, coverage,
 opacity, sources, analysis, assumptions, observed, retrievals, models,
 stellar, across, evaluated, retrieval, structure, composition, jwst.</p>
 <p><strong>Table 3. NMF topics extracted from the corpus.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -2024,8 +2349,8 @@ stellar, across, evaluated, retrieval, structure, composition, jwst.</p>
 <tbody>
 <tr>
 <td>0</td>
-<td>model, intervals, quantify, effect, noise, misspecification, record,
-data</td>
+<td>model, quantify, intervals, misspecification, effect, noise,
+reproducibility, dependencies</td>
 </tr>
 <tr>
 <td>1</td>
@@ -2034,7 +2359,7 @@ metallicity, variation</td>
 </tr>
 <tr>
 <td>2</td>
-<td>atmospheric, abundance, opacity, changes, species, cloud, retrieved,
+<td>atmospheric, abundance, opacity, retrieved, species, changes, cloud,
 assumptions</td>
 </tr>
 <tr>
@@ -2044,11 +2369,11 @@ characterization, wavelength</td>
 </tr>
 <tr>
 <td>4</td>
-<td>signals, instrument, astrophysical, alongside, modelled,
-systematics, contributions, high</td>
+<td>signals, astrophysical, systematics, modelled, alongside,
+instrument, contributions, high</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>The topic labels are computed from the retained corpus and are not
 hand-assigned. Their interpretation should be checked against the
 generated topic-term weights and the configured subfield taxonomy;
@@ -2056,8 +2381,9 @@ fixture-derived topics describe synthetic text patterns, not the
 scientific field.</p>
 <!-- FIGURE: topic_term_bars.png -->
 <figure id="fig:topic_term_bars">
-<img src="../figures/topic_term_bars.png" title="Topic-Term Weights"
-alt="Figure 8: Topic-term bar charts for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/topic_term_bars.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 8, Topic-term bar charts for Exoplanet Atmospheres."><img src="../figures/topic_term_bars.png"
+title="Topic-Term Weights"
+alt="A panel of horizontal bars per topic, with lengths encoding term weights." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 8: Topic-term bar charts for
 Exoplanet Atmospheres. Each panel shows the top weighted terms for one
 of 5 NMF topics, with bar length proportional to the topic-term weight
@@ -2073,8 +2399,9 @@ matrix, nearest-neighbour lists, clusters, and two-dimensional
 projection are all reproducible.</p>
 <!-- FIGURE: pca_embeddings.png -->
 <figure id="fig:pca_embeddings">
-<img src="../figures/pca_embeddings.png" title="PCA Embeddings"
-alt="Figure 9: PCA projection of document embeddings for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/pca_embeddings.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 9, PCA projection of document embeddings for Exoplanet Atmospheres."><img src="../figures/pca_embeddings.png"
+title="PCA Embeddings"
+alt="Scatter plot of documents projected into two principal components and grouped by subfield." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 9: PCA projection of document
 embeddings for Exoplanet Atmospheres. Each point represents one document
 projected onto the first two principal components of the TF-IDF/SVD
@@ -2083,8 +2410,9 @@ geography relates to the keyword taxonomy.</figcaption>
 </figure>
 <!-- FIGURE: dendrogram.png -->
 <figure id="fig:dendrogram">
-<img src="../figures/dendrogram.png" title="Document Dendrogram"
-alt="Figure 10: Hierarchical clustering dendrogram of document embeddings." />
+<a class="figure-full-size-link" href="../figures/dendrogram.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 10, Hierarchical clustering dendrogram of document embeddings."><img src="../figures/dendrogram.png"
+title="Document Dendrogram"
+alt="Branching tree of subfield centroids with merge heights indicating dissimilarity." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 10: Hierarchical clustering
 dendrogram of document embeddings. The tree shows the similarity
 structure of the corpus: documents that join low in the tree are
@@ -2098,8 +2426,8 @@ subfields: terms with high between-subfield variance (rather than high
 global mean) are selected for display.</p>
 <!-- FIGURE: term_heatmap.png -->
 <figure id="fig:term_heatmap">
-<img src="../figures/term_heatmap.png" title="Term Heatmap"
-alt="Figure 11: Term heatmap for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/term_heatmap.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 11, Term heatmap for Exoplanet Atmospheres."><img src="../figures/term_heatmap.png" title="Term Heatmap"
+alt="Grid of terms and research subfields with color encoding the mean TF-IDF weight." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 11: Term heatmap for Exoplanet
 Atmospheres. Each cell shows the mean TF-IDF weight of a term within a
 subfield. Terms are selected by between-subfield variance to highlight
@@ -2113,7 +2441,7 @@ entities. The most frequent entities reflect the retained corpus and the
 configured extraction rules; source coverage and fixture status
 determine how they may be interpreted.</p>
 <p><strong>Table 4. Top named entities in abstracts.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Entity</th>
@@ -2126,11 +2454,12 @@ determine how they may be interpreted.</p>
 <td>15</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: entity_bar_chart.png -->
 <figure id="fig:entity_bar_chart">
-<img src="../figures/entity_bar_chart.png" title="Named Entities"
-alt="Figure 12: Top named entities for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/entity_bar_chart.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 12, Top named entities for Exoplanet Atmospheres."><img src="../figures/entity_bar_chart.png"
+title="Named Entities"
+alt="Horizontal bars ranking named entities by occurrence in corpus text." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 12: Top named entities for
 Exoplanet Atmospheres. The horizontal bar chart shows the 20 most
 frequently extracted entities from abstracts, revealing recurring
@@ -2138,7 +2467,7 @@ objects, instruments, methods, and concepts in the retained
 corpus.</figcaption>
 </figure>
 <p><strong>Table 5. Top keyphrases by TF-IDF score.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Keyphrase</th>
@@ -2207,7 +2536,7 @@ corpus.</figcaption>
 <td>0.0385</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 data-number="13.5" id="embedding-similarity-and-clustering"><span
 class="header-section-number">13.5</span> Embedding Similarity and
 Clustering</h2>
@@ -2217,7 +2546,7 @@ vector space. K-means clustering with <span class="math inline">\(k =
 groups. The top similar document pairs, ranked by cosine similarity,
 reveal the most closely related works in the corpus.</p>
 <p><strong>Table 6. Top 10 most similar document pairs.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
@@ -2282,12 +2611,12 @@ reveal the most closely related works in the corpus.</p>
 <td>1.0000</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <!-- FIGURE: similarity_heatmap.png -->
 <figure id="fig:similarity_heatmap">
-<img src="../figures/similarity_heatmap.png"
+<a class="figure-full-size-link" href="../figures/similarity_heatmap.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 13, Document similarity for Exoplanet Atmospheres."><img src="../figures/similarity_heatmap.png"
 title="Similar Document Pairs"
-alt="Figure 13: Document similarity for Exoplanet Atmospheres." />
+alt="Horizontal bars ranking document pairs by cosine similarity." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 13: Document similarity for
 Exoplanet Atmospheres. The horizontal bar chart shows the 15 most
 similar document pairs ranked by cosine similarity of their TF-IDF/SVD
@@ -2296,8 +2625,8 @@ content.</figcaption>
 </figure>
 <!-- FIGURE: word_cloud.png -->
 <figure id="fig:word_cloud">
-<img src="../figures/word_cloud.png" title="Term Cloud"
-alt="Figure 14: Term cloud for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/word_cloud.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 14, Term cloud for Exoplanet Atmospheres."><img src="../figures/word_cloud.png" title="Term Cloud"
+alt="Terms from the topic model sized by their weights." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 14: Term cloud for Exoplanet
 Atmospheres. Term sizes are proportional to their TF-IDF weights across
 the corpus, providing a visual summary of the dominant
@@ -2305,8 +2634,9 @@ vocabulary.</figcaption>
 </figure>
 <!-- FIGURE: cooccurrence_matrix.png -->
 <figure id="fig:cooccurrence_matrix">
-<img src="../figures/cooccurrence_matrix.png" title="Term Co-occurrence"
-alt="Figure 15: Term co-occurrence matrix for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/cooccurrence_matrix.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 15, Term co-occurrence matrix for Exoplanet Atmospheres."><img src="../figures/cooccurrence_matrix.png"
+title="Term Co-occurrence"
+alt="Symmetric grid with color encoding how often pairs of terms appear together." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 15: Term co-occurrence matrix for
 Exoplanet Atmospheres. Each cell shows the normalized co-occurrence
 frequency of two terms within the same document, revealing which
@@ -2314,7 +2644,9 @@ concepts tend to appear together in the literature.</figcaption>
 </figure>
 <p>These embeddings support semantic retrieval over the corpus and the
 visual map of the literature’s topical geography.</p>
+
 <hr />
+
 <h1 data-number="14" id="results-citation-network"><span
 class="header-section-number">14</span> Results: Citation Network</h1>
 <h2 data-number="14.1" id="rq4-citation-geometry"><span
@@ -2345,7 +2677,7 @@ ranked with a stable tiebreaker so the reported hub and authority
 rankings are byte-reproducible across runs despite the floating-point
 non-associativity of the underlying iterative solvers.</p>
 <p><strong>Table 4. Top 5 papers by PageRank.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Rank</th>
@@ -2380,9 +2712,9 @@ non-associativity of the underlying iterative solvers.</p>
 <td>0.044154</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p><strong>Table 5. Top 5 authority papers (HITS).</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Rank</th>
@@ -2417,9 +2749,9 @@ non-associativity of the underlying iterative solvers.</p>
 <td>0.076253</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p><strong>Table 6. Top 5 hub papers (HITS).</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Rank</th>
@@ -2454,7 +2786,7 @@ non-associativity of the underlying iterative solvers.</p>
 <td>0.089171</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>The highest-ranked paper by PageRank (DOI 10.5555/exoplanet
 atmospheres.0000) is a central node in the retained citation graph. Its
 score indicates relative centrality within this graph, not scientific
@@ -2463,8 +2795,9 @@ may connect threads of the retrieved literature, but their role should
 be checked against their source type and content.</p>
 <!-- FIGURE: citation_network.png -->
 <figure id="fig:citation_network">
-<img src="../figures/citation_network.png" title="Citation Network"
-alt="Figure 16: Citation network for Exoplanet Atmospheres." />
+<a class="figure-full-size-link" href="../figures/citation_network.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 16, Citation network for Exoplanet Atmospheres."><img src="../figures/citation_network.png"
+title="Citation Network"
+alt="Papers as nodes and citations as directed edges, with node colors identifying communities." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 16: Citation network for Exoplanet
 Atmospheres. Nodes represent papers; directed edges represent citation
 links. Node colours indicate community membership (15 communities
@@ -2473,9 +2806,9 @@ algorithm with a fixed seed for reproducibility.</figcaption>
 </figure>
 <!-- FIGURE: degree_distribution.png -->
 <figure id="fig:degree_distribution">
-<img src="../figures/degree_distribution.png"
+<a class="figure-full-size-link" href="../figures/degree_distribution.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 17, Degree distribution for the Exoplanet Atmospheres citation network."><img src="../figures/degree_distribution.png"
 title="Degree Distribution"
-alt="Figure 17: Degree distribution for the Exoplanet Atmospheres citation network." />
+alt="Histogram of citation network in-degrees, with lines marking the mean and median." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
 <figcaption>Figure 17: Degree distribution for the
 Exoplanet Atmospheres citation network. The histogram shows the
 frequency of each in-degree value on a log-linear scale, revealing the
@@ -2500,7 +2833,7 @@ that highly-cited papers tend to cite less-cited papers (dissortative
 mixing), which is typical of citation networks where review papers (high
 in-degree) cite many primary studies (low in-degree).</p>
 <p><strong>Table 7. Top 5 papers by betweenness centrality.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Rank</th>
@@ -2535,13 +2868,15 @@ in-degree) cite many primary studies (low in-degree).</p>
 <td>0.005051</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Papers with high betweenness centrality occupy shortest paths between
 communities in the retained graph. Removing one may alter connectivity,
 but that graph operation does not by itself establish that the paper is
 a review or methodological bridge in the scientific field. Source-type
 and content review are required for that interpretation.</p>
+
 <hr />
+
 <h1 data-number="15" id="results-reproducibility-assessment"><span
 class="header-section-number">15</span> Results: Reproducibility
 Assessment</h1>
@@ -2559,7 +2894,7 @@ class="header-section-number">15.1</span> Low-Scoring Papers</h2>
 scores, alongside their content and structural component scores.</p>
 <p><strong>Table 8. Low-scoring papers by composite reproducibility
 score.</strong></p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>Paper</th>
@@ -2570,19 +2905,18 @@ score.</strong></p>
 </thead>
 <tbody>
 </tbody>
-</table>
+</table></div>
 <h2 data-number="15.2" id="gating-and-defaults-1"><span
 class="header-section-number">15.2</span> Gating and Defaults</h2>
 <p>This stage is optional and gated by full-text availability. With no
 fulltext available and no language model configured, the stage is
 skipped and the reproducibility aggregates read <em>pending</em> — the
-same graceful-degradation convention used by the knowledge-graph
-assertion-extraction stage (see <a
-href="02d_methods_knowledge_graph.md"><code>02d_methods_knowledge_graph.md</code></a>).
-When fulltext is available and a language model is explicitly
-configured, the mean score, low-score count, and per-paper table are
-populated from extracted workflow graphs. The default fixture run does
-not imply that this optional model-backed assessment has occurred.</p>
+same graceful-degradation convention used by the assertion-extraction
+stage described in <em>Optional Knowledge-Graph Layer</em>. When
+fulltext is available and a language model is explicitly configured, the
+mean score, low-score count, and per-paper table are populated from
+extracted workflow graphs. The default fixture run does not imply that
+this optional model-backed assessment has occurred.</p>
 <h2 data-number="15.3" id="interpretation"><span
 class="header-section-number">15.3</span> Interpretation</h2>
 <p>A low composite score can reflect either weak content (the paper’s
@@ -2592,7 +2926,9 @@ do not chain into a coherent source-to-sink pipeline, or reference steps
 that were never themselves described). The two axes are reported
 separately in Table 8 precisely so a low composite score can be
 diagnosed rather than treated as a single undifferentiated verdict.</p>
+
 <hr />
+
 <h1 data-number="16"
 id="multi-phase-results-and-cross-phase-analysis"><span
 class="header-section-number">16</span> Multi-Phase Results and
@@ -2629,7 +2965,7 @@ class="header-section-number">16.2</span> Knowledge Graph Results</h2>
 assertions from the eligible sample. The configuration-derived
 hypothesis table is the authoritative mapping from review question to
 score:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <thead>
 <tr>
 <th>ID</th>
@@ -2664,7 +3000,7 @@ score:</p>
 <td>pending</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>The configured scores are descriptive evidence summaries, not
 calibrated probabilities, causal effects, or conclusions about
 instrument performance. The table should be read together with the claim
@@ -2686,7 +3022,9 @@ scored. This analysis examines the computational workflow transparency
 of each paper, evaluating source data availability, method
 documentation, experimental reproducibility, and output
 accessibility.</p>
+
 <hr />
+
 <h1 data-number="17" id="discussion"><span
 class="header-section-number">17</span> Discussion</h1>
 <h2 data-number="17.1" id="interpretation-boundary"><span
@@ -2734,7 +3072,9 @@ artifact comparison.</li>
 <p>These limitations are represented as method-stage and review-required
 findings so a publication decision can distinguish deterministic
 failures from editorial judgment.</p>
+
 <hr />
+
 <h1 data-number="18" id="conclusion"><span
 class="header-section-number">18</span> Conclusion</h1>
 <p>This exemplar turns a phase-aware literature-review design into an
@@ -2756,7 +3096,9 @@ class="header-section-number">18.1</span> Reproducibility</h2>
 validation reports. A second clean run should match under the
 repository’s canonical normalized-diff rules. Any unexplained difference
 is a release finding. No generated output should be edited by hand.</p>
+
 <hr />
+
 <h1 data-number="19" id="appendix-a-tooling-and-reproduction"><span
 class="header-section-number">19</span> Appendix A: Tooling and
 Reproduction</h1>
@@ -2774,14 +3116,14 @@ replays the tracked three-phase evidence snapshot, then runs
 deterministic analysis, figure generation, assessment, evaluation,
 deep-research replay, bibliography export, and variable injection:</p>
 <div class="sourceCode" id="cb1"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/01b_fixture_phase_replay.py</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/02_meta_analysis_pipeline.py</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/04_generate_figures.py <span class="at">--dpi</span> 300</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/06_fulltext_assessment.py</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/07_literature_evaluation.py</span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/08_deep_research_dispatch.py</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/09_export_bibliography.py</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/05_inject_variables.py</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/01b_fixture_phase_replay.py</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/02_meta_analysis_pipeline.py</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/04_generate_figures.py <span class="at">--dpi</span> 300</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/06_fulltext_assessment.py</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/07_literature_evaluation.py</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/08_deep_research_dispatch.py</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/09_export_bibliography.py</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/05_inject_variables.py</span></code></pre></div>
 <p><code>scripts/01b_fixture_phase_replay.py</code> replays the
 committed corpus through the phase-provenance contract, writing the
 per-phase corpora, <code>phase_metadata.json</code>, and
@@ -2791,10 +3133,10 @@ class="header-section-number">19.2</span> Reproduce a Live Retrieval
 Run</h2>
 <p>Refreshing the evidence snapshot is an intentional live operation.
 The multi-phase search stage reads every phase’s queries, engines, and
-filters from <code>manuscript/config.yaml</code> — there is no per-phase
-command-line surface:</p>
+filters from <code>docs/manuscript/config.yaml</code> — there is no
+per-phase command-line surface:</p>
 <div class="sourceCode" id="cb2"><pre
-class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/01_multi_phase_search.py</span></code></pre></div>
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/01_multi_phase_search.py</span></code></pre></div>
 <p>then re-run the deterministic downstream stages above and re-inject
 variables so the manuscript reflects the new evidence. The committed
 corpus is a dated evidence snapshot; live claims require source-tier
@@ -2803,7 +3145,7 @@ contracts.</p>
 <h2 data-number="19.3" id="re-target-to-another-topic"><span
 class="header-section-number">19.3</span> Re-target to Another
 Topic</h2>
-<p>Edit <code>manuscript/config.yaml</code> —
+<p>Edit <code>docs/manuscript/config.yaml</code> —
 <code>project_config.search.term</code>, <code>query</code>,
 <code>relevance_keywords</code>, <code>subfield_keywords</code>,
 <code>hypothesis_definitions</code>, and the phase definitions under
@@ -2845,7 +3187,7 @@ dispatch, so a fork can enable real providers behind an explicit
 live-only command:</p>
 <div class="sourceCode" id="cb3"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Offline (default): replays the recorded report, no key required</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python projects/templates/template_advanced_literature_review/scripts/08_deep_research_dispatch.py</span></code></pre></div>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/08_deep_research_dispatch.py</span></code></pre></div>
 <h2 data-number="19.6" id="test-suite"><span
 class="header-section-number">19.6</span> Test Suite</h2>
 <p>Every project-owned stage is covered by a no-mocks test suite (real
@@ -2870,7 +3212,9 @@ pending/unmeasured states)</li>
 <code>src/visualization/</code>) are covered by
 <code>template_literature_meta_analysis</code>’s own suite, not
 duplicated here.</p>
+
 <hr />
+
 <h1 data-number="20" id="appendix-b-technical-notes"><span
 class="header-section-number">20</span> Appendix B: Technical Notes</h1>
 <h2 data-number="20.1" id="determinism"><span
@@ -2891,8 +3235,7 @@ Scholar ID, OpenAlex ID, venue, citation count, references (list of
 canonical IDs), publication date, PDF URL, open-access flag, and
 full-text source. The canonical identifier hierarchy governs
 de-duplication and citation resolution:</p>
-<p><span class="math display">\[
-\text{canonical\_id} = \begin{cases}
+<p><span class="math display">\[\text{canonical\_id} = \begin{cases}
 \texttt{doi:} + \text{normalize}(\text{DOI}) &amp; \text{if DOI present}
 \\
 \texttt{arxiv:} + \text{arXiv\_id} &amp; \text{if arXiv ID present} \\
@@ -2900,8 +3243,7 @@ de-duplication and citation resolution:</p>
 \texttt{openalex:} + \text{OpenAlex\_id} &amp; \text{if OpenAlex ID
 present} \\
 \texttt{title:} + \text{SHA1}(\text{title})[:16] &amp; \text{otherwise}
-\end{cases}
-\]</span></p>
+\end{cases}\]</span></p>
 <p>DOI normalization lower-cases the DOI and strips any
 <code>https://doi.org/</code> or <code>dx.doi.org/</code> prefix, so the
 same paper returned by two engines under different case or format
@@ -2917,10 +3259,8 @@ vocabulary size) into <span class="math inline">\(\mathbf{W} \in
 class="math inline">\(\mathbf{H} \in \mathbb{R}^{k \times n}\)</span>,
 where <span class="math inline">\(k\)</span> is the number of topics
 (here 5). The factorization minimizes:</p>
-<p><span class="math display">\[
-\min_{\mathbf{W}, \mathbf{H} \geq 0} \|\mathbf{V} - \mathbf{W}
-\mathbf{H}\|_F^2
-\]</span></p>
+<p><span class="math display">\[\min_{\mathbf{W}, \mathbf{H} \geq 0}
+\|\mathbf{V} - \mathbf{W} \mathbf{H}\|_F^2\]</span></p>
 <p>using multiplicative update rules <span class="citation"
 data-cites="lee1999learning">(<a href="#ref-lee1999learning"
 role="doc-biblioref">Lee and Seung 1999</a>)</span> with a fixed random
@@ -2932,11 +3272,9 @@ loadings.</p>
 <h2 data-number="20.4" id="growth-rate-estimation"><span
 class="header-section-number">20.4</span> Growth Rate Estimation</h2>
 <p>The compound annual growth rate is:</p>
-<p><span class="math display">\[
-\text{CAGR} =
+<p><span class="math display">\[\text{CAGR} =
 \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(T_{\text{end}}
-- T_{\text{start}})} - 1
-\]</span></p>
+- T_{\text{start}})} - 1\]</span></p>
 <p>where <span class="math inline">\(N_{\text{start}}\)</span> and <span
 class="math inline">\(N_{\text{end}}\)</span> are the publication counts
 in the first and last years of the corpus, respectively. The doubling
@@ -2945,7 +3283,7 @@ time is <span class="math inline">\(t_d = \ln(2) / \ln(1 +
 years.</p>
 <h2 data-number="20.5" id="configuration-surface-1"><span
 class="header-section-number">20.5</span> Configuration Surface</h2>
-<p>A single <code>manuscript/config.yaml</code> controls the search
+<p>A single <code>docs/manuscript/config.yaml</code> controls the search
 term, per-engine query and keyword sets, engine enable toggles, subfield
 taxonomy, hypotheses, full-text and embedding options, and paper
 metadata. This run drew on 4 engines, a 4-bucket taxonomy, and 4
@@ -2954,7 +3292,7 @@ hypotheses.</p>
 class="header-section-number">20.6</span> Artifacts</h2>
 <p>Intermediate and final outputs live under <code>output/</code> and
 are disposable and regenerable:</p>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <colgroup>
 <col style="width: 33%" />
 <col style="width: 33%" />
@@ -3030,8 +3368,10 @@ hypothesis-score claim boundary</td>
 <td>Abstract/OA/PDF coverage report</td>
 </tr>
 </tbody>
-</table>
+</table></div>
+
 <hr />
+
 <h1 data-number="21" id="appendix-c-accessibility-and-provenance"><span
 class="header-section-number">21</span> Appendix C: Accessibility and
 Provenance</h1>
@@ -3055,7 +3395,7 @@ rendered manuscript can contain no orphaned or stale figures. The
 configuration hash and artifact inventory bind the prose to the exact
 pipeline run that produced it. The provenance chain is:</p>
 <ol type="1">
-<li><code>manuscript/config.yaml</code> defines the search term,
+<li><code>docs/manuscript/config.yaml</code> defines the search term,
 engines, taxonomy, and hypotheses</li>
 <li><code>scripts/01_multi_phase_search.py</code> retrieves or fixtures
 records → <code>corpus.jsonl</code></li>
@@ -3085,7 +3425,7 @@ readable by any JSON parser; figures are standard PNG files.</li>
 bibliographic fields (title, abstract, authors, DOI, year, venue);
 nanopublications are serialized as RDF/TriG.</li>
 <li><strong>Reusable</strong>: The entire pipeline is regenerable from
-<code>manuscript/config.yaml</code>; re-running with the same
+<code>docs/manuscript/config.yaml</code>; re-running with the same
 configuration reproduces identical outputs.</li>
 </ul>
 <h2 data-number="21.4" id="honesty"><span
@@ -3094,10 +3434,12 @@ class="header-section-number">21.4</span> Honesty</h2>
 does not present fixture-derived numbers as empirical findings about
 exoplanet atmospheres. Live findings require a real retrieval run with
 regenerated artifacts and source-level provenance.</p>
+
 <hr />
+
 <h1 data-number="22" id="glossary"><span
 class="header-section-number">22</span> Glossary</h1>
-<table>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
@@ -3170,8 +3512,10 @@ corpus).</td>
 number regenerable.</td>
 </tr>
 </tbody>
-</table>
+</table></div>
+
 <hr />
+
 <h1 data-number="23" id="references"><span
 class="header-section-number">23</span> References</h1>
 <p>The bibliography is generated automatically during PDF compilation
@@ -3191,6 +3535,7 @@ References management notes:
 * When adding a new citation, run the integrity sweep documented in `AGENTS.md`
   to confirm a 1:1 match between cited keys and bibliography entries.
 -->
+
 <div id="refs" class="references csl-bib-body hanging-indent"
 role="list">
 <div id="ref-clauset2004finding" class="csl-entry" role="listitem">

@@ -1,23 +1,14 @@
 {
   "generated": {
-    "total_papers": 70,
+    "total_papers": 46,
     "schema_version": "1.0",
     "generator": "descriptive_stats.build_meta_report"
   },
   "descriptive_stats": {
-    "total": 70,
-    "year_min": 2000,
+    "total": 46,
+    "year_min": 2010,
     "year_max": 2023,
     "counts_by_year": {
-      "2000": 2,
-      "2001": 1,
-      "2002": 2,
-      "2003": 3,
-      "2004": 4,
-      "2005": 2,
-      "2006": 4,
-      "2008": 4,
-      "2009": 2,
       "2010": 2,
       "2011": 3,
       "2012": 3,
@@ -34,23 +25,23 @@
       "2023": 9
     },
     "counts_by_venue": {
-      "Astronomy and Astrophysics": 11,
-      "Publications of the Astronomical Society of the Pacific": 11,
-      "The Astrophysical Journal": 10,
-      "Monthly Notices of the Royal Astronomical Society": 9,
-      "Nature Astronomy": 9,
-      "Research Notes of the AAS": 9,
-      "Icarus": 6,
-      "The Astronomical Journal": 5
+      "Astronomy and Astrophysics": 8,
+      "Monthly Notices of the Royal Astronomical Society": 7,
+      "Nature Astronomy": 7,
+      "Publications of the Astronomical Society of the Pacific": 7,
+      "The Astrophysical Journal": 5,
+      "Icarus": 4,
+      "Research Notes of the AAS": 4,
+      "The Astronomical Journal": 4
     },
-    "unique_authors": 144,
-    "papers_per_author_mean": 1.5138888888888888,
+    "unique_authors": 104,
+    "papers_per_author_mean": 1.2980769230769231,
     "papers_per_author_median": 1.0,
-    "citation_count_mean": 37.042857142857144,
-    "citation_count_median": 31.0,
+    "citation_count_mean": 30.02173913043478,
+    "citation_count_median": 25.0,
     "citation_count_max": 110,
-    "citation_count_total": 2593,
-    "pct_open_access": 40.0,
+    "citation_count_total": 1381,
+    "pct_open_access": 43.47826086956522,
     "pct_with_abstract": 100.0,
     "pct_with_doi": 100.0
   },
@@ -58,54 +49,18 @@
     "histogram": {
       "0": 0,
       "1-9": 12,
-      "10-49": 39,
-      "50-99": 16,
-      "100-499": 3,
+      "10-49": 24,
+      "50-99": 9,
+      "100-499": 1,
       "500+": 0
     },
-    "gini": 0.42078673351330503,
-    "n": 70,
-    "total_citations": 2593
+    "gini": 0.474183798759563,
+    "n": 46,
+    "total_citations": 1381
   },
   "author_productivity": [
     [
-      "A. Fournier",
-      4
-    ],
-    [
-      "B. Owens",
-      4
-    ],
-    [
       "D. Ito",
-      4
-    ],
-    [
-      "D. Nakamura",
-      4
-    ],
-    [
-      "G. Ito",
-      4
-    ],
-    [
-      "K. Ito",
-      4
-    ],
-    [
-      "B. Kowalski",
-      3
-    ],
-    [
-      "C. Singh",
-      3
-    ],
-    [
-      "E. Tanaka",
-      3
-    ],
-    [
-      "F. Lindgren",
       3
     ],
     [
@@ -113,19 +68,7 @@
       3
     ],
     [
-      "H. Devlin",
-      3
-    ],
-    [
-      "H. Hassan",
-      3
-    ],
-    [
       "J. Ito",
-      3
-    ],
-    [
-      "K. Moreau",
       3
     ],
     [
@@ -133,19 +76,67 @@
       3
     ],
     [
+      "A. Fournier",
+      2
+    ],
+    [
       "A. Jensen",
       2
     ],
     [
-      "A. Kowalski",
-      2
-    ],
-    [
-      "A. Quinn",
-      2
-    ],
-    [
       "A. Singh",
+      2
+    ],
+    [
+      "B. Kowalski",
+      2
+    ],
+    [
+      "B. Owens",
+      2
+    ],
+    [
+      "C. Esposito",
+      2
+    ],
+    [
+      "C. Singh",
+      2
+    ],
+    [
+      "D. Jensen",
+      2
+    ],
+    [
+      "D. Nakamura",
+      2
+    ],
+    [
+      "D. Quinn",
+      2
+    ],
+    [
+      "E. Owens",
+      2
+    ],
+    [
+      "G. Ito",
+      2
+    ],
+    [
+      "G. Kowalski",
+      2
+    ],
+    [
+      "H. Devlin",
+      2
+    ],
+    [
+      "H. Hassan",
+      2
+    ],
+    [
+      "J. Hassan",
       2
     ]
   ]
