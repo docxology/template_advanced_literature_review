@@ -69,6 +69,10 @@
       "score": 0.038461538461538464
     },
     {
+      "phrase": "coverage",
+      "score": 0.038461538461538464
+    },
+    {
       "phrase": "carbon",
       "score": 0.038461538461538464
     },
@@ -82,10 +86,6 @@
     },
     {
       "phrase": "constrained",
-      "score": 0.038461538461538464
-    },
-    {
-      "phrase": "coverage",
       "score": 0.038461538461538464
     },
     {
@@ -181,23 +181,23 @@
       "score": 0.03333333333333333
     },
     {
+      "phrase": "atmospheric species",
+      "score": 0.03333333333333333
+    },
+    {
+      "phrase": "atmospheric species radiative",
+      "score": 0.03333333333333333
+    },
+    {
+      "phrase": "changes",
+      "score": 0.03333333333333333
+    },
+    {
       "phrase": "alongside",
       "score": 0.03333333333333333
     },
     {
       "phrase": "alongside astrophysical",
-      "score": 0.03333333333333333
-    },
-    {
-      "phrase": "alongside astrophysical signals",
-      "score": 0.03333333333333333
-    },
-    {
-      "phrase": "astrophysical",
-      "score": 0.03333333333333333
-    },
-    {
-      "phrase": "astrophysical signals",
       "score": 0.03333333333333333
     }
   ]

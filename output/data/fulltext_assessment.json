@@ -1,0 +1,42 @@
+{
+  "total_papers": 46,
+  "abstract_coverage": {
+    "has_abstract": 46,
+    "no_abstract": 0,
+    "percent_with_abstract": 100.0
+  },
+  "open_access": {
+    "is_oa": 20,
+    "not_oa": 26,
+    "unknown": 0,
+    "percent_oa": 43.5
+  },
+  "pdf_availability": {
+    "has_pdf_url": 20,
+    "no_pdf_url": 26,
+    "percent_with_pdf": 43.5
+  },
+  "fulltext_source_breakdown": {
+    "none": 26,
+    "repository": 20
+  },
+  "pdf_domain_breakdown": {
+    "example.org": 20
+  },
+  "identifier_coverage": {
+    "doi": 46,
+    "arxiv_id": 0,
+    "s2_id": 0,
+    "openalex_id": 5,
+    "pmid": 0
+  },
+  "fulltext_format": {
+    "latex_source_and_pdf": 0,
+    "publisher_pdf_only": 20,
+    "no_fulltext_available": 26
+  },
+  "provider_breakdown": {
+    "publisher": 26,
+    "repository": 20
+  }
+}
