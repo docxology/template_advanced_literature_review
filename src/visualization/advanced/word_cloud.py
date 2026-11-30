@@ -52,7 +52,7 @@ def plot_word_cloud(
         min_font_size=16,
         random_state=42,
     ).generate_from_frequencies(word_weights)
-    ax.imshow(wc, interpolation="bilinear")
+    ax.imshow(wc, interpolation="bilinear", alpha=1.0)
     ax.set_axis_off()
     ax.set_title(
         title or "Literature Corpus — Term Cloud",
