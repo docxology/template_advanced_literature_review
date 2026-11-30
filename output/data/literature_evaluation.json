@@ -1,0 +1,13 @@
+{
+  "total_papers": 46,
+  "doi_count": 46,
+  "preprint_count": 0,
+  "metadata_completeness_mean": 9.33,
+  "duplicate_title_groups": 0,
+  "source_breakdown": {
+    "published": 26,
+    "repository": 20
+  },
+  "query_route": null,
+  "claim_verification": null
+}

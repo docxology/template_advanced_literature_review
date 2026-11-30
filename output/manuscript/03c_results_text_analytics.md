@@ -11,11 +11,11 @@ taxonomy. The top vocabulary terms are: atmospheric, uncertainty, spectra, tempe
 
 | Topic | Top terms |
 | --- | --- |
-| 0 | model, intervals, quantify, effect, noise, misspecification, record, data |
+| 0 | model, quantify, intervals, misspecification, effect, noise, reproducibility, dependencies |
 | 1 | population, harmonized, studies, reporting, preprocessing, require, metallicity, variation |
-| 2 | atmospheric, abundance, opacity, changes, species, cloud, retrieved, assumptions |
+| 2 | atmospheric, abundance, opacity, retrieved, species, changes, cloud, assumptions |
 | 3 | jwst, calibration, analyses, choices, reported, extend, characterization, wavelength |
-| 4 | signals, instrument, astrophysical, alongside, modelled, systematics, contributions, high |
+| 4 | signals, astrophysical, systematics, modelled, alongside, instrument, contributions, high |
 
 The topic labels are computed from the retained corpus and are not hand-assigned. Their
 interpretation should be checked against the generated topic-term weights and the
@@ -23,7 +23,7 @@ configured subfield taxonomy; fixture-derived topics describe synthetic text pat
 not the scientific field.
 
 <!-- FIGURE: topic_term_bars.png -->
-![Topic-term bar charts for Exoplanet Atmospheres. Each panel shows the top weighted terms for one of 5 NMF topics, with bar length proportional to the topic-term weight in the $\mathbf{H}$ matrix.](../output/figures/topic_term_bars.png "Topic-Term Weights"){#fig:topic_term_bars}
+![Topic-term bar charts for Exoplanet Atmospheres. Each panel shows the top weighted terms for one of 5 NMF topics, with bar length proportional to the topic-term weight in the $\mathbf{H}$ matrix.](../../output/figures/topic_term_bars.png "Topic-Term Weights"){#fig:topic_term_bars}
 
 ## Document Embeddings
 
@@ -33,10 +33,10 @@ vectors, so the derived similarity matrix, nearest-neighbour lists, clusters, an
 two-dimensional projection are all reproducible.
 
 <!-- FIGURE: pca_embeddings.png -->
-![PCA projection of document embeddings for Exoplanet Atmospheres. Each point represents one document projected onto the first two principal components of the TF-IDF/SVD embedding. Colours indicate subfield assignment, showing how the topical geography relates to the keyword taxonomy.](../output/figures/pca_embeddings.png "PCA Embeddings"){#fig:pca_embeddings}
+![PCA projection of document embeddings for Exoplanet Atmospheres. Each point represents one document projected onto the first two principal components of the TF-IDF/SVD embedding. Colours indicate subfield assignment, showing how the topical geography relates to the keyword taxonomy.](../../output/figures/pca_embeddings.png "PCA Embeddings"){#fig:pca_embeddings}
 
 <!-- FIGURE: dendrogram.png -->
-![Hierarchical clustering dendrogram of document embeddings. The tree shows the similarity structure of the corpus: documents that join low in the tree are semantically similar, while high-level splits separate the major topical clusters.](../output/figures/dendrogram.png "Document Dendrogram"){#fig:dendrogram}
+![Hierarchical clustering dendrogram of document embeddings. The tree shows the similarity structure of the corpus: documents that join low in the tree are semantically similar, while high-level splits separate the major topical clusters.](../../output/figures/dendrogram.png "Document Dendrogram"){#fig:dendrogram}
 
 ## Term Analysis
 
@@ -44,7 +44,7 @@ The TF-IDF term heatmap reveals which terms discriminate between subfields: term
 high between-subfield variance (rather than high global mean) are selected for display.
 
 <!-- FIGURE: term_heatmap.png -->
-![Term heatmap for Exoplanet Atmospheres. Each cell shows the mean TF-IDF weight of a term within a subfield. Terms are selected by between-subfield variance to highlight discriminative vocabulary rather than globally frequent terms.](../output/figures/term_heatmap.png "Term Heatmap"){#fig:term_heatmap}
+![Term heatmap for Exoplanet Atmospheres. Each cell shows the mean TF-IDF weight of a term within a subfield. Terms are selected by between-subfield variance to highlight discriminative vocabulary rather than globally frequent terms.](../../output/figures/term_heatmap.png "Term Heatmap"){#fig:term_heatmap}
 
 \newpage
 
@@ -62,7 +62,7 @@ be interpreted.
 | JWST | 15 |
 
 <!-- FIGURE: entity_bar_chart.png -->
-![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../output/figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
+![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../../output/figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
 
 \clearpage
 
@@ -109,13 +109,13 @@ reveal the most closely related works in the corpus.
 | doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
 
 <!-- FIGURE: similarity_heatmap.png -->
-![Document similarity for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most similar document pairs ranked by cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs share topical and lexical content.](../output/figures/similarity_heatmap.png "Similar Document Pairs"){#fig:similarity_heatmap}
+![Document similarity for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most similar document pairs ranked by cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs share topical and lexical content.](../../output/figures/similarity_heatmap.png "Similar Document Pairs"){#fig:similarity_heatmap}
 
 <!-- FIGURE: word_cloud.png -->
-![Term cloud for Exoplanet Atmospheres. Term sizes are proportional to their TF-IDF weights across the corpus, providing a visual summary of the dominant vocabulary.](../output/figures/word_cloud.png "Term Cloud"){#fig:word_cloud}
+![Term cloud for Exoplanet Atmospheres. Term sizes are proportional to their TF-IDF weights across the corpus, providing a visual summary of the dominant vocabulary.](../../output/figures/word_cloud.png "Term Cloud"){#fig:word_cloud}
 
 <!-- FIGURE: cooccurrence_matrix.png -->
-![Term co-occurrence matrix for Exoplanet Atmospheres. Each cell shows the normalized co-occurrence frequency of two terms within the same document, revealing which concepts tend to appear together in the literature.](../output/figures/cooccurrence_matrix.png "Term Co-occurrence"){#fig:cooccurrence_matrix}
+![Term co-occurrence matrix for Exoplanet Atmospheres. Each cell shows the normalized co-occurrence frequency of two terms within the same document, revealing which concepts tend to appear together in the literature.](../../output/figures/cooccurrence_matrix.png "Term Co-occurrence"){#fig:cooccurrence_matrix}
 
 These embeddings support semantic retrieval over the corpus and the visual map of the
 literature's topical geography.

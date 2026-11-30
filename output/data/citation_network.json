@@ -1,49 +1,49 @@
 {
-  "num_nodes": 70,
-  "num_edges": 132,
-  "density": 0.02732919254658385,
-  "avg_in_degree": 1.8857142857142857,
-  "avg_out_degree": 1.8857142857142857,
-  "max_in_degree": 11,
+  "num_nodes": 46,
+  "num_edges": 48,
+  "density": 0.02318840579710145,
+  "avg_in_degree": 1.0434782608695652,
+  "avg_out_degree": 1.0434782608695652,
+  "max_in_degree": 6,
   "max_out_degree": 4,
-  "connected_components": 7,
-  "num_communities": 13,
-  "total_references": 145,
+  "connected_components": 10,
+  "num_communities": 15,
+  "total_references": 96,
   "top_pagerank": {
-    "doi:10.5555/exoplanet atmospheres.0000": 0.148856350885,
-    "doi:10.5555/exoplanet atmospheres.0001": 0.099288280789,
-    "doi:10.5555/exoplanet atmospheres.0002": 0.064271063115,
-    "doi:10.5555/exoplanet atmospheres.0003": 0.035830158788,
-    "doi:10.5555/exoplanet atmospheres.0005": 0.034904838785
+    "doi:10.5555/exoplanet atmospheres.0000": 0.10038638148,
+    "doi:10.5555/exoplanet atmospheres.0005": 0.094693149895,
+    "doi:10.5555/exoplanet atmospheres.0008": 0.089991486748,
+    "doi:10.5555/exoplanet atmospheres.0010": 0.080373582395,
+    "doi:10.5555/exoplanet atmospheres.0015": 0.044153553119
   },
   "top_hubs": {
-    "doi:10.5555/exoplanet atmospheres.0004": 0.085377776949,
-    "doi:10.5555/exoplanet atmospheres.0006": 0.071579051207,
-    "doi:10.5555/exoplanet atmospheres.0003": 0.070051527733,
-    "doi:10.5555/exoplanet atmospheres.0005": 0.066583469395,
-    "doi:10.5555/exoplanet atmospheres.0022": 0.065418239238
+    "doi:10.5555/exoplanet atmospheres.0057": 0.126453626018,
+    "doi:10.5555/exoplanet atmospheres.0018": 0.121085438113,
+    "doi:10.5555/exoplanet atmospheres.0078": 0.115799722294,
+    "doi:10.5555/exoplanet atmospheres.0056": 0.111057301057,
+    "doi:10.5555/exoplanet atmospheres.0015": 0.08917058633
   },
   "top_authorities": {
-    "doi:10.5555/exoplanet atmospheres.0001": 0.210358839083,
-    "doi:10.5555/exoplanet atmospheres.0000": 0.122373314093,
-    "doi:10.5555/exoplanet atmospheres.0002": 0.122001747228,
-    "doi:10.5555/exoplanet atmospheres.0003": 0.09948912336,
-    "doi:10.5555/exoplanet atmospheres.0011": 0.053951022417
+    "doi:10.5555/exoplanet atmospheres.0010": 0.328135790062,
+    "doi:10.5555/exoplanet atmospheres.0016": 0.117442371255,
+    "doi:10.5555/exoplanet atmospheres.0047": 0.097991646437,
+    "doi:10.5555/exoplanet atmospheres.0009": 0.080540172771,
+    "doi:10.5555/exoplanet atmospheres.0015": 0.076253189817
   },
   "top_betweenness": {
-    "doi:10.5555/exoplanet atmospheres.0010": 0.024058681444,
-    "doi:10.5555/exoplanet atmospheres.0015": 0.01264208582,
-    "doi:10.5555/exoplanet atmospheres.0028": 0.012340153453,
-    "doi:10.5555/exoplanet atmospheres.0006": 0.010734583689,
-    "doi:10.5555/exoplanet atmospheres.0057": 0.009626314294
+    "doi:10.5555/exoplanet atmospheres.0010": 0.021717171717,
+    "doi:10.5555/exoplanet atmospheres.0008": 0.016666666667,
+    "doi:10.5555/exoplanet atmospheres.0015": 0.012878787879,
+    "doi:10.5555/exoplanet atmospheres.0005": 0.010606060606,
+    "doi:10.5555/exoplanet atmospheres.0017": 0.005050505051
   },
   "top_closeness": {
-    "doi:10.5555/exoplanet atmospheres.0001": 0.379733520337,
-    "doi:10.5555/exoplanet atmospheres.0000": 0.327205524754,
-    "doi:10.5555/exoplanet atmospheres.0002": 0.32474503489,
-    "doi:10.5555/exoplanet atmospheres.0003": 0.274483970136,
-    "doi:10.5555/exoplanet atmospheres.0005": 0.19335173683
+    "doi:10.5555/exoplanet atmospheres.0010": 0.18962962963,
+    "doi:10.5555/exoplanet atmospheres.0008": 0.174291938998,
+    "doi:10.5555/exoplanet atmospheres.0005": 0.153650793651,
+    "doi:10.5555/exoplanet atmospheres.0000": 0.140659340659,
+    "doi:10.5555/exoplanet atmospheres.0015": 0.09898989899
   },
-  "degree_assortativity": 0.17077730090605558,
-  "avg_clustering": 0.06259431045145332
+  "degree_assortativity": -0.03245630881505629,
+  "avg_clustering": 0.060144927536231886
 }

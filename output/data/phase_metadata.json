@@ -7,6 +7,21 @@
       ],
       "min_required_citations": 2,
       "papers_with_sufficient_citations": 4,
+      "papers_without_sufficient_citations": [
+        "doi:10.5555/exoplanet atmospheres.0008",
+        "doi:10.5555/exoplanet atmospheres.0009",
+        "doi:10.5555/exoplanet atmospheres.0010",
+        "doi:10.5555/exoplanet atmospheres.0015",
+        "doi:10.5555/exoplanet atmospheres.0030",
+        "doi:10.5555/exoplanet atmospheres.0034",
+        "doi:10.5555/exoplanet atmospheres.0048",
+        "doi:10.5555/exoplanet atmospheres.0051",
+        "doi:10.5555/exoplanet atmospheres.0054",
+        "doi:10.5555/exoplanet atmospheres.0055",
+        "doi:10.5555/exoplanet atmospheres.0058",
+        "doi:10.5555/exoplanet atmospheres.0063",
+        "doi:10.5555/exoplanet atmospheres.0067"
+      ],
       "total_papers": 17
     },
     "phase_3_molecules": {
@@ -17,8 +32,29 @@
       ],
       "min_required_citations": 2,
       "papers_with_sufficient_citations": 16,
+      "papers_without_sufficient_citations": [
+        "doi:10.5555/exoplanet atmospheres.0000",
+        "doi:10.5555/exoplanet atmospheres.0004",
+        "doi:10.5555/exoplanet atmospheres.0008",
+        "doi:10.5555/exoplanet atmospheres.0024",
+        "doi:10.5555/exoplanet atmospheres.0041",
+        "doi:10.5555/exoplanet atmospheres.0051",
+        "doi:10.5555/exoplanet atmospheres.0054",
+        "doi:10.5555/exoplanet atmospheres.0055",
+        "doi:10.5555/exoplanet atmospheres.0058",
+        "doi:10.5555/exoplanet atmospheres.0067",
+        "doi:10.5555/exoplanet atmospheres.0069",
+        "doi:10.5555/exoplanet atmospheres.0075",
+        "doi:10.5555/exoplanet atmospheres.0079"
+      ],
       "total_papers": 29
     }
+  },
+  "conflict_validation": {
+    "conflicts": [],
+    "issues": [],
+    "schema_version": "advanced-literature-review/cross-phase-conflicts/1",
+    "status": "not_configured"
   },
   "phase_overlap": {
     "phase_1_foundation": {
@@ -72,6 +108,7 @@
         "min_year": 2010
       },
       "end_time": 0.0,
+      "llm_filter_status": "skipped_fixture_replay",
       "llm_filters_applied": [],
       "name": "Exoplanet Atmosphere Foundation",
       "papers_after_deterministic_filters": 46,
@@ -97,6 +134,7 @@
         "min_year": 2020
       },
       "end_time": 0.0,
+      "llm_filter_status": "skipped_fixture_replay",
       "llm_filters_applied": [],
       "name": "James Webb Space Telescope Studies",
       "papers_after_deterministic_filters": 17,
@@ -123,6 +161,7 @@
         "min_year": 2015
       },
       "end_time": 0.0,
+      "llm_filter_status": "skipped_fixture_replay",
       "llm_filters_applied": [],
       "name": "Molecular Detection Studies",
       "papers_after_deterministic_filters": 29,

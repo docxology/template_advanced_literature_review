@@ -28,12 +28,13 @@ export MPLBACKEND=Agg
 find output/figures -maxdepth 1 -type f -name '*.png' -delete
 rm -f output/figures/figure_registry.json
 uv run --no-sync python scripts/01b_fixture_phase_replay.py
-uv run --no-sync python scripts/02_meta_analysis_pipeline.py
+fixture_corpus=output/data/combined_corpus.jsonl
+uv run --no-sync python scripts/02_meta_analysis_pipeline.py --corpus "$fixture_corpus"
 uv run --no-sync python scripts/04_generate_figures.py --dpi 300
-uv run --no-sync python scripts/06_fulltext_assessment.py
-uv run --no-sync python scripts/07_literature_evaluation.py --fixture-honesty
+uv run --no-sync python scripts/06_fulltext_assessment.py --corpus "$fixture_corpus"
+uv run --no-sync python scripts/07_literature_evaluation.py --corpus "$fixture_corpus" --fixture-honesty
 uv run --no-sync python scripts/08_deep_research_dispatch.py
-uv run --no-sync python scripts/09_export_bibliography.py
+uv run --no-sync python scripts/09_export_bibliography.py --corpus "$fixture_corpus"
 uv run --no-sync python scripts/05_inject_variables.py
 
 cd "$renderer"
@@ -49,8 +50,9 @@ methodological bibliography remain in [manuscript/](manuscript/README.md).
 The exported corpus bibliography under `output/data/` serves a separate
 purpose.
 
-The offline workflow uses the tracked synthetic corpus and local replay
-fixture. Live retrieval, model-backed filtering and extraction, full-text
+The offline workflow replays the tracked synthetic fixture into
+`output/data/combined_corpus.jsonl`. Analysis, availability assessment,
+evaluation, and bibliography export read that deduplicated corpus. Live retrieval, model-backed filtering and extraction, full-text
 downloads, and reproducibility scoring are optional workflows outside this
 build. A fork can configure those workflows in
 [config.yaml](manuscript/config.yaml).

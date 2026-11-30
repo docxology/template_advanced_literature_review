@@ -1,10 +1,12 @@
 % Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
-%
 \documentclass[
+  english,
 ]{article}
+\usepackage{xcolor}
 \usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
 \usepackage{iftex}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
@@ -35,7 +37,6 @@
 }{% if KOMA class
   \KOMAoptions{parskip=half}}
 \makeatother
-\usepackage{xcolor}
 \usepackage{color}
 \usepackage{fancyvrb}
 \newcommand{\VerbBar}{|}
@@ -75,41 +76,43 @@
 \newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
 \newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
 \usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
 \usepackage{etoolbox}
 \makeatletter
 \patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
 \makeatother
-% Allow footnotes in longtable head/foot
-\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
-\makesavenoteenv{longtable}
 \usepackage{graphicx}
 \makeatletter
-\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
-\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
-\makeatother
-% Scale images if necessary, so that they will not overflow the page
-% margins by default, and it is still possible to overwrite the defaults
-% using explicit options in \includegraphics[width, height, ...]{}
-\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
 % Set default figure placement to htbp
-\makeatletter
 \def\fps@figure{htbp}
 \makeatother
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off]{babel}
+\else
+\usepackage[bidi=default,shorthands=off]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
-\setcounter{secnumdepth}{5}
-\ifLuaTeX
-\usepackage[bidi=basic]{babel}
-\else
-\usepackage[bidi=default]{babel}
-\fi
-\babelprovide[main,import]{english}
-% get rid of language-specific shorthands (see #6817):
-\let\LanguageShortHands\languageshorthands
-\def\languageshorthands#1{}
+\usepackage[]{natbib}
+\bibliographystyle{plainnat}
 \makeatletter
 \@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
 \@ifpackageloaded{caption}{}{\usepackage{caption}}
@@ -144,14 +147,13 @@
 \floatname{codelisting}{Listing}
 \newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
 \makeatother
-\ifLuaTeX
-  \usepackage{selnolig}  % disable illegal ligatures
-\fi
-\usepackage[]{natbib}
-\bibliographystyle{plainnat}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
 \hypersetup{
   pdftitle={A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres},
   pdfauthor={Daniel Ari Friedman},
@@ -159,12 +161,24 @@
   colorlinks=true,linkcolor=red,urlcolor=red,citecolor=red,anchorcolor=red,filecolor=red,
   pdfcreator={LaTeX via pandoc}}
 
+\ifXeTeX
+\special{pdf:trailerid [ <302c7eb13180cd41a92eeed738eb246f> <302c7eb13180cd41a92eeed738eb246f> ]}
+\fi
+\ifPDFTeX
+\pdftrailerid{}
+\pdftrailer{/ID [ <302c7eb13180cd41a92eeed738eb246f> <302c7eb13180cd41a92eeed738eb246f> ]}
+\fi
+\ifLuaTeX
+\pdfvariable trailerid {[ <302c7eb13180cd41a92eeed738eb246f> <302c7eb13180cd41a92eeed738eb246f> ]}
+\fi
+
 \title{A Reproducible Multi-Phase Literature-Review Pipeline for
 Exoplanet Atmospheres}
 \author{Daniel Ari Friedman}
 \date{}
 
-\IfFileExists{seqsplit.sty}{\usepackage{seqsplit}}{\newcommand{\seqsplit}[1]{#1}}
+\IfFileExists{seqsplit.sty}{\usepackage{seqsplit}}{}
+\providecommand{\seqsplit}[1]{#1}
 \protected\def\breakseq#1{\seqsplit{#1}}
 \protected\def\breaktt#1{\begingroup\ttfamily\seqsplit{#1}\endgroup}
 \title{A Reproducible Multi-Phase Literature-Review Pipeline for Exoplanet Atmospheres}
@@ -268,6 +282,10 @@ Exoplanet Atmospheres}
 % Network and graph operators
 \DeclareMathOperator{\PageRank}{PageRank}  % PageRank operator
 
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,breaknonspaceingroup=true,breaksymbolleft={},breaksymbolright={},breakanywheresymbolpre={},breakanywheresymbolpost={}}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{}
+
 \begin{document}
 \begin{titlepage}
 \centering
@@ -312,16 +330,19 @@ reusable computation is tested in \texttt{src/}.
 The manuscript is generated from configuration and recorded artifacts.
 Offline runs use a clearly labelled synthetic fixture corpus with
 reserved identifiers and generated authors; they exercise pipeline
-behavior and are not evidence about \{\{SEARCH\_TERM\}\}. Live runs must
-retain retrieval reports, source provenance, claim classifications, and
-the exact configuration needed to interpret reported results.
+behavior and are not evidence about exoplanet atmospheres. Live runs
+must retain retrieval reports, source provenance, claim classifications,
+and the exact configuration needed to interpret reported results.
 
 The contribution is therefore infrastructural: it makes phase-aware
 search design, evidence boundaries, accessibility metadata, and
 reproducibility checks explicit while leaving domain claims subject to
 source-backed review.
 
-\textbf{Keywords:} \{\{KEYWORDS\_LIST\}\}
+\textbf{Keywords:} exoplanet atmospheres, literature review pipeline,
+systematic-review reporting, multi-phase search, LLM filtering, James
+Webb Space Telescope, atmospheric composition, transit spectroscopy,
+bibliometrics, cross-validation
 
 \newpage
 
@@ -344,8 +365,8 @@ eligibility criteria, search dates, source coverage, screening
 procedures, and a domain-appropriate synthesis plan before its results
 are interpreted.
 
-The bundled configuration targets \textbf{\{\{SEARCH\_TERM\_TITLE\}\}}.
-It defines three ordered phases for foundational methods, JWST-era
+The bundled configuration targets \textbf{Exoplanet Atmospheres}. It
+defines three ordered phases for foundational methods, JWST-era
 observations, and molecular detection. The phase labels are
 configuration, not conclusions: a live review must justify its
 boundaries and update its claim ledger when the domain or search
@@ -421,8 +442,8 @@ orchestration, and boundary I/O.
   LLM outputs remain explicitly pending.
 \item
   \textbf{Visualization} (\breaktt{04\_generate\_figures.py}) renders
-  figures from analysis artifacts and records source paths, hashes,
-  captions, and alt text in the figure registry.
+  figures from analysis artifacts and records each figure's label,
+  caption, filename, and generating stage in the figure registry.
 \item
   \textbf{Manuscript hydration} (\breaktt{05\_inject\_variables.py})
   computes variables from outputs and writes rendered Markdown without
@@ -465,7 +486,7 @@ replay.
 
 \subsection{Configuration surface}\label{configuration-surface}
 
-\breaktt{manuscript/config.yaml} owns search terms, engines, phase
+\breaktt{docs/manuscript/config.yaml} owns search terms, engines, phase
 boundaries, filters, sampling seeds, full-text policy, embedding
 settings, knowledge-graph settings, hypotheses, and subfield taxonomy.
 \breaktt{domain\_profile.yaml} owns package and gate expectations;
@@ -478,9 +499,9 @@ fixture/synthetic status of manuscript-facing claims.
 \section{Retrieval and
 De-duplication}\label{retrieval-and-de-duplication}
 
-Retrieval dispatches the configured query across \{\{N\_ENGINES\}\}
-independent literature engines (\{\{ENGINE\_LIST\}\}). Each engine is an
-isolated adapter exposing a uniform
+Retrieval dispatches the configured query across 4 independent
+literature engines (arXiv, OpenAlex, Semantic Scholar, and Crossref).
+Each engine is an isolated adapter exposing a uniform
 \texttt{search(query)\ -\textgreater{}\ list{[}Record{]}} interface;
 engines that are keyless --- arXiv, OpenAlex \citep{priem2022openalex},
 Crossref \citep{hendricks2020crossref}, PubMed/Entrez
@@ -513,20 +534,22 @@ error handling. All functions accept an injectable \texttt{base\_url}
 parameter for hermetic testing with \breaktt{pytest-httpserver} --- no
 engine hardcodes its URL inside the function body.
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Engine
+E\allowbreak{}n\allowbreak{}g\allowbreak{}i\allowbreak{}n\allowbreak{}e
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Rate limit
+R\allowbreak{}a\allowbreak{}t\allowbreak{}e
+l\allowbreak{}i\allowbreak{}m\allowbreak{}i\allowbreak{}t
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Pagination
+P\allowbreak{}a\allowbreak{}g\allowbreak{}i\allowbreak{}n\allowbreak{}a\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Auth
+A\allowbreak{}u\allowbreak{}t\allowbreak{}h
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -547,6 +570,7 @@ Europe PMC & about 10 req/s (undocumented hard limit) & Up to
 bioRxiv/medRxiv & No documented limit & 100/page fixed, cursor &
 Keyless \\
 \end{longtable}
+}
 
 Every new search writes \breaktt{output/data/retrieval\_report.json}, a
 timestamp-free report that records each attempted, skipped, or failed
@@ -566,20 +590,19 @@ records share a canonical identifier they are merged, keeping the
 version with the most complete metadata (a count of non-None optional
 fields). The DOI is normalized: case-folded, resolver-prefix stripped,
 so the same paper returned by two engines under case/format-variant DOIs
-merges. For this run, \{\{DOI\_COUNT\}\} records carry DOIs,
-\{\{OPENALEX\_ID\_COUNT\}\} carry OpenAlex IDs, and
-\{\{ARXIV\_ID\_COUNT\}\} carry arXiv IDs. The de-duplicated corpus for
-this run holds \(N = {{CORPUS_SIZE}}\) records published across
-\{\{YEAR\_START\}\}--\{\{YEAR\_END\}\}.
+merges. For this run, 46 records carry DOIs, 5 carry OpenAlex IDs, and 0
+carry arXiv IDs. The de-duplicated corpus for this run holds \(N = 46\)
+records published across 2010--2023.
 
 \subsection{Relevance Filtering}\label{relevance-filtering}
 
 After de-duplication, a relevance filter drops papers whose title and
-abstract contain none of the configured relevance keywords
-(\{\{KEYWORDS\_RELEVANCE\}\}). Keywords are matched case-insensitively;
-an empty keyword list is treated as no filter to avoid silently wiping
-the corpus. A year filter then excludes papers published before the
-configured start year (\{\{YEAR\_START\}\}).
+abstract contain none of the configured relevance keywords (exoplanet,
+atmosphere, transit spectroscopy, JWST, molecular detection, atmospheric
+composition). Keywords are matched case-insensitively; an empty keyword
+list is treated as no filter to avoid silently wiping the corpus. A year
+filter then excludes papers published before the configured start year
+(2010).
 
 \newpage
 
@@ -601,23 +624,20 @@ the offline default still reports coverage. For this run:
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Abstract coverage}: \{\{ABSTRACT\_COVERAGE\_PCT\}\}\% of
-  records (\{\{ABSTRACT\_COUNT\}\} of \{\{CORPUS\_SIZE\}\}) carry an
-  abstract; \{\{NO\_ABSTRACT\_COUNT\}\} records lack one.
+  \textbf{Abstract coverage}: 100.0\% of records (46 of
+
+  46) carry an abstract; 0 records lack one.
 \item
-  \textbf{Open-access status}: \{\{OA\_PCT\}\}\% of records are open
-  access (\{\{OA\_COUNT\}\} records); the remainder are closed or
-  unknown.
+  \textbf{Open-access status}: 43.5\% of records are open access (20
+  records); the remainder are closed or unknown.
 \item
-  \textbf{PDF availability}: \{\{PDF\_AVAIL\_PCT\}\}\% of records
-  (\{\{PDF\_AVAIL\_COUNT\}\}) have a direct PDF link;
-  \{\{PUBLISHER\_PDF\_COUNT\}\} have a publisher PDF, and
-  \{\{NO\_FULLTEXT\_COUNT\}\} have no full-text source available.
+  \textbf{PDF availability}: 43.5\% of records (20) have a direct PDF
+  link; 20 have a publisher PDF, and 26 have no full-text source
+  available.
 \end{itemize}
 
-The identifier coverage for this corpus is: \{\{DOI\_COUNT\}\} DOIs,
-\{\{OPENALEX\_ID\_COUNT\}\} OpenAlex IDs, and \{\{ARXIV\_ID\_COUNT\}\}
-arXiv IDs. DOI coverage dominates and supports cross-engine
+The identifier coverage for this corpus is: 46 DOIs, 5 OpenAlex IDs, and
+0 arXiv IDs. DOI coverage dominates and supports cross-engine
 de-duplication.
 
 \subsection{Language and Entity
@@ -626,11 +646,13 @@ Extraction}\label{language-and-entity-extraction}
 Titles, abstracts, and (when present) full text are tokenized and
 reduced to keyphrases and named entities by offline, dependency-light
 extractors --- no mandatory LLM. Term-frequency statistics drive a
-TF-IDF representation over a \{\{NUM\_VOCAB\_FEATURES\}\}-feature
-vocabulary. The most frequent terms in the corpus are:
-\{\{TOP\_VOCAB\_TERMS\}\}. These terms reflect the configured domain and
-the records retained by the retrieval and filtering policy;
-fixture-derived terms are not evidence about the live field.
+TF-IDF representation over a 137-feature vocabulary. The most frequent
+terms in the corpus are: atmospheric, uncertainty, spectra, temperature,
+abundance, coverage, opacity, sources, analysis, assumptions, observed,
+retrievals, models, stellar, across, evaluated, retrieval, structure,
+composition, jwst. These terms reflect the configured domain and the
+records retained by the retrieval and filtering policy; fixture-derived
+terms are not evidence about the live field.
 
 \subsection{Embeddings}\label{embeddings}
 
@@ -640,12 +662,11 @@ truncated SVD, i.e.~latent semantic analysis
 \citep{deerwester1990indexing}. The embedding dimensionality is 50
 components (configurable via
 \breaktt{project\_config.embeddings.n\_components}), and the TF-IDF
-vocabulary is capped at \{\{NUM\_VOCAB\_FEATURES\}\} features
-(configurable via \breaktt{project\_config.embeddings.max\_features}).
-The embedding is byte-stable across runs: the same input text always
-yields identical vectors, so the derived similarity matrix,
-nearest-neighbour lists, clusters, and two-dimensional projection are
-all reproducible.
+vocabulary is capped at 137 features (configurable via
+\breaktt{project\_config.embeddings.max\_features}). The embedding is
+byte-stable across runs: the same input text always yields identical
+vectors, so the derived similarity matrix, nearest-neighbour lists,
+clusters, and two-dimensional projection are all reproducible.
 
 An optional transformer backend can be enabled by setting
 \breaktt{project\_config.embeddings.method:\ transformer} (requires the
@@ -666,40 +687,36 @@ Analysis}\label{bibliometric-and-temporal-analysis}
 Descriptive statistics summarize the corpus along every available axis:
 counts by year, venue, and author; citation-count distributions; and
 author productivity. Temporal analysis fits the publication time series,
-reporting a compound annual growth rate of \{\{CAGR\_PCT\}\}\% across
-\{\{YEAR\_START\}\}--\{\{YEAR\_END\}\} (a span of \{\{YEAR\_SPAN\}\}
-years), with a mean year-over-year growth rate of
-\{\{MEAN\_YOY\_GROWTH\_PCT\}\}\% and a doubling time of
-\{\{DOUBLING\_TIME\}\} years. The peak publication year is
-\{\{PEAK\_YEAR\}\} with \{\{PEAK\_YEAR\_PUBS\}\} records.
+reporting a compound annual growth rate of 12.27\% across 2010--2023 (a
+span of 13 years), with a mean year-over-year growth rate of 63.3\% and
+a doubling time of 1.4 years. The peak publication year is 2023 with 9
+records.
 
 \subsection{Growth Metrics}\label{growth-metrics}
 
 The compound annual growth rate (CAGR) is computed as:
 
-\[
-\text{CAGR} = \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(\text{year span})} - 1
-\]
+\[\text{CAGR} = \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(\text{year span})} - 1\]
 
 where \(N_{\text{start}}\) is the publication count in the first year
-(\{\{YEAR\_START\}\}) and \(N_{\text{end}}\) is the count in the last
-year (\{\{YEAR\_END\}\}). The mean year-over-year growth rate
-\(\bar{g}\) is the arithmetic mean of annual ratios. The doubling time
-is \(t_d = \ln(2) / \ln(1 + \text{CAGR})\). These metrics are stored in
+(2010) and \(N_{\text{end}}\) is the count in the last year (2023). The
+mean year-over-year growth rate \(\bar{g}\) is the arithmetic mean of
+annual ratios. The doubling time is
+\(t_d = \ln(2) / \ln(1 + \text{CAGR})\). These metrics are stored in
 \breaktt{temporal\_analysis.json} and injected into the manuscript at
 render time.
 
 \subsection{Subfield Classification}\label{subfield-classification}
 
-Subfield classification assigns each record to one of
-\{\{N\_SUBFIELDS\}\} configurable buckets (\{\{SUBFIELD\_LIST\}\}) by
-priority-aware keyword matching; the taxonomy is defined entirely in
-configuration (\breaktt{project\_config.subfield\_keywords}). The largest
-bucket is \textbf{\{\{TOP\_SUBFIELD\}\}} at \{\{TOP\_SUBFIELD\_PCT\}\}\%
-of the classified corpus. A per-subfield temporal breakdown
-(\breaktt{subfield\_timeline.json}) tracks how each sub-area has grown
-over time, enabling identification of emerging or declining research
-threads.
+Subfield classification assigns each record to one of 4 configurable
+buckets (Observational Methods, Atmospheric Molecules, Jwst Instruments,
+and Theoretical Modeling) by priority-aware keyword matching; the
+taxonomy is defined entirely in configuration
+(\breaktt{project\_config.subfield\_keywords}). The largest bucket is
+\textbf{Observational Methods} at 50.0\% of the classified corpus. A
+per-subfield temporal breakdown (\breaktt{subfield\_timeline.json})
+tracks how each sub-area has grown over time, enabling identification of
+emerging or declining research threads.
 
 \subsection{Topic Modeling}\label{topic-modeling}
 
@@ -709,11 +726,11 @@ implemented with scikit-learn \citep{pedregosa2011scikit}. NMF
 decomposes the document-term matrix
 \(\mathbf{V} \approx \mathbf{W} \mathbf{H}\), where \(\mathbf{W}\) is
 the document-topic matrix and \(\mathbf{H}\) is the topic-term matrix.
-The factorization extracts \{\{NUM\_TOPICS\}\} latent topics that
-cross-cut the keyword taxonomy. The random seed is fixed at 42 for
-reproducibility. The reporting follows established systematic-review
-practice \citep{page2021prisma}, with every figure and statistic
-traceable to a committed artifact.
+The factorization extracts 5 latent topics that cross-cut the keyword
+taxonomy. The random seed is fixed at 42 for reproducibility. The
+reporting follows established systematic-review practice
+\citep{page2021prisma}, with every figure and statistic traceable to a
+committed artifact.
 
 \newpage
 
@@ -725,10 +742,10 @@ bibliometrics to hypothesis-level evidence. For each eligible record, a
 local language model (Ollama, default model \texttt{gemma3:4b}) extracts
 structured \emph{assertions}. Each assertion encodes a direction
 (supports, contradicts, or neutral), a confidence score, and a short
-natural-language justification against one of the \{\{N\_HYPOTHESES\}\}
-hypotheses declared in configuration. Assertions are serialized as
-RDF-compatible nanopublications \citep{kuhn2016decentralized} and scored
-by a citation-weighted evidence function.
+natural-language justification against one of the 4 hypotheses declared
+in configuration. Assertions are serialized as RDF-compatible
+nanopublications \citep{kuhn2016decentralized} and scored by a
+citation-weighted evidence function.
 
 \subsection{Assertion Model}\label{assertion-model}
 
@@ -748,11 +765,9 @@ Each assertion \(a\) encodes:
 
 The evidence score for hypothesis \(H\) is:
 
-\[
-\text{score}(H) = \frac{\sum_{a \in A(H)^+} c_a \cdot \log(1 + n_{\text{cites}}(a)) -
+\[\text{score}(H) = \frac{\sum_{a \in A(H)^+} c_a \cdot \log(1 + n_{\text{cites}}(a)) -
 \sum_{a \in A(H)^-} c_a \cdot \log(1 + n_{\text{cites}}(a))}
-{\sum_{a \in A(H)} c_a \cdot \log(1 + n_{\text{cites}}(a))}
-\]
+{\sum_{a \in A(H)} c_a \cdot \log(1 + n_{\text{cites}}(a))}\]
 
 where \(A(H)^+\) is the set of supporting assertions and \(A(H)^-\) the
 contradicting ones. The score ranges from \(-1\) (all evidence
@@ -765,7 +780,7 @@ are appended to \breaktt{nanopublications.jsonl} at configurable
 checkpoint intervals (default: 50 papers). On restart, already-processed
 papers are skipped automatically, so a long extraction run that is
 interrupted can resume without re-processing. The
-\breaktt{-\/-clear-assertions} flag discards previous results for a fresh
+\texttt{-\/-clear-assertions} flag discards previous results for a fresh
 start.
 
 \subsection{Gating and Defaults}\label{gating-and-defaults}
@@ -778,7 +793,9 @@ citation-weighted assertions. The hypotheses themselves, including their
 names and scope, come from configuration and are reported regardless of
 whether scoring has run.
 
-The hypotheses explored in this instance are: \{\{HYPOTHESIS\_LIST\}\}.
+The hypotheses explored in this instance are: H1 JWST Atmospheric
+Characterization; H2 Molecular Diversity Detection; H3 Cross-Method
+Consistency; H4 Theoretical-Observational Agreement.
 
 \newpage
 
@@ -792,8 +809,8 @@ deterministically from the analysis artifacts: subfield distributions,
 the publication growth curve, the citation network, topic-term bars, a
 term cloud, and embedding projections. All figures use a
 colourblind-safe palette (Wong 2011, 8 colours) with high-contrast
-labels at \(\geq 16\)pt. This run produced \{\{NUM\_FIGURES\}\} figures
-at 300 DPI. The full figure set includes:
+labels at \(\geq 16\)pt. This run produced 18 figures at 300 DPI. The
+full figure set includes:
 
 \begin{itemize}
 \tightlist
@@ -804,21 +821,28 @@ at 300 DPI. The full figure set includes:
   \textbf{Temporal}: growth curve and subfield timeline ((Figure growth
   curve; Figure subfield timeline))
 \item
+  \textbf{Descriptive}: citation distribution, top venues, and author
+  productivity ((Figure citation distribution; Figure top venues; Figure
+  author productivity))
+\item
   \textbf{Citation network}: network layout and degree distribution
   ((Figure citation network; Figure degree distribution))
 \item
-  \textbf{Hypothesis}: dashboard and evidence timeline ((Figure
-  hypothesis dashboard))
+  \textbf{Hypothesis}: evidence dashboard ((Figure hypothesis
+  dashboard))
 \item
   \textbf{Text analytics}: word cloud, topic-term bars, PCA embeddings,
   term heatmap, dendrogram, and co-occurrence matrix ((Figure word
   cloud; Figure topic term bars; Figure pca embeddings; Figure term
   heatmap; Figure dendrogram; Figure cooccurrence matrix))
+\item
+  \textbf{Entities}: named-entity bar chart and similar-document pairs
+  ((Figure entity bar chart; Figure similarity heatmap))
 \end{itemize}
 
 Each figure is registered in \breaktt{figure\_registry.json} with its
-source data file, generation parameters, and SHA-256 hash, binding the
-visual output to the exact pipeline run.
+label, caption, filename, and generating stage, binding the visual
+output to the analysis artifacts of the exact pipeline run.
 
 \subsection{Variable Injection}\label{variable-injection}
 
@@ -832,14 +856,15 @@ the rendered document is guaranteed to trace to a committed artifact.
 Re-running the pipeline after a configuration change re-computes the
 values and re-targets the prose automatically.
 
-The injection system computes variables from seven sources:
+The injection system computes variables from the configuration and
+generated artifacts, including:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \breaktt{manuscript/config.yaml}: search term, engine roster, subfield
-  taxonomy, hypotheses
+  \breaktt{docs/manuscript/config.yaml}: search term, engine roster,
+  subfield taxonomy, hypotheses
 \item
   \texttt{corpus.jsonl}: corpus size
 \item
@@ -887,10 +912,10 @@ onwards.
 \textbf{Deterministic Filters:} - Minimum year: 2010 - Maximum year:
 2026 - Minimum citation count: 0 (inclusive to capture recent work)
 
-\textbf{Results:} \{\{PHASE\_1\_PAPERS\}\} papers discovered, forming
-the foundational knowledge base for the review. This phase captures the
-broadest scope of atmospheric research, from observational
-characterizations to theoretical modeling studies.
+\textbf{Results:} 46 papers discovered, forming the foundational
+knowledge base for the review. This phase captures the broadest scope of
+atmospheric research, from observational characterizations to
+theoretical modeling studies.
 
 \subsubsection{Phase 2: James Webb Space Telescope
 Studies}\label{phase-2-james-webb-space-telescope-studies}
@@ -911,10 +936,10 @@ pre-launch calibration papers) - Maximum year: 2026
 
 \textbf{Dependencies:} Builds on Phase 1 foundational papers.
 
-\textbf{Results:} \{\{PHASE\_2\_PAPERS\}\} papers after deterministic
-filtering. This phase targets records associated with JWST-era
-observations and analysis. Any claim about instrumental capability or
-scientific findings requires live, source-backed review.
+\textbf{Results:} 17 papers after deterministic filtering. This phase
+targets records associated with JWST-era observations and analysis. Any
+claim about instrumental capability or scientific findings requires
+live, source-backed review.
 
 \subsubsection{Phase 3: Molecular Detection
 Studies}\label{phase-3-molecular-detection-studies}
@@ -938,33 +963,29 @@ configured domain.
 
 \textbf{Dependencies:} Builds on both Phase 1 and Phase 2 papers.
 
-\textbf{Results:} \{\{PHASE\_3\_PAPERS\}\} papers covering molecular
-detection across diverse exoplanet populations, from hot Jupiters to
-terrestrial worlds.
+\textbf{Results:} 29 papers covering molecular detection across diverse
+exoplanet populations, from hot Jupiters to terrestrial worlds.
 
 \subsection{Cross-Phase Analysis}\label{cross-phase-analysis}
 
 \subsubsection{Phase Overlap}\label{phase-overlap}
 
 The three phases produced complementary but overlapping corpora, with
-\{\{CROSS\_PHASE\_OVERLAP\_PCT\}\}\% average Jaccard similarity between
-phases. Papers discovered in multiple phases are tracked with full
-provenance, enabling analysis of papers that span multiple research
-paradigms.
+49.5\% average Jaccard similarity between phases. Papers discovered in
+multiple phases are tracked with full provenance, enabling analysis of
+papers that span multiple research paradigms.
 
 \subsubsection{Citation Validation}\label{citation-validation}
 
-Cross-phase citation analysis records that
-\{\{CROSS\_PHASE\_CITATION\_RATE\}\}\% of later-phase papers cite
-foundational work from Phase 1. This is a descriptive connection
+Cross-phase citation analysis records that 39.4\% of later-phase papers
+cite foundational work from Phase 1. This is a descriptive connection
 statistic for the retained corpus; it does not establish methodological
 coherence across the field.
 
 \subsubsection{Combined Corpus}\label{combined-corpus}
 
-The deduplicated combined corpus contains \{\{CORPUS\_SIZE\}\} unique
-papers spanning \{\{YEAR\_START\}\}--\{\{YEAR\_END\}\}
-(\{\{YEAR\_SPAN\}\} years). It provides a multi-phase description of the
+The deduplicated combined corpus contains 46 unique papers spanning
+2010--2023 (13 years). It provides a multi-phase description of the
 retained retrieval slice, not a field-wide account.
 
 \subsection{LLM-Based Content
@@ -987,22 +1008,40 @@ Three LLM-based content filters were designed for this review:
   focused on detecting and measuring specific atmospheric molecules.
 \end{enumerate}
 
-These filters are configurable through \breaktt{manuscript/config.yaml}
-and can be enabled for specific phases or applied across the entire
-corpus. When enabled, they use a local Ollama LLM instance for
-cost-effective, privacy-preserving content classification.
+These filters are configurable through
+\breaktt{docs/manuscript/config.yaml} and can be enabled for specific
+phases or applied across the entire corpus. When enabled, they use a
+local Ollama LLM instance for cost-effective, privacy-preserving content
+classification.
 
 \newpage
 
 \section{Results: Hypotheses and
 Evidence}\label{results-hypotheses-and-evidence}
 
-The configuration declares \{\{N\_HYPOTHESES\}\} hypotheses about
-exoplanet atmospheric research. Their names, scopes, relevant phases,
-and scores are emitted from the knowledge-graph artifacts rather than
-typed into the manuscript.
+The configuration declares 4 hypotheses about exoplanet atmospheric
+research. Their names, scopes, relevant phases, and scores are emitted
+from the knowledge-graph artifacts rather than typed into the
+manuscript.
 
-\{\{HYPOTHESIS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+ID &
+H\allowbreak{}y\allowbreak{}p\allowbreak{}o\allowbreak{}t\allowbreak{}h\allowbreak{}e\allowbreak{}s\allowbreak{}i\allowbreak{}s
+& S\allowbreak{}c\allowbreak{}o\allowbreak{}p\allowbreak{}e &
+E\allowbreak{}v\allowbreak{}i\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}c\allowbreak{}e
+s\allowbreak{}c\allowbreak{}o\allowbreak{}r\allowbreak{}e \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+H1 & JWST Atmospheric Characterization & observational & pending \\
+H2 & Molecular Diversity Detection & chemical & pending \\
+H3 & Cross-Method Consistency & methodological & pending \\
+H4 & Theoretical-Observational Agreement & theoretical & pending \\
+\end{longtable}
+}
 
 Scores are descriptive evidence summaries, not calibrated probabilities
 or causal effects. If the knowledge-graph stage is disabled, if a live
@@ -1039,60 +1078,94 @@ cannot establish any of these hypotheses.
 
 \section{Results: Field Overview}\label{results-field-overview}
 
-The de-duplicated corpus for \textbf{\{\{SEARCH\_TERM\_TITLE\}\}}
-contains \(N = {{CORPUS_SIZE}}\) records spanning
-\{\{YEAR\_START\}\}--\{\{YEAR\_END\}\} (\{\{YEAR\_SPAN\}\} years).
-Publication volume grows at a compound annual rate of
-\{\{CAGR\_PCT\}\}\% (mean year-over-year growth
-\{\{MEAN\_YOY\_GROWTH\_PCT\}\}\%, doubling time \{\{DOUBLING\_TIME\}\}
-years), peaking in \{\{PEAK\_YEAR\}\} with \{\{PEAK\_YEAR\_PUBS\}\}
-records that year. The growth curve is a first-order descriptive summary
-of the retained corpus; it is not a field-wide estimate of research
-activity.
+The de-duplicated corpus for \textbf{Exoplanet Atmospheres} contains
+\(N = 46\) records spanning 2010--2023 (13 years). Publication volume
+grows at a compound annual rate of 12.27\% (mean year-over-year growth
+63.3\%, doubling time 1.4 years), peaking in 2023 with 9 records that
+year. The growth curve is a first-order descriptive summary of the
+retained corpus; it is not a field-wide estimate of research activity.
 
 \begin{figure}
 \centering
-\includegraphics{../figures/growth_curve.png}
-\caption{Publication growth curve for \{\{SEARCH\_TERM\_TITLE\}\}.
-Annual publication counts (bars) and cumulative total (line) show
-sustained growth from \{\{YEAR\_START\}\} through \{\{YEAR\_END\}\},
-peaking in \{\{PEAK\_YEAR\}\}.}\label{fig:growth_curve}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Publication growth
+curve for Exoplanet Atmospheres. Annual publication counts (bars) and
+cumulative total (line) show sustained growth from 2010 through 2023,
+peaking in 2023.}]{../figures/growth_curve.png}}
+\caption{Publication growth curve for Exoplanet Atmospheres. Annual
+publication counts (bars) and cumulative total (line) show sustained
+growth from 2010 through 2023, peaking in 2023.}\label{fig:growth_curve}
 \end{figure}
 
 \subsection{RQ1: Field Size and Growth}\label{rq1-field-size-and-growth}
 
-The temporal analysis describes a retained literature slice spanning
-\{\{YEAR\_SPAN\}\} years. The compound annual growth rate of
-\{\{CAGR\_PCT\}\}\% implies a corpus doubling time of approximately
-\{\{DOUBLING\_TIME\}\} years under the configured retrieval and indexing
-conditions. The peak year \{\{PEAK\_YEAR\}\} contains
-\{\{PEAK\_YEAR\_PUBS\}\} retained records; that count may reflect both
-publication activity and delays or differences in source indexing, so it
-should not be interpreted as a causal trend without a live coverage
-audit.
+The temporal analysis describes a retained literature slice spanning 13
+years. The compound annual growth rate of 12.27\% implies a corpus
+doubling time of approximately 1.4 years under the configured retrieval
+and indexing conditions. The peak year 2023 contains 9 retained records;
+that count may reflect both publication activity and delays or
+differences in source indexing, so it should not be interpreted as a
+causal trend without a live coverage audit.
 
 \textbf{Table 1. Top publication years.}
 
-\{\{YEAR\_COUNT\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Y\allowbreak{}e\allowbreak{}a\allowbreak{}r &
+P\allowbreak{}u\allowbreak{}b\allowbreak{}l\allowbreak{}i\allowbreak{}c\allowbreak{}a\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+2010 & 2 \\
+2011 & 3 \\
+2012 & 3 \\
+2013 & 2 \\
+2014 & 3 \\
+2016 & 3 \\
+2017 & 3 \\
+2018 & 5 \\
+2021 & 6 \\
+2023 & 9 \\
+\end{longtable}
+}
 
 \subsection{RQ2: Subfield Composition}\label{rq2-subfield-composition}
 
-Records distribute across the \{\{N\_SUBFIELDS\}\} configured subfields
-as shown in Table 2, with \textbf{\{\{TOP\_SUBFIELD\}\}} the largest
-bucket at \{\{TOP\_SUBFIELD\_PCT\}\}\% of the classified corpus. The
-dominance of \{\{TOP\_SUBFIELD\}\} is a property of the configured
-taxonomy and retained corpus. It is not a domain prevalence estimate
-without a live, source-backed review and a documented coverage
-assessment.
+Records distribute across the 4 configured subfields as shown in Table
+2, with \textbf{Observational Methods} the largest bucket at 50.0\% of
+the classified corpus. The dominance of Observational Methods is a
+property of the configured taxonomy and retained corpus. It is not a
+domain prevalence estimate without a live, source-backed review and a
+documented coverage assessment.
 
 \textbf{Table 2. Subfield distribution.}
 
-\{\{SUBFIELD\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+S\allowbreak{}u\allowbreak{}b\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}l\allowbreak{}d
+&
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}s
+& S\allowbreak{}h\allowbreak{}a\allowbreak{}r\allowbreak{}e \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Observational Methods & 23 & 50.0\% \\
+Atmospheric Molecules & 7 & 15.2\% \\
+Jwst Instruments & 9 & 19.6\% \\
+Theoretical Modeling & 7 & 15.2\% \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/field_summary.png}
-\caption{Field summary dashboard for \{\{SEARCH\_TERM\_TITLE\}\}. The
+\pandocbounded{\includegraphics[keepaspectratio,alt={Field summary
+dashboard for Exoplanet Atmospheres. The dashboard combines corpus size,
+temporal range, subfield distribution, and key bibliometric indicators
+in a single overview panel.}]{../figures/field_summary.png}}
+\caption{Field summary dashboard for Exoplanet Atmospheres. The
 dashboard combines corpus size, temporal range, subfield distribution,
 and key bibliometric indicators in a single overview
 panel.}\label{fig:field_summary}
@@ -1100,71 +1173,114 @@ panel.}\label{fig:field_summary}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/subfield_distribution.png}
-\caption{Subfield distribution for \{\{SEARCH\_TERM\_TITLE\}\}. The
-\{\{N\_SUBFIELDS\}\}-bucket taxonomy shows the relative weight of each
-configured sub-area, with \{\{TOP\_SUBFIELD\}\} dominant at
-\{\{TOP\_SUBFIELD\_PCT\}\}\%.}\label{fig:subfield_distribution}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Subfield
+distribution for Exoplanet Atmospheres. The 4-bucket taxonomy shows the
+relative weight of each configured sub-area, with Observational Methods
+dominant at 50.0\%.}]{../figures/subfield_distribution.png}}
+\caption{Subfield distribution for Exoplanet Atmospheres. The 4-bucket
+taxonomy shows the relative weight of each configured sub-area, with
+Observational Methods dominant at
+50.0\%.}\label{fig:subfield_distribution}
 \end{figure}
 
 \newpage
 
 \begin{figure}
 \centering
-\includegraphics{../figures/subfield_timeline.png}
-\caption{Subfield timeline for \{\{SEARCH\_TERM\_TITLE\}\}. Stacked
-annual publication counts by subfield show how each sub-area has evolved
-over time, revealing emerging and declining research
+\pandocbounded{\includegraphics[keepaspectratio,alt={Subfield timeline
+for Exoplanet Atmospheres. Stacked annual publication counts by subfield
+show how each sub-area has evolved over time, revealing emerging and
+declining research threads.}]{../figures/subfield_timeline.png}}
+\caption{Subfield timeline for Exoplanet Atmospheres. Stacked annual
+publication counts by subfield show how each sub-area has evolved over
+time, revealing emerging and declining research
 threads.}\label{fig:subfield_timeline}
 \end{figure}
 
 \subsection{Identifier and Full-Text
 Coverage}\label{identifier-and-full-text-coverage}
 
-The corpus has measurable identifier coverage: \{\{DOI\_COUNT\}\} of
-\{\{CORPUS\_SIZE\}\} records (\{\{PCT\_WITH\_DOI\}\}\%) carry DOIs,
-supporting cross-engine de-duplication. OpenAlex IDs are present for
-\{\{OPENALEX\_ID\_COUNT\}\} records. Abstract coverage stands at
-\{\{ABSTRACT\_COVERAGE\_PCT\}\}\% (\{\{ABSTRACT\_COUNT\}\} records),
-which limits the text analytics to that subset. Open-access status is
-confirmed for \{\{OA\_PCT\}\}\% of records, and
-\{\{PDF\_AVAIL\_PCT\}\}\% have a direct PDF link.
+The corpus has measurable identifier coverage: 46 of 46 records
+(100.0\%) carry DOIs, supporting cross-engine de-duplication. OpenAlex
+IDs are present for 5 records. Abstract coverage stands at 100.0\% (46
+records), which limits the text analytics to that subset. Open-access
+status is confirmed for 43.5\% of records, and 43.5\% have a direct PDF
+link.
 
 \subsection{Descriptive Bibliometrics}\label{descriptive-bibliometrics}
 
-The corpus spans \{\{UNIQUE\_AUTHORS\}\} unique authors across
-\{\{CORPUS\_SIZE\}\} papers, yielding a mean of
-\{\{PAPERS\_PER\_AUTHOR\_MEAN\}\} papers per author. Citation counts
-range from zero to \{\{CITATION\_MAX\}\} (mean \{\{CITATION\_MEAN\}\},
-median \{\{CITATION\_MEDIAN\}\}), with a total of
-\{\{CITATION\_TOTAL\}\} citations across the corpus. The Gini
-coefficient of citation concentration is \{\{GINI\_COEFFICIENT\}\}. This
-statistic describes concentration within the retained corpus and should
-not be generalized to citation behavior in the field.
+The corpus spans 104 unique authors across 46 papers, yielding a mean of
+1.30 papers per author. Citation counts range from zero to 110 (mean
+30.0, median 25.0), with a total of 1,381 citations across the corpus.
+The Gini coefficient of citation concentration is 0.474. This statistic
+describes concentration within the retained corpus and should not be
+generalized to citation behavior in the field.
 
 \textbf{Table 3. Citation count distribution.}
 
-\{\{CITATION\_DIST\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+C\allowbreak{}i\allowbreak{}t\allowbreak{}a\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n\allowbreak{}s
+&
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}s \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 & 0 \\
+1-9 & 12 \\
+10-49 & 24 \\
+50-99 & 9 \\
+100-499 & 1 \\
+500+ & 0 \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/citation_distribution.png}
-\caption{Citation distribution for \{\{SEARCH\_TERM\_TITLE\}\}. The
-histogram shows the number of papers in each citation-count bucket, with
-the Gini coefficient annotated. The distribution is a descriptive
-property of the retained corpus.}\label{fig:citation_distribution}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Citation
+distribution for Exoplanet Atmospheres. The histogram shows the number
+of papers in each citation-count bucket, with the Gini coefficient
+annotated. The distribution is a descriptive property of the retained
+corpus.}]{../figures/citation_distribution.png}}
+\caption{Citation distribution for Exoplanet Atmospheres. The histogram
+shows the number of papers in each citation-count bucket, with the Gini
+coefficient annotated. The distribution is a descriptive property of the
+retained corpus.}\label{fig:citation_distribution}
 \end{figure}
 
 \newpage
 
 \textbf{Table 4. Top publication venues.}
 
-\{\{TOP\_VENUES\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+V\allowbreak{}e\allowbreak{}n\allowbreak{}u\allowbreak{}e &
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}s \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Astronomy and Astrophysics & 8 \\
+Monthly Notices of the Royal Astronomical Society & 7 \\
+Nature Astronomy & 7 \\
+Publications of the Astronomical Society of the Pa & 7 \\
+The Astrophysical Journal & 5 \\
+Icarus & 4 \\
+Research Notes of the AAS & 4 \\
+The Astronomical Journal & 4 \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/top_venues.png}
-\caption{Top publication venues for \{\{SEARCH\_TERM\_TITLE\}\}. The
+\pandocbounded{\includegraphics[keepaspectratio,alt={Top publication
+venues for Exoplanet Atmospheres. The horizontal bar chart shows the
+venues with the most retained records; it describes this corpus rather
+than the complete field.}]{../figures/top_venues.png}}
+\caption{Top publication venues for Exoplanet Atmospheres. The
 horizontal bar chart shows the venues with the most retained records; it
 describes this corpus rather than the complete
 field.}\label{fig:top_venues}
@@ -1172,14 +1288,39 @@ field.}\label{fig:top_venues}
 
 \textbf{Table 5. Top authors by publication count.}
 
-\{\{TOP\_AUTHORS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+R\allowbreak{}a\allowbreak{}n\allowbreak{}k &
+A\allowbreak{}u\allowbreak{}t\allowbreak{}h\allowbreak{}o\allowbreak{}r
+&
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}s \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & D. Ito & 3 \\
+2 & G. Petrov & 3 \\
+3 & J. Ito & 3 \\
+4 & L. Carter & 3 \\
+5 & A. Fournier & 2 \\
+6 & A. Jensen & 2 \\
+7 & A. Singh & 2 \\
+8 & B. Kowalski & 2 \\
+9 & B. Owens & 2 \\
+10 & C. Esposito & 2 \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/author_productivity.png}
-\caption{Author productivity for \{\{SEARCH\_TERM\_TITLE\}\}. The
-horizontal bar chart shows authors with the most retained records; names
-and counts depend on source coverage and
+\pandocbounded{\includegraphics[keepaspectratio,alt={Author productivity
+for Exoplanet Atmospheres. The horizontal bar chart shows authors with
+the most retained records; names and counts depend on source coverage
+and deduplication.}]{../figures/author_productivity.png}}
+\caption{Author productivity for Exoplanet Atmospheres. The horizontal
+bar chart shows authors with the most retained records; names and counts
+depend on source coverage and
 deduplication.}\label{fig:author_productivity}
 \end{figure}
 
@@ -1188,10 +1329,11 @@ deduplication.}\label{fig:author_productivity}
 \section{Results: Subfield Structure}\label{results-subfield-structure}
 
 The subfield taxonomy is configuration-owned. For this instance it
-contains \{\{N\_SUBFIELDS\}\} buckets (\{\{SUBFIELD\_LIST\}\}), and each
-retained record is assigned using the documented keyword precedence. The
-resulting distribution is descriptive of the retrieval slice and should
-not be read as a prevalence estimate for the complete field.
+contains 4 buckets (Observational Methods, Atmospheric Molecules, Jwst
+Instruments, and Theoretical Modeling), and each retained record is
+assigned using the documented keyword precedence. The resulting
+distribution is descriptive of the retrieval slice and should not be
+read as a prevalence estimate for the complete field.
 
 \subsection{Per-subfield
 characterization}\label{per-subfield-characterization}
@@ -1201,13 +1343,29 @@ molecules, JWST instrumentation, and theoretical modeling. A fork may
 add or rename buckets without changing the analysis code; the taxonomy,
 keyword lists, and phase relevance should be reviewed together.
 
-The largest bucket is \textbf{\{\{TOP\_SUBFIELD\}\}} at
-\{\{TOP\_SUBFIELD\_PCT\}\}\%. Table 2 and the generated subfield
-artifacts provide the counts and annual breakdown. Where the fixture
-corpus is used, these values demonstrate classification behavior only
-and are marked synthetic in the evidence registry.
+The largest bucket is \textbf{Observational Methods} at 50.0\%. Table 2
+and the generated subfield artifacts provide the counts and annual
+breakdown. Where the fixture corpus is used, these values demonstrate
+classification behavior only and are marked synthetic in the evidence
+registry.
 
-\{\{SUBFIELD\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+S\allowbreak{}u\allowbreak{}b\allowbreak{}f\allowbreak{}i\allowbreak{}e\allowbreak{}l\allowbreak{}d
+&
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r\allowbreak{}s
+& S\allowbreak{}h\allowbreak{}a\allowbreak{}r\allowbreak{}e \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Observational Methods & 23 & 50.0\% \\
+Atmospheric Molecules & 7 & 15.2\% \\
+Jwst Instruments & 9 & 19.6\% \\
+Theoretical Modeling & 7 & 15.2\% \\
+\end{longtable}
+}
 
 \newpage
 
@@ -1218,15 +1376,42 @@ Embeddings}\label{results-language-topics-and-embeddings}
 Structure}\label{rq3-topical-and-linguistic-structure}
 
 Text analysis operates over titles, abstracts, and (when available) full
-text. A TF-IDF representation over a
-\{\{NUM\_VOCAB\_FEATURES\}\}-feature vocabulary feeds non-negative
-matrix factorization, which extracts \{\{NUM\_TOPICS\}\} latent topics
+text. A TF-IDF representation over a 137-feature vocabulary feeds
+non-negative matrix factorization, which extracts 5 latent topics
 cross-cutting the subfield taxonomy. The top vocabulary terms are:
-\{\{TOP\_VOCAB\_TERMS\}\}.
+atmospheric, uncertainty, spectra, temperature, abundance, coverage,
+opacity, sources, analysis, assumptions, observed, retrievals, models,
+stellar, across, evaluated, retrieval, structure, composition, jwst.
 
 \textbf{Table 3. NMF topics extracted from the corpus.}
 
-\{\{TOPIC\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+T\allowbreak{}o\allowbreak{}p\allowbreak{}i\allowbreak{}c
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+T\allowbreak{}o\allowbreak{}p
+t\allowbreak{}e\allowbreak{}r\allowbreak{}m\allowbreak{}s
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0 & model, quantify, intervals, misspecification, effect, noise,
+reproducibility, dependencies \\
+1 & population, harmonized, studies, reporting, preprocessing, require,
+metallicity, variation \\
+2 & atmospheric, abundance, opacity, retrieved, species, changes, cloud,
+assumptions \\
+3 & jwst, calibration, analyses, choices, reported, extend,
+characterization, wavelength \\
+4 & signals, astrophysical, systematics, modelled, alongside,
+instrument, contributions, high \\
+\end{longtable}
+}
 
 The topic labels are computed from the retained corpus and are not
 hand-assigned. Their interpretation should be checked against the
@@ -1236,11 +1421,15 @@ scientific field.
 
 \begin{figure}
 \centering
-\includegraphics{../figures/topic_term_bars.png}
-\caption{Topic-term bar charts for \{\{SEARCH\_TERM\_TITLE\}\}. Each
-panel shows the top weighted terms for one of \{\{NUM\_TOPICS\}\} NMF
-topics, with bar length proportional to the topic-term weight in the
-\(\mathbf{H}\) matrix.}\label{fig:topic_term_bars}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Topic-term bar
+charts for Exoplanet Atmospheres. Each panel shows the top weighted
+terms for one of 5 NMF topics, with bar length proportional to the
+topic-term weight in the \textbackslash mathbf\{H\}
+matrix.}]{../figures/topic_term_bars.png}}
+\caption{Topic-term bar charts for Exoplanet Atmospheres. Each panel
+shows the top weighted terms for one of 5 NMF topics, with bar length
+proportional to the topic-term weight in the \(\mathbf{H}\)
+matrix.}\label{fig:topic_term_bars}
 \end{figure}
 
 \subsection{Document Embeddings}\label{document-embeddings}
@@ -1253,17 +1442,26 @@ projection are all reproducible.
 
 \begin{figure}
 \centering
-\includegraphics{../figures/pca_embeddings.png}
-\caption{PCA projection of document embeddings for
-\{\{SEARCH\_TERM\_TITLE\}\}. Each point represents one document
-projected onto the first two principal components of the TF-IDF/SVD
-embedding. Colours indicate subfield assignment, showing how the topical
-geography relates to the keyword taxonomy.}\label{fig:pca_embeddings}
+\pandocbounded{\includegraphics[keepaspectratio,alt={PCA projection of
+document embeddings for Exoplanet Atmospheres. Each point represents one
+document projected onto the first two principal components of the
+TF-IDF/SVD embedding. Colours indicate subfield assignment, showing how
+the topical geography relates to the keyword
+taxonomy.}]{../figures/pca_embeddings.png}}
+\caption{PCA projection of document embeddings for Exoplanet
+Atmospheres. Each point represents one document projected onto the first
+two principal components of the TF-IDF/SVD embedding. Colours indicate
+subfield assignment, showing how the topical geography relates to the
+keyword taxonomy.}\label{fig:pca_embeddings}
 \end{figure}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/dendrogram.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Hierarchical
+clustering dendrogram of document embeddings. The tree shows the
+similarity structure of the corpus: documents that join low in the tree
+are semantically similar, while high-level splits separate the major
+topical clusters.}]{../figures/dendrogram.png}}
 \caption{Hierarchical clustering dendrogram of document embeddings. The
 tree shows the similarity structure of the corpus: documents that join
 low in the tree are semantically similar, while high-level splits
@@ -1278,33 +1476,52 @@ global mean) are selected for display.
 
 \begin{figure}
 \centering
-\includegraphics{../figures/term_heatmap.png}
-\caption{Term heatmap for \{\{SEARCH\_TERM\_TITLE\}\}. Each cell shows
-the mean TF-IDF weight of a term within a subfield. Terms are selected
-by between-subfield variance to highlight discriminative vocabulary
-rather than globally frequent terms.}\label{fig:term_heatmap}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Term heatmap for
+Exoplanet Atmospheres. Each cell shows the mean TF-IDF weight of a term
+within a subfield. Terms are selected by between-subfield variance to
+highlight discriminative vocabulary rather than globally frequent
+terms.}]{../figures/term_heatmap.png}}
+\caption{Term heatmap for Exoplanet Atmospheres. Each cell shows the
+mean TF-IDF weight of a term within a subfield. Terms are selected by
+between-subfield variance to highlight discriminative vocabulary rather
+than globally frequent terms.}\label{fig:term_heatmap}
 \end{figure}
 
 \newpage
 
 \subsection{Named Entity Analysis}\label{named-entity-analysis}
 
-Named entity extraction over the \{\{ABSTRACT\_COUNT\}\} abstracts
-identified \{\{NUM\_ENTITIES\}\} unique entities. The most frequent
-entities reflect the retained corpus and the configured extraction
-rules; source coverage and fixture status determine how they may be
-interpreted.
+Named entity extraction over the 46 abstracts identified 1 unique
+entities. The most frequent entities reflect the retained corpus and the
+configured extraction rules; source coverage and fixture status
+determine how they may be interpreted.
 
 \textbf{Table 4. Top named entities in abstracts.}
 
-\{\{TOP\_ENTITIES\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+E\allowbreak{}n\allowbreak{}t\allowbreak{}i\allowbreak{}t\allowbreak{}y
+&
+F\allowbreak{}r\allowbreak{}e\allowbreak{}q\allowbreak{}u\allowbreak{}e\allowbreak{}n\allowbreak{}c\allowbreak{}y \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+JWST & 15 \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/entity_bar_chart.png}
-\caption{Top named entities for \{\{SEARCH\_TERM\_TITLE\}\}. The
-horizontal bar chart shows the 20 most frequently extracted entities
-from abstracts, revealing recurring objects, instruments, methods, and
+\pandocbounded{\includegraphics[keepaspectratio,alt={Top named entities
+for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most
+frequently extracted entities from abstracts, revealing recurring
+objects, instruments, methods, and concepts in the retained
+corpus.}]{../figures/entity_bar_chart.png}}
+\caption{Top named entities for Exoplanet Atmospheres. The horizontal
+bar chart shows the 20 most frequently extracted entities from
+abstracts, revealing recurring objects, instruments, methods, and
 concepts in the retained corpus.}\label{fig:entity_bar_chart}
 \end{figure}
 
@@ -1312,45 +1529,119 @@ concepts in the retained corpus.}\label{fig:entity_bar_chart}
 
 \textbf{Table 5. Top keyphrases by TF-IDF score.}
 
-\{\{TOP\_KEYPHRASES\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+K\allowbreak{}e\allowbreak{}y\allowbreak{}p\allowbreak{}h\allowbreak{}r\allowbreak{}a\allowbreak{}s\allowbreak{}e
+& S\allowbreak{}c\allowbreak{}o\allowbreak{}r\allowbreak{}e \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+jwst & 0.0714 \\
+population & 0.0556 \\
+analyses & 0.0435 \\
+calibration & 0.0435 \\
+calibration choices & 0.0435 \\
+choices & 0.0435 \\
+combined & 0.0435 \\
+jwst analyses & 0.0435 \\
+models & 0.0435 \\
+models calibration & 0.0435 \\
+models calibration choices & 0.0435 \\
+model & 0.0400 \\
+atmospheric & 0.0392 \\
+abundance & 0.0385 \\
+assumptions & 0.0385 \\
+\end{longtable}
+}
 
 \subsection{Embedding Similarity and
 Clustering}\label{embedding-similarity-and-clustering}
 
 The TF-IDF/SVD embeddings place every document in a 50-dimensional
-vector space. K-means clustering with \(k = {{NUM_EMBEDDING_CLUSTERS}}\)
-clusters partitions the corpus into topically coherent groups. The top
-similar document pairs, ranked by cosine similarity, reveal the most
-closely related works in the corpus.
+vector space. K-means clustering with \(k = 5\) clusters partitions the
+corpus into topically coherent groups. The top similar document pairs,
+ranked by cosine similarity, reveal the most closely related works in
+the corpus.
 
 \textbf{Table 6. Top 10 most similar document pairs.}
 
-\{\{TOP\_SIMILAR\_PAIRS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r A
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r B
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+S\allowbreak{}i\allowbreak{}m\allowbreak{}i\allowbreak{}l\allowbreak{}a\allowbreak{}r\allowbreak{}i\allowbreak{}t\allowbreak{}y
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+doi:10.5555/exoplanet atmosphe & doi:10.5555/exoplanet atmosphe &
+1.0000 \\
+\end{longtable}
+}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/similarity_heatmap.png}
-\caption{Document similarity for \{\{SEARCH\_TERM\_TITLE\}\}. The
-horizontal bar chart shows the 15 most similar document pairs ranked by
-cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs
-share topical and lexical content.}\label{fig:similarity_heatmap}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Document similarity
+for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most
+similar document pairs ranked by cosine similarity of their TF-IDF/SVD
+embeddings. High-similarity pairs share topical and lexical
+content.}]{../figures/similarity_heatmap.png}}
+\caption{Document similarity for Exoplanet Atmospheres. The horizontal
+bar chart shows the 15 most similar document pairs ranked by cosine
+similarity of their TF-IDF/SVD embeddings. High-similarity pairs share
+topical and lexical content.}\label{fig:similarity_heatmap}
 \end{figure}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/word_cloud.png}
-\caption{Term cloud for \{\{SEARCH\_TERM\_TITLE\}\}. Term sizes are
+\pandocbounded{\includegraphics[keepaspectratio,alt={Term cloud for
+Exoplanet Atmospheres. Term sizes are proportional to their TF-IDF
+weights across the corpus, providing a visual summary of the dominant
+vocabulary.}]{../figures/word_cloud.png}}
+\caption{Term cloud for Exoplanet Atmospheres. Term sizes are
 proportional to their TF-IDF weights across the corpus, providing a
 visual summary of the dominant vocabulary.}\label{fig:word_cloud}
 \end{figure}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/cooccurrence_matrix.png}
-\caption{Term co-occurrence matrix for \{\{SEARCH\_TERM\_TITLE\}\}. Each
-cell shows the normalized co-occurrence frequency of two terms within
-the same document, revealing which concepts tend to appear together in
-the literature.}\label{fig:cooccurrence_matrix}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Term co-occurrence
+matrix for Exoplanet Atmospheres. Each cell shows the normalized
+co-occurrence frequency of two terms within the same document, revealing
+which concepts tend to appear together in the
+literature.}]{../figures/cooccurrence_matrix.png}}
+\caption{Term co-occurrence matrix for Exoplanet Atmospheres. Each cell
+shows the normalized co-occurrence frequency of two terms within the
+same document, revealing which concepts tend to appear together in the
+literature.}\label{fig:cooccurrence_matrix}
 \end{figure}
 
 These embeddings support semantic retrieval over the corpus and the
@@ -1364,21 +1655,17 @@ visual map of the literature's topical geography.
 
 Resolving each record's references against the corpus yields an
 intra-corpus citation graph (built and analyzed with NetworkX
-\citep{hagberg2008exploring}) of \{\{CITATION\_NODES\}\} nodes and
-\{\{CITATION\_EDGES\}\} edges across \{\{CITATION\_COMPONENTS\}\}
-connected components, with a graph density of
-\{\{CITATION\_DENSITY\_PCT\}\}\% and a mean in-degree of
-\{\{MEAN\_IN\_DEGREE\}\}. Of \{\{CITATION\_TOTAL\_REFS\}\} total
-outgoing references, \{\{CITATION\_RESOLUTION\_PCT\}\}\% resolve to
+\citep{hagberg2008exploring}) of 46 nodes and 48 edges across 10
+connected components, with a graph density of 2.32\% and a mean
+in-degree of 1.0. Of 96 total outgoing references, 50.0\% resolve to
 another record inside the corpus. This resolution rate describes how
 self-contained the retrieved slice is; it is not an estimate of the
 underlying citation density of any individual work.
 
-The citation network has \{\{CITATION\_COMMUNITIES\}\} communities
-(detected by modularity optimization), a maximum in-degree of
-\{\{CITATION\_MAX\_IN\_DEGREE\}\} (the most-cited paper within the
-corpus), and a maximum out-degree of \{\{CITATION\_MAX\_OUT\_DEGREE\}\}
-(the paper that cites the most other corpus members).
+The citation network has 15 communities (detected by modularity
+optimization), a maximum in-degree of 6 (the most-cited paper within the
+corpus), and a maximum out-degree of 4 (the paper that cites the most
+other corpus members).
 
 \subsection{Centrality Analysis}\label{centrality-analysis}
 
@@ -1390,49 +1677,104 @@ floating-point non-associativity of the underlying iterative solvers.
 
 \textbf{Table 4. Top 5 papers by PageRank.}
 
-\{\{TOP\_PAGERANK\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+R\allowbreak{}a\allowbreak{}n\allowbreak{}k &
+D\allowbreak{}O\allowbreak{}I &
+P\allowbreak{}a\allowbreak{}g\allowbreak{}e\allowbreak{}R\allowbreak{}a\allowbreak{}n\allowbreak{}k \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & 10.5555/exoplanet atmospheres.0000 & 0.100386 \\
+2 & 10.5555/exoplanet atmospheres.0005 & 0.094693 \\
+3 & 10.5555/exoplanet atmospheres.0008 & 0.089991 \\
+4 & 10.5555/exoplanet atmospheres.0010 & 0.080374 \\
+5 & 10.5555/exoplanet atmospheres.0015 & 0.044154 \\
+\end{longtable}
+}
 
 \textbf{Table 5. Top 5 authority papers (HITS).}
 
-\{\{TOP\_AUTHORITIES\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+R\allowbreak{}a\allowbreak{}n\allowbreak{}k &
+D\allowbreak{}O\allowbreak{}I &
+A\allowbreak{}u\allowbreak{}t\allowbreak{}h\allowbreak{}o\allowbreak{}r\allowbreak{}i\allowbreak{}t\allowbreak{}y \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & 10.5555/exoplanet atmospheres.0010 & 0.328136 \\
+2 & 10.5555/exoplanet atmospheres.0016 & 0.117442 \\
+3 & 10.5555/exoplanet atmospheres.0047 & 0.097992 \\
+4 & 10.5555/exoplanet atmospheres.0009 & 0.080540 \\
+5 & 10.5555/exoplanet atmospheres.0015 & 0.076253 \\
+\end{longtable}
+}
 
 \textbf{Table 6. Top 5 hub papers (HITS).}
 
-\{\{TOP\_HUBS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+R\allowbreak{}a\allowbreak{}n\allowbreak{}k &
+D\allowbreak{}O\allowbreak{}I & H\allowbreak{}u\allowbreak{}b \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & 10.5555/exoplanet atmospheres.0057 & 0.126454 \\
+2 & 10.5555/exoplanet atmospheres.0018 & 0.121085 \\
+3 & 10.5555/exoplanet atmospheres.0078 & 0.115800 \\
+4 & 10.5555/exoplanet atmospheres.0056 & 0.111057 \\
+5 & 10.5555/exoplanet atmospheres.0015 & 0.089171 \\
+\end{longtable}
+}
 
-The highest-ranked paper by PageRank (DOI \{\{TOP\_PAGERANK\_DOI\}\}) is
-a central node in the retained citation graph. Its score indicates
-relative centrality within this graph, not scientific importance or
-causal influence. Hub papers cite many corpus members and may connect
-threads of the retrieved literature, but their role should be checked
-against their source type and content.
+The highest-ranked paper by PageRank (DOI 10.5555/exoplanet
+atmospheres.0000) is a central node in the retained citation graph. Its
+score indicates relative centrality within this graph, not scientific
+importance or causal influence. Hub papers cite many corpus members and
+may connect threads of the retrieved literature, but their role should
+be checked against their source type and content.
 
 \begin{figure}
 \centering
-\includegraphics{../figures/citation_network.png}
-\caption{Citation network for \{\{SEARCH\_TERM\_TITLE\}\}. Nodes
-represent papers; directed edges represent citation links. Node colours
-indicate community membership (\{\{CITATION\_COMMUNITIES\}\} communities
-detected by modularity optimization). Layout uses a spring-based
-algorithm with a fixed seed for
-reproducibility.}\label{fig:citation_network}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Citation network
+for Exoplanet Atmospheres. Nodes represent papers; directed edges
+represent citation links. Node colours indicate community membership (15
+communities detected by modularity optimization). Layout uses a
+spring-based algorithm with a fixed seed for
+reproducibility.}]{../figures/citation_network.png}}
+\caption{Citation network for Exoplanet Atmospheres. Nodes represent
+papers; directed edges represent citation links. Node colours indicate
+community membership (15 communities detected by modularity
+optimization). Layout uses a spring-based algorithm with a fixed seed
+for reproducibility.}\label{fig:citation_network}
 \end{figure}
 
 \begin{figure}
 \centering
-\includegraphics{../figures/degree_distribution.png}
-\caption{Degree distribution for the \{\{SEARCH\_TERM\_TITLE\}\}
-citation network. The histogram shows the frequency of each in-degree
-value on a log-linear scale, revealing the heavy-tailed structure
-characteristic of citation networks.}\label{fig:degree_distribution}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Degree distribution
+for the Exoplanet Atmospheres citation network. The histogram shows the
+frequency of each in-degree value on a log-linear scale, revealing the
+heavy-tailed structure characteristic of citation
+networks.}]{../figures/degree_distribution.png}}
+\caption{Degree distribution for the Exoplanet Atmospheres citation
+network. The histogram shows the frequency of each in-degree value on a
+log-linear scale, revealing the heavy-tailed structure characteristic of
+citation networks.}\label{fig:degree_distribution}
 \end{figure}
 
 The heavy-tailed degree distribution is characteristic of citation
 networks: a small number of highly-cited papers anchor the structure,
 while the long tail of low-degree nodes represents newer or peripheral
-works. The low graph density (\{\{CITATION\_DENSITY\_PCT\}\}\%) reflects
-the sparsity of intra-corpus citation links. Many papers may cite works
-outside the retrieved slice, especially under a capped retrieval design.
+works. The low graph density (2.32\%) reflects the sparsity of
+intra-corpus citation links. Many papers may cite works outside the
+retrieved slice, especially under a capped retrieval design.
 
 \subsection{Advanced Network Metrics}\label{advanced-network-metrics}
 
@@ -1442,16 +1784,31 @@ centrality (which papers are near all others), degree assortativity (do
 highly-cited papers cite other highly-cited papers?), and average
 clustering coefficient (how tightly knit are local neighborhoods).
 
-The degree assortativity coefficient is \{\{DEGREE\_ASSORTATIVITY\}\},
-and the average clustering coefficient is \{\{AVG\_CLUSTERING\}\}. A
-negative assortativity indicates that highly-cited papers tend to cite
-less-cited papers (dissortative mixing), which is typical of citation
-networks where review papers (high in-degree) cite many primary studies
-(low in-degree).
+The degree assortativity coefficient is -0.0325, and the average
+clustering coefficient is 0.0601. A negative assortativity indicates
+that highly-cited papers tend to cite less-cited papers (dissortative
+mixing), which is typical of citation networks where review papers (high
+in-degree) cite many primary studies (low in-degree).
 
 \textbf{Table 7. Top 5 papers by betweenness centrality.}
 
-\{\{TOP\_BETWEENNESS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+R\allowbreak{}a\allowbreak{}n\allowbreak{}k &
+D\allowbreak{}O\allowbreak{}I &
+B\allowbreak{}e\allowbreak{}t\allowbreak{}w\allowbreak{}e\allowbreak{}e\allowbreak{}n\allowbreak{}n\allowbreak{}e\allowbreak{}s\allowbreak{}s \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & 10.5555/exoplanet atmospheres.0010 & 0.021717 \\
+2 & 10.5555/exoplanet atmospheres.0008 & 0.016667 \\
+3 & 10.5555/exoplanet atmospheres.0015 & 0.012879 \\
+4 & 10.5555/exoplanet atmospheres.0005 & 0.010606 \\
+5 & 10.5555/exoplanet atmospheres.0017 & 0.005051 \\
+\end{longtable}
+}
 
 Papers with high betweenness centrality occupy shortest paths between
 communities in the retained graph. Removing one may alter connectivity,
@@ -1470,10 +1827,8 @@ steps, rates how reproducible each step is from the paper's own text,
 and combines a content score with a structural graph-coverage score into
 one composite reproducibility score per paper (geometric mean, so a
 paper cannot buy a high score by being strong on one axis alone). Across
-\{\{REPRODUCIBILITY\_N\_PAPERS\_SCORED\}\} scored papers the mean
-composite score is \{\{REPRODUCIBILITY\_MEAN\_SCORE\}\}, with
-\{\{REPRODUCIBILITY\_LOW\_SCORE\_COUNT\}\} papers falling below the
-configured low-score threshold.
+0 scored papers the mean composite score is pending, with 0 papers
+falling below the configured low-score threshold.
 
 \subsection{Low-Scoring Papers}\label{low-scoring-papers}
 
@@ -1482,20 +1837,33 @@ scores, alongside their content and structural component scores.
 
 \textbf{Table 8. Low-scoring papers by composite reproducibility score.}
 
-\{\{REPRODUCIBILITY\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+P\allowbreak{}a\allowbreak{}p\allowbreak{}e\allowbreak{}r &
+C\allowbreak{}o\allowbreak{}m\allowbreak{}p\allowbreak{}o\allowbreak{}s\allowbreak{}i\allowbreak{}t\allowbreak{}e
+&
+C\allowbreak{}o\allowbreak{}n\allowbreak{}t\allowbreak{}e\allowbreak{}n\allowbreak{}t
+&
+S\allowbreak{}t\allowbreak{}r\allowbreak{}u\allowbreak{}c\allowbreak{}t\allowbreak{}u\allowbreak{}r\allowbreak{}a\allowbreak{}l \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\end{longtable}
+}
 
 \subsection{Gating and Defaults}\label{gating-and-defaults-1}
 
 This stage is optional and gated by full-text availability. With no
 fulltext available and no language model configured, the stage is
 skipped and the reproducibility aggregates read \emph{pending} --- the
-same graceful-degradation convention used by the knowledge-graph
-assertion-extraction stage (see
-\href{02d_methods_knowledge_graph.md}{\breaktt{02d\_methods\_knowledge\_graph.md}}).
-When fulltext is available and a language model is explicitly
-configured, the mean score, low-score count, and per-paper table are
-populated from extracted workflow graphs. The default fixture run does
-not imply that this optional model-backed assessment has occurred.
+same graceful-degradation convention used by the assertion-extraction
+stage described in \emph{Optional Knowledge-Graph Layer}. When fulltext
+is available and a language model is explicitly configured, the mean
+score, low-score count, and per-paper table are populated from extracted
+workflow graphs. The default fixture run does not imply that this
+optional model-backed assessment has occurred.
 
 \subsection{Interpretation}\label{interpretation}
 
@@ -1517,38 +1885,54 @@ Analysis}\label{multi-phase-results-and-cross-phase-analysis}
 \subsubsection{Foundation Phase (Phase
 1)}\label{foundation-phase-phase-1}
 
-The configured foundation phase retained \{\{PHASE\_1\_PAPERS\}\}
-records after its search, filtering, and de-duplication rules. Its
-taxonomy includes transit spectroscopy, emission spectroscopy,
-phase-curve analysis, and direct imaging. These labels describe the
-configured retrieval design; the synthetic fixture cannot establish how
-widely those approaches occur in the published literature.
+The configured foundation phase retained 46 records after its search,
+filtering, and de-duplication rules. Its taxonomy includes transit
+spectroscopy, emission spectroscopy, phase-curve analysis, and direct
+imaging. These labels describe the configured retrieval design; the
+synthetic fixture cannot establish how widely those approaches occur in
+the published literature.
 
 \subsubsection{JWST Phase (Phase 2)}\label{jwst-phase-phase-2}
 
-Phase 2 retained \{\{PHASE\_2\_PAPERS\}\} records under the
-JWST-oriented queries and the configured year filter (\texorpdfstring{\textgreater{}=}{>=}2020). The
-boundary is intended to include pre-launch calibration work and
-post-launch observations. It is a design choice, not evidence that the
-phase is exhaustive or that any instrument caused a change in the field.
+Phase 2 retained 17 records under the JWST-oriented queries and the
+configured year filter (\texorpdfstring{\textgreater{}=}{>=}2020). The boundary is intended to include
+pre-launch calibration work and post-launch observations. It is a design
+choice, not evidence that the phase is exhaustive or that any instrument
+caused a change in the field.
 
 \subsubsection{Molecular Detection Phase (Phase
 3)}\label{molecular-detection-phase-phase-3}
 
-Phase 3 retained \{\{PHASE\_3\_PAPERS\}\} records under five configured
-molecule-oriented query groups: H\texorpdfstring{\textsubscript{2}}{2}O, CO\texorpdfstring{\textsubscript{2}}{2}, CH\texorpdfstring{\textsubscript{4}}{4}, H\texorpdfstring{\textsubscript{2}}{2}S, and Na/K. The query
-groups operationalize the review question; they do not assert that these
-are the most commonly detected species or that the fixture establishes a
+Phase 3 retained 29 records under five configured molecule-oriented
+query groups: H\texorpdfstring{\textsubscript{2}}{2}O, CO\texorpdfstring{\textsubscript{2}}{2}, CH\texorpdfstring{\textsubscript{4}}{4}, H\texorpdfstring{\textsubscript{2}}{2}S, and Na/K. The query groups
+operationalize the review question; they do not assert that these are
+the most commonly detected species or that the fixture establishes a
 scientific trend.
 
 \subsection{Knowledge Graph Results}\label{knowledge-graph-results}
 
-The optional knowledge-graph stage reports
-\textbf{\{\{TOTAL\_ASSERTIONS\}\}} assertions from the eligible sample.
-The configuration-derived hypothesis table is the authoritative mapping
-from review question to score:
+The optional knowledge-graph stage reports \textbf{pending} assertions
+from the eligible sample. The configuration-derived hypothesis table is
+the authoritative mapping from review question to score:
 
-\{\{HYPOTHESIS\_TABLE\}\}
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+ID &
+H\allowbreak{}y\allowbreak{}p\allowbreak{}o\allowbreak{}t\allowbreak{}h\allowbreak{}e\allowbreak{}s\allowbreak{}i\allowbreak{}s
+& S\allowbreak{}c\allowbreak{}o\allowbreak{}p\allowbreak{}e &
+E\allowbreak{}v\allowbreak{}i\allowbreak{}d\allowbreak{}e\allowbreak{}n\allowbreak{}c\allowbreak{}e
+s\allowbreak{}c\allowbreak{}o\allowbreak{}r\allowbreak{}e \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+H1 & JWST Atmospheric Characterization & observational & pending \\
+H2 & Molecular Diversity Detection & chemical & pending \\
+H3 & Cross-Method Consistency & methodological & pending \\
+H4 & Theoretical-Observational Agreement & theoretical & pending \\
+\end{longtable}
+}
 
 The configured scores are descriptive evidence summaries, not calibrated
 probabilities, causal effects, or conclusions about instrument
@@ -1558,9 +1942,8 @@ observations agree in the broader literature.
 
 \subsection{Citation Network Analysis}\label{citation-network-analysis}
 
-The combined corpus contains \textbf{\{\{CITATION\_EDGES\}\}} citation
-relationships across \textbf{\{\{CITATION\_NODES\}\}} papers, with a
-network density of \{\{CITATION\_DENSITY\_PCT\}\}\%. This is a
+The combined corpus contains \textbf{48} citation relationships across
+\textbf{46} papers, with a network density of 2.32\%. This is a
 descriptive statistic for the retained corpus; it does not establish a
 field-wide citation structure or community claim.
 
@@ -1568,11 +1951,10 @@ field-wide citation structure or community claim.
 Assessment}\label{reproducibility-assessment}
 
 Reproducibility assessment of the sampled papers revealed a mean
-composite reproducibility score of \{\{REPRO\_MEAN\_SCORE\}\}, with
-\{\{REPRO\_PAPERS\_SCORED\}\} papers successfully scored. This analysis
-examines the computational workflow transparency of each paper,
-evaluating source data availability, method documentation, experimental
-reproducibility, and output accessibility.
+composite reproducibility score of pending, with 0 papers successfully
+scored. This analysis examines the computational workflow transparency
+of each paper, evaluating source data availability, method
+documentation, experimental reproducibility, and output accessibility.
 
 \newpage
 
@@ -1646,7 +2028,7 @@ The central result is architectural: configuration and recorded
 artifacts determine the manuscript, while the claim ledger records what
 is configured, synthetic, or source-backed. A deterministic fixture run
 can prove that the pipeline and validators work; it cannot establish
-conclusions about \{\{SEARCH\_TERM\_TITLE\}\}. Live conclusions require
+conclusions about Exoplanet Atmospheres. Live conclusions require
 refreshed retrieval evidence, provenance, domain review, and a clean
 release audit.
 
@@ -1665,67 +2047,78 @@ Reproduction}\label{appendix-a-tooling-and-reproduction}
 
 The pipeline is a two-layer system: generic infrastructure (rendering,
 validation, logging) shared across the template monorepo, and
-project-local \texttt{src/} modules that implement the meta-analysis.
-All numbered \texttt{scripts/} are thin orchestrators that wire I/O,
-configuration loading, and logging --- no computational logic resides in
-scripts.
+project-local \texttt{src/} modules that implement the multi-phase
+literature review. All numbered \texttt{scripts/} are thin orchestrators
+that wire I/O, configuration loading, and logging --- no computational
+logic resides in scripts.
 
 \subsection{Reproduce the Offline Default
 Run}\label{reproduce-the-offline-default-run}
 
-No network, no language model required:
+No network, no language model required. The default analysis lane
+replays the tracked three-phase evidence snapshot, then runs
+deterministic analysis, figure generation, assessment, evaluation,
+deep-research replay, bibliography export, and variable injection:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\ExtensionTok{uv}\NormalTok{ run python scripts/generate\_fixture\_corpus.py }\AttributeTok{{-}{-}out}\NormalTok{ output/data/corpus.jsonl}
+\ExtensionTok{uv}\NormalTok{ run python scripts/01b\_fixture\_phase\_replay.py}
 \ExtensionTok{uv}\NormalTok{ run python scripts/02\_meta\_analysis\_pipeline.py}
-\ExtensionTok{uv}\NormalTok{ run python scripts/03\_build\_knowledge\_graph.py }\AttributeTok{{-}{-}max{-}papers}\NormalTok{ 0}
 \ExtensionTok{uv}\NormalTok{ run python scripts/04\_generate\_figures.py }\AttributeTok{{-}{-}dpi}\NormalTok{ 300}
-\ExtensionTok{uv}\NormalTok{ run python scripts/05\_inject\_variables.py}
-\end{Highlighting}
-\end{Shaded}
-
-\subsection{Reproduce the Live Run}\label{reproduce-the-live-run}
-
-This manuscript was generated from a live retrieval run. To reproduce:
-
-\begin{Shaded}
-\begin{Highlighting}[]
-\CommentTok{\# Live search (all 9 engines, max 1000 per engine)}
-\ExtensionTok{uv}\NormalTok{ run python scripts/01\_literature\_search.py }\AttributeTok{{-}{-}query}\NormalTok{ modafinil }\AttributeTok{{-}{-}max{-}results}\NormalTok{ 1000 }\AttributeTok{{-}{-}no{-}resume}
-
-\CommentTok{\# Analysis pipeline}
-\ExtensionTok{uv}\NormalTok{ run python scripts/02\_meta\_analysis\_pipeline.py}
-\ExtensionTok{uv}\NormalTok{ run python scripts/03\_build\_knowledge\_graph.py }\AttributeTok{{-}{-}max{-}papers}\NormalTok{ 0}
-\ExtensionTok{uv}\NormalTok{ run python scripts/04\_generate\_figures.py }\AttributeTok{{-}{-}dpi}\NormalTok{ 300}
-\ExtensionTok{uv}\NormalTok{ run python scripts/05\_inject\_variables.py}
 \ExtensionTok{uv}\NormalTok{ run python scripts/06\_fulltext\_assessment.py}
 \ExtensionTok{uv}\NormalTok{ run python scripts/07\_literature\_evaluation.py}
+\ExtensionTok{uv}\NormalTok{ run python scripts/08\_deep\_research\_dispatch.py}
 \ExtensionTok{uv}\NormalTok{ run python scripts/09\_export\_bibliography.py}
+\ExtensionTok{uv}\NormalTok{ run python scripts/05\_inject\_variables.py}
 \end{Highlighting}
 \end{Shaded}
+
+\breaktt{scripts/01b\_fixture\_phase\_replay.py} replays the committed
+corpus through the phase-provenance contract, writing the per-phase
+corpora, \breaktt{phase\_metadata.json}, and
+\breaktt{cross\_phase\_analysis.json} without any network access.
+
+\subsection{Reproduce a Live Retrieval
+Run}\label{reproduce-a-live-retrieval-run}
+
+Refreshing the evidence snapshot is an intentional live operation. The
+multi-phase search stage reads every phase's queries, engines, and
+filters from \breaktt{docs/manuscript/config.yaml} --- there is no
+per-phase command-line surface:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{uv}\NormalTok{ run python scripts/01\_multi\_phase\_search.py}
+\end{Highlighting}
+\end{Shaded}
+
+then re-run the deterministic downstream stages above and re-inject
+variables so the manuscript reflects the new evidence. The committed
+corpus is a dated evidence snapshot; live claims require source-tier
+provenance and domain review, per the project \texttt{AGENTS.md}
+contracts.
 
 \subsection{Re-target to Another
 Topic}\label{re-target-to-another-topic}
 
-Edit \breaktt{manuscript/config.yaml} ---
+Edit \breaktt{docs/manuscript/config.yaml} ---
 \breaktt{project\_config.search.term}, \texttt{query},
-\breaktt{relevance\_keywords}, \breaktt{subfield\_keywords}, and
-\breaktt{hypothesis\_definitions} --- then regenerate the seed corpus and
+\breaktt{relevance\_keywords}, \breaktt{subfield\_keywords},
+\breaktt{hypothesis\_definitions}, and the phase definitions under
+\breaktt{project\_config.search\_phases} (queries, engines, temporal
+filters, \texttt{depends\_on}) --- then regenerate the seed corpus and
 re-run. No code changes are required; the manuscript re-targets through
 token injection.
 
 \subsection{Live Retrieval}\label{live-retrieval}
 
-Enable engines under \breaktt{project\_config.search.engines}, supply any
+Enable engines under each phase's \texttt{engines} map, supply any
 optional credentials (Unpaywall email, Semantic Scholar key), and run
-\breaktt{scripts/01\_literature\_search.py}; absent engines degrade to
-skipped sources. The CLI supports per-engine skip flags:
-\texttt{-\/-skip-arxiv}, \texttt{-\/-skip-s2},
-\breaktt{-\/-skip-openalex}, \breaktt{-\/-skip-crossref},
-\texttt{-\/-skip-pubmed}, \breaktt{-\/-skip-sovietrxiv},
-\breaktt{-\/-skip-chinarxiv}, \breaktt{-\/-skip-europepmc},
-\breaktt{-\/-skip-biorxiv}.
+\breaktt{scripts/01\_multi\_phase\_search.py}; absent engines degrade to
+skipped sources. Each phase's engine set is configured independently
+(the bundled default enables arXiv, OpenAlex, Crossref, and Semantic
+Scholar per phase, with biomedical archives disabled for the astronomy
+domain).
 
 \subsection{Deep Research (Offline Fixture
 Replay)}\label{deep-research-offline-fixture-replay}
@@ -1758,33 +2151,37 @@ fork can enable real providers behind an explicit live-only command:
 
 \subsection{Test Suite}\label{test-suite}
 
-Every stage is covered by a no-mocks test suite (real computation and
-\breaktt{pytest-httpserver} for network adapters) gated at \(\geq 90\%\)
-statement coverage on \texttt{src/}. The suite covers:
+Every project-owned stage is covered by a no-mocks test suite (real
+computation and \breaktt{pytest-httpserver} for network adapters) gated
+at \(\geq 90\%\) coverage on the project-owned
+\breaktt{src/multi\_phase/} surface (\texttt{pyproject.toml} \texorpdfstring{\ensuremath{\to}}{->}
+\texttt{fail\_under\ =\ 90}). The suite covers:
 
 \begin{itemize}
 \tightlist
 \item
-  Record models and serialization (deduplication, canonical ID
-  hierarchy)
+  Multi-phase configuration validation (search, sampling, hypotheses,
+  LLM filters)
 \item
-  All 9 engine clients (arXiv, Semantic Scholar, OpenAlex, Crossref,
-  PubMed, SovietRxiv, ChinaRxiv, Europe PMC, bioRxiv/medRxiv) with
-  pytest-httpserver integration tests
+  Deterministic filters and phase metadata structure
 \item
-  Search runner (multi-engine dispatch, relevance filtering,
-  resume/clear, YAML config)
+  Cross-phase overlap (Jaccard) and corpus coverage
 \item
-  Bibliometric analysis (subfield classification, temporal metrics,
-  TF-IDF, NMF, citation network)
+  Multi-phase search runner and fixture replay contracts
 \item
-  Knowledge graph (schema, nanopublications, hypothesis scoring, LLM
-  extraction)
+  Phase-aware manuscript variable extraction (including
+  pending/unmeasured states)
 \item
-  Visualization (headless figure generation, style config)
+  Deep-research offline replay (provider-neutral, fails closed)
 \item
-  Manuscript variable computation and injection
+  Publication-extension and fixture-honesty contracts
 \end{itemize}
+
+Symlinked shared modules (\texttt{src/analysis/},
+\breaktt{src/knowledge\_graph/}, \breaktt{src/reproducibility/},
+\breaktt{src/visualization/}) are covered by
+\breaktt{template\_literature\_meta\_analysis}'s own suite, not
+duplicated here.
 
 \newpage
 
@@ -1810,15 +2207,13 @@ publication date, PDF URL, open-access flag, and full-text source. The
 canonical identifier hierarchy governs de-duplication and citation
 resolution:
 
-\[
-\text{canonical\_id} = \begin{cases}
+\[\text{canonical\_id} = \begin{cases}
 \texttt{doi:} + \text{normalize}(\text{DOI}) & \text{if DOI present} \\
 \texttt{arxiv:} + \text{arXiv\_id} & \text{if arXiv ID present} \\
 \texttt{s2:} + \text{S2\_id} & \text{if S2 ID present} \\
 \texttt{openalex:} + \text{OpenAlex\_id} & \text{if OpenAlex ID present} \\
 \texttt{title:} + \text{SHA1}(\text{title})[:16] & \text{otherwise}
-\end{cases}
-\]
+\end{cases}\]
 
 DOI normalization lower-cases the DOI and strips any
 \breaktt{https://doi.org/} or \texttt{dx.doi.org/} prefix, so the same
@@ -1832,11 +2227,9 @@ matrix \(\mathbf{V} \in \mathbb{R}^{m \times n}\) (where \(m\) is the
 number of documents and \(n\) is the vocabulary size) into
 \(\mathbf{W} \in \mathbb{R}^{m \times k}\) and
 \(\mathbf{H} \in \mathbb{R}^{k \times n}\), where \(k\) is the number of
-topics (here \{\{NUM\_TOPICS\}\}). The factorization minimizes:
+topics (here 5). The factorization minimizes:
 
-\[
-\min_{\mathbf{W}, \mathbf{H} \geq 0} \|\mathbf{V} - \mathbf{W} \mathbf{H}\|_F^2
-\]
+\[\min_{\mathbf{W}, \mathbf{H} \geq 0} \|\mathbf{V} - \mathbf{W} \mathbf{H}\|_F^2\]
 
 using multiplicative update rules \citep{lee1999learning} with a fixed
 random seed for reproducibility. The topic-term matrix \(\mathbf{H}\)
@@ -1847,23 +2240,19 @@ gives each document's topic loadings.
 
 The compound annual growth rate is:
 
-\[
-\text{CAGR} = \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(T_{\text{end}} - T_{\text{start}})} - 1
-\]
+\[\text{CAGR} = \left(\frac{N_{\text{end}}}{N_{\text{start}}}\right)^{1/(T_{\text{end}} - T_{\text{start}})} - 1\]
 
 where \(N_{\text{start}}\) and \(N_{\text{end}}\) are the publication
 counts in the first and last years of the corpus, respectively. The
 doubling time is \(t_d = \ln(2) / \ln(1 + \text{CAGR})\). For this run:
-CAGR = \{\{CAGR\_PCT\}\}\%, doubling time = \{\{DOUBLING\_TIME\}\}
-years.
+CAGR = 12.27\%, doubling time = 1.4 years.
 
 \subsection{Configuration Surface}\label{configuration-surface-1}
 
-A single \breaktt{manuscript/config.yaml} controls the search term,
+A single \breaktt{docs/manuscript/config.yaml} controls the search term,
 per-engine query and keyword sets, engine enable toggles, subfield
 taxonomy, hypotheses, full-text and embedding options, and paper
-metadata. This run drew on \{\{N\_ENGINES\}\} engines, a
-\{\{N\_SUBFIELDS\}\}-bucket taxonomy, and \{\{N\_HYPOTHESES\}\}
+metadata. This run drew on 4 engines, a 4-bucket taxonomy, and 4
 hypotheses.
 
 \subsection{Artifacts}\label{artifacts}
@@ -1871,24 +2260,24 @@ hypotheses.
 Intermediate and final outputs live under \texttt{output/} and are
 disposable and regenerable:
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-File
+F\allowbreak{}i\allowbreak{}l\allowbreak{}e
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Stage
+S\allowbreak{}t\allowbreak{}a\allowbreak{}g\allowbreak{}e
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Description
+D\allowbreak{}e\allowbreak{}s\allowbreak{}c\allowbreak{}r\allowbreak{}i\allowbreak{}p\allowbreak{}t\allowbreak{}i\allowbreak{}o\allowbreak{}n
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{corpus.jsonl} & 01 & De-duplicated corpus (\{\{CORPUS\_SIZE\}\}
-records) \\
+\texttt{corpus.jsonl} & 01 & De-duplicated corpus (46 records) \\
 \breaktt{temporal\_analysis.json} & 02 & Year counts, CAGR, doubling
 time, peak year \\
 \breaktt{subfield\_classification.json} & 02 & Per-bucket paper counts \\
@@ -1903,9 +2292,13 @@ communities \\
 this run) \\
 \breaktt{hypothesis\_scores.json} & 03 & Per-hypothesis evidence
 scores \\
+\breaktt{cross\_phase\_analysis.json} & 01 / 03 & Phase membership,
+overlap, citation sufficiency, and explicit hypothesis-score claim
+boundary \\
 \breaktt{fulltext\_assessment.json} & 06 & Abstract/OA/PDF coverage
 report \\
 \end{longtable}
+}
 
 \newpage
 
@@ -1914,16 +2307,15 @@ Provenance}\label{appendix-c-accessibility-and-provenance}
 
 \subsection{Figure Accessibility}\label{figure-accessibility}
 
-All \{\{NUM\_FIGURES\}\} figures are rendered with a colourblind-safe
-palette (Wong 2011, 8 colours) and high-contrast labels at publication
-DPI (300). Each figure carries a descriptive caption so the visual
-claims are recoverable from text alone. The palette avoids red-green
-colour pairs that are indistinguishable for deuteranopia and protanopia;
-when more than 8 categories are needed, continuous colormaps
-(\texttt{viridis}, \texttt{plasma}) are used instead of extending the
-discrete palette. Font sizes are enforced at \(\geq 16\)pt via a
-centralized style module, ensuring readability at both screen and print
-sizes.
+All 18 figures are rendered with a colourblind-safe palette (Wong 2011,
+8 colours) and high-contrast labels at publication DPI (300). Each
+figure carries a descriptive caption so the visual claims are
+recoverable from text alone. The palette avoids red-green colour pairs
+that are indistinguishable for deuteranopia and protanopia; when more
+than 8 categories are needed, continuous colormaps (\texttt{viridis},
+\texttt{plasma}) are used instead of extending the discrete palette.
+Font sizes are enforced at \(\geq 16\)pt via a centralized style module,
+ensuring readability at both screen and print sizes.
 
 \subsection{Provenance Chain}\label{provenance-chain}
 
@@ -1937,7 +2329,7 @@ pipeline run that produced it. The provenance chain is:
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \breaktt{manuscript/config.yaml} defines the search term, engines,
+  \breaktt{docs/manuscript/config.yaml} defines the search term, engines,
   taxonomy, and hypotheses
 \item
   \breaktt{scripts/01\_multi\_phase\_search.py} retrieves or fixtures
@@ -1953,10 +2345,11 @@ pipeline run that produced it. The provenance chain is:
   files \texorpdfstring{\ensuremath{\to}}{->} manuscript text
 \end{enumerate}
 
-Each figure in \breaktt{figure\_registry.json} records its source data
-file, generation parameters, and SHA-256 hash, binding the visual output
-to the exact pipeline run. Re-running the pipeline with the same
-configuration and seed produces identical data outputs.
+Each figure in \breaktt{figure\_registry.json} records its label,
+caption, filename, and generating stage, binding the visual output to
+the analysis artifacts of the exact pipeline run. Re-running the
+pipeline with the same configuration and seed produces identical data
+outputs.
 
 \subsection{FAIR Data Principles}\label{fair-data-principles}
 
@@ -1977,7 +2370,7 @@ Reusable) data principles:
   are serialized as RDF/TriG.
 \item
   \textbf{Reusable}: The entire pipeline is regenerable from
-  \breaktt{manuscript/config.yaml}; re-running with the same
+  \breaktt{docs/manuscript/config.yaml}; re-running with the same
   configuration reproduces identical outputs.
 \end{itemize}
 
@@ -1985,21 +2378,22 @@ Reusable) data principles:
 
 The default corpus is synthetic and labelled as such; the manuscript
 does not present fixture-derived numbers as empirical findings about
-\{\{SEARCH\_TERM\}\}. Live findings require a real retrieval run with
+exoplanet atmospheres. Live findings require a real retrieval run with
 regenerated artifacts and source-level provenance.
 
 \newpage
 
 \section{Glossary}\label{glossary}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Term
+T\allowbreak{}e\allowbreak{}r\allowbreak{}m
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Meaning
+M\allowbreak{}e\allowbreak{}a\allowbreak{}n\allowbreak{}i\allowbreak{}n\allowbreak{}g
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -2010,28 +2404,29 @@ identifiers. \\
 \textbf{Canonical identifier} & The highest-priority available ID (DOI
 \(>\) arXiv \(>\) Semantic Scholar \(>\) OpenAlex \(>\) title digest)
 used for de-duplication and citation resolution. \\
-\textbf{Engine} & An independent literature source adapter
-(\{\{ENGINE\_LIST\}\}) with a uniform search interface and graceful
-skip-on-failure. \\
-\textbf{Subfield} & One of the \{\{N\_SUBFIELDS\}\} configurable
-keyword-defined buckets (\{\{SUBFIELD\_LIST\}\}) into which records are
-classified. \\
+\textbf{Engine} & An independent literature source adapter (arXiv,
+OpenAlex, Semantic Scholar, and Crossref) with a uniform search
+interface and graceful skip-on-failure. \\
+\textbf{Subfield} & One of the 4 configurable keyword-defined buckets
+(Observational Methods, Atmospheric Molecules, Jwst Instruments, and
+Theoretical Modeling) into which records are classified. \\
 \textbf{Topic} & A latent theme from non-negative matrix factorization
 over the TF-IDF representation. \\
 \textbf{Embedding} & A deterministic offline vector (TF-IDF
 \(\rightarrow\) truncated SVD) for a title, abstract, or full text. \\
-\textbf{Hypothesis} & One of the \{\{N\_HYPOTHESES\}\} configured claims
-about the topic, optionally scored by the knowledge-graph stage. \\
+\textbf{Hypothesis} & One of the 4 configured claims about the topic,
+optionally scored by the knowledge-graph stage. \\
 \textbf{Assertion} & A directional (supports / contradicts / neutral)
 statement extracted from a record against a hypothesis, with a
 confidence score. \\
 \textbf{Nanopublication} & An RDF-serialized assertion plus its
 provenance. \\
 \textbf{CAGR} & Compound annual growth rate of publication volume
-(\{\{CAGR\_PCT\}\}\% for this corpus). \\
+(12.27\% for this corpus). \\
 \textbf{Living literature review} & A synthesis that can be re-executed
 as the field evolves, with every number regenerable. \\
 \end{longtable}
+}
 
 \newpage
 

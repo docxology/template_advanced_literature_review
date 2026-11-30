@@ -8,7 +8,7 @@ with 9 records that year. The growth curve is a first-order descriptive
 summary of the retained corpus; it is not a field-wide estimate of research activity.
 
 <!-- FIGURE: growth_curve.png -->
-![Publication growth curve for Exoplanet Atmospheres. Annual publication counts (bars) and cumulative total (line) show sustained growth from 2010 through 2023, peaking in 2023.](../output/figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
+![Publication growth curve for Exoplanet Atmospheres. Annual publication counts (bars) and cumulative total (line) show sustained growth from 2010 through 2023, peaking in 2023.](../../output/figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
 
 ## RQ1: Field Size and Growth
 
@@ -52,15 +52,15 @@ review and a documented coverage assessment.
 | Theoretical Modeling | 7 | 15.2% |
 
 <!-- FIGURE: field_summary.png -->
-![Field summary dashboard for Exoplanet Atmospheres. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../output/figures/field_summary.png "Field Summary"){#fig:field_summary}
+![Field summary dashboard for Exoplanet Atmospheres. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../../output/figures/field_summary.png "Field Summary"){#fig:field_summary}
 
 <!-- FIGURE: subfield_distribution.png -->
-![Subfield distribution for Exoplanet Atmospheres. The 4-bucket taxonomy shows the relative weight of each configured sub-area, with Observational Methods dominant at 50.0\%.](../output/figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
+![Subfield distribution for Exoplanet Atmospheres. The 4-bucket taxonomy shows the relative weight of each configured sub-area, with Observational Methods dominant at 50.0\%.](../../output/figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
 
 \newpage
 
 <!-- FIGURE: subfield_timeline.png -->
-![Subfield timeline for Exoplanet Atmospheres. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../output/figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
+![Subfield timeline for Exoplanet Atmospheres. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../../output/figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
 
 ## Identifier and Full-Text Coverage
 
@@ -92,7 +92,7 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | 500+ | 0 |
 
 <!-- FIGURE: citation_distribution.png -->
-![Citation distribution for Exoplanet Atmospheres. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../output/figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
+![Citation distribution for Exoplanet Atmospheres. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../../output/figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
 
 \newpage
 
@@ -110,7 +110,7 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | The Astronomical Journal | 4 |
 
 <!-- FIGURE: top_venues.png -->
-![Top publication venues for Exoplanet Atmospheres. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../output/figures/top_venues.png "Top Venues"){#fig:top_venues}
+![Top publication venues for Exoplanet Atmospheres. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../../output/figures/top_venues.png "Top Venues"){#fig:top_venues}
 
 **Table 5. Top authors by publication count.**
 
@@ -128,4 +128,4 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | 10 | C. Esposito | 2 |
 
 <!-- FIGURE: author_productivity.png -->
-![Author productivity for Exoplanet Atmospheres. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../output/figures/author_productivity.png "Author Productivity"){#fig:author_productivity}
+![Author productivity for Exoplanet Atmospheres. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../../output/figures/author_productivity.png "Author Productivity"){#fig:author_productivity}

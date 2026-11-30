@@ -47,9 +47,6 @@ replay, hydration, PDF, HTML, and validation.
 ```bash
 # From project root
 uv run python scripts/05_inject_variables.py
-
-# The source manuscript is never overwritten
-uv run python scripts/05_inject_variables.py
 ```
 
 Output goes to `output/manuscript/`. Source files in `docs/manuscript/` are never overwritten.

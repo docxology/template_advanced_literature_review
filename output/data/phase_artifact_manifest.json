@@ -5,21 +5,27 @@
       "path": "phase_1_foundation_corpus.jsonl",
       "phases": [
         "phase_1_foundation"
-      ]
+      ],
+      "sha256": "589a4a9aa250a049feb09ff5c396e5e4ccb26fb3f5f2abd8338ddedf62ac75a0",
+      "size_bytes": 43154
     },
     {
       "paper_count": 17,
       "path": "phase_2_jwst_corpus.jsonl",
       "phases": [
         "phase_2_jwst"
-      ]
+      ],
+      "sha256": "ed9502ca981d1f244fd4b9c0188360afe3b83525cea9036813d2e1dd8b6186c7",
+      "size_bytes": 16136
     },
     {
       "paper_count": 29,
       "path": "phase_3_molecules_corpus.jsonl",
       "phases": [
         "phase_3_molecules"
-      ]
+      ],
+      "sha256": "c285506490197bf5c694ba74690476fb85413a1916be6aef8db696b567e17678",
+      "size_bytes": 27176
     },
     {
       "paper_count": 46,
@@ -28,7 +34,9 @@
         "phase_1_foundation",
         "phase_2_jwst",
         "phase_3_molecules"
-      ]
+      ],
+      "sha256": "589a4a9aa250a049feb09ff5c396e5e4ccb26fb3f5f2abd8338ddedf62ac75a0",
+      "size_bytes": 43154
     },
     {
       "path": "phase_metadata.json",
@@ -36,7 +44,9 @@
         "phase_1_foundation",
         "phase_2_jwst",
         "phase_3_molecules"
-      ]
+      ],
+      "sha256": "d7db267ff7208deb23a08b8c7b77ab174f8462b546571baa906463d41a72251b",
+      "size_bytes": 6124
     },
     {
       "path": "phase_validation_report.json",
@@ -44,7 +54,19 @@
         "phase_1_foundation",
         "phase_2_jwst",
         "phase_3_molecules"
-      ]
+      ],
+      "sha256": "b6db38c05411118ada1ef2d6449fc8ff9b9d2e57ed27675770437db382713959",
+      "size_bytes": 202
+    },
+    {
+      "path": "cross_phase_analysis.json",
+      "phases": [
+        "phase_1_foundation",
+        "phase_2_jwst",
+        "phase_3_molecules"
+      ],
+      "sha256": "7b892b36d1e9a8562c1b4963fd566c7ccd503da9f504322a2819cd32acfbf6cd",
+      "size_bytes": 8658
     }
   ],
   "execution_mode": "fixture",
@@ -52,6 +74,113 @@
     "phase_1_foundation",
     "phase_2_jwst",
     "phase_3_molecules"
+  ],
+  "provenance": [
+    {
+      "artifact": "phase_1_foundation_corpus.jsonl",
+      "phase": "phase_1_foundation",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_2_jwst_corpus.jsonl",
+      "phase": "phase_2_jwst",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_3_molecules_corpus.jsonl",
+      "phase": "phase_3_molecules",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "combined_corpus.jsonl",
+      "phase": "phase_1_foundation",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "combined_corpus.jsonl",
+      "phase": "phase_2_jwst",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "combined_corpus.jsonl",
+      "phase": "phase_3_molecules",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_metadata.json",
+      "phase": "phase_1_foundation",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_metadata.json",
+      "phase": "phase_2_jwst",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_metadata.json",
+      "phase": "phase_3_molecules",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_validation_report.json",
+      "phase": "phase_1_foundation",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_validation_report.json",
+      "phase": "phase_2_jwst",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "phase_validation_report.json",
+      "phase": "phase_3_molecules",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "cross_phase_analysis.json",
+      "phase": "phase_1_foundation",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "cross_phase_analysis.json",
+      "phase": "phase_2_jwst",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    },
+    {
+      "artifact": "cross_phase_analysis.json",
+      "phase": "phase_3_molecules",
+      "producer": "MultiPhaseSearchRunner",
+      "producer_revision": "working-tree",
+      "source": "fixture"
+    }
   ],
   "schema_version": "advanced-literature-review/phase-artifact-manifest/1"
 }

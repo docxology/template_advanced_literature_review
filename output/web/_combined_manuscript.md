@@ -1,3 +1,7 @@
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-0-start-->
+```
+
 # Abstract
 
 We specify a reproducible advanced literature-review workflow for rapidly changing
@@ -30,11 +34,19 @@ leaving domain claims subject to source-backed review.
 
 **Keywords:** exoplanet atmospheres, literature review pipeline, systematic-review reporting, multi-phase search, LLM filtering, James Webb Space Telescope, atmospheric composition, transit spectroscopy, bibliometrics, cross-validation
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-0-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-1-start-->
+```
 
 # Introduction
 
@@ -81,11 +93,19 @@ Every generated number in the rendered manuscript must come from an artifact lis
 the manifest and be traceable to the relevant method stage. Missing, stale, or
 misclassified evidence is a release finding, not a value to be filled by hand.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-1-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-2-start-->
+```
 
 # Methods Overview
 
@@ -134,17 +154,25 @@ Seeds and timestamp-free serializers are used where the pipeline supports exact 
 
 ## Configuration surface
 
-`manuscript/config.yaml` owns search terms, engines, phase boundaries, filters, sampling
+`docs/manuscript/config.yaml` owns search terms, engines, phase boundaries, filters, sampling
 seeds, full-text policy, embedding settings, knowledge-graph settings, hypotheses, and
 subfield taxonomy. `domain_profile.yaml` owns package and gate expectations;
 `experiment_plan.yaml` records the review design; `data/claim_ledger.yaml` records the
 provenance tier and fixture/synthetic status of manuscript-facing claims.
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-2-end-->
+```
 
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-3-start-->
+```
 
 # Retrieval and De-duplication
 
@@ -215,11 +243,19 @@ case-insensitively; an empty keyword list is treated as no filter to avoid silen
 wiping the corpus. A year filter then excludes papers published before the configured
 start year (2010).
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-3-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-4-start-->
+```
 
 # Full Text, Language, and Embeddings
 
@@ -275,11 +311,19 @@ a PCA two-dimensional projection ((Figure pca embeddings)) that maps the topical
 geography of the literature, and a hierarchical clustering dendrogram
 ((Figure dendrogram)) that reveals the similarity structure of the document collection.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-4-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-5-start-->
+```
 
 # Bibliometric and Temporal Analysis
 
@@ -325,11 +369,19 @@ The random seed is fixed at 42 for reproducibility. The reporting follows establ
 systematic-review practice [@page2021prisma], with every figure and statistic traceable to
 a committed artifact.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-5-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-6-start-->
+```
 
 # Optional Knowledge-Graph Layer
 
@@ -380,11 +432,19 @@ scope, come from configuration and are reported regardless of whether scoring ha
 
 The hypotheses explored in this instance are: H1 JWST Atmospheric Characterization; H2 Molecular Diversity Detection; H3 Cross-Method Consistency; H4 Theoretical-Observational Agreement.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-6-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-7-start-->
+```
 
 # Visualization and Manuscript Injection
 
@@ -427,7 +487,7 @@ configuration change re-computes the values and re-targets the prose automatical
 The injection system computes variables from the configuration and generated
 artifacts, including:
 
-1. `manuscript/config.yaml`: search term, engine roster, subfield taxonomy, hypotheses
+1. `docs/manuscript/config.yaml`: search term, engine roster, subfield taxonomy, hypotheses
 2. `corpus.jsonl`: corpus size
 3. `temporal_analysis.json`: year range, CAGR, peak year, doubling time
 4. `citation_network.json`: edges, nodes, density, communities, PageRank, hubs
@@ -435,11 +495,19 @@ artifacts, including:
 6. `assertion_summary.json`: assertion counts and directions
 7. `hypothesis_scores.json`: per-hypothesis evidence scores
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-7-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-8-start-->
+```
 
 # Multi-Phase Search Strategy and Results
 
@@ -551,16 +619,24 @@ Three LLM-based content filters were designed for this review:
 3. **Molecular Detection Focus**: Filters for papers primarily focused on
    detecting and measuring specific atmospheric molecules.
 
-These filters are configurable through `manuscript/config.yaml` and can be
+These filters are configurable through `docs/manuscript/config.yaml` and can be
 enabled for specific phases or applied across the entire corpus. When enabled,
 they use a local Ollama LLM instance for cost-effective, privacy-preserving
 content classification.
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-8-end-->
+```
 
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-9-start-->
+```
 
 # Results: Hypotheses and Evidence
 
@@ -596,11 +672,19 @@ These are review questions, not conclusions. Claim-level interpretation requires
 claim ledger, source tier, freshness, and domain review. A fixture run can test schema,
 phase linkage, and serializer behavior, but cannot establish any of these hypotheses.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-9-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-10-start-->
+```
 
 # Results: Field Overview
 
@@ -612,7 +696,7 @@ with 9 records that year. The growth curve is a first-order descriptive
 summary of the retained corpus; it is not a field-wide estimate of research activity.
 
 <!-- FIGURE: growth_curve.png -->
-![Publication growth curve for Exoplanet Atmospheres. Annual publication counts (bars) and cumulative total (line) show sustained growth from 2010 through 2023, peaking in 2023.](../figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
+![Publication growth curve for Exoplanet Atmospheres. Annual publication counts (bars) and cumulative total (line) show sustained growth from 2010 through 2023, peaking in 2023.](../../output/figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
 
 ## RQ1: Field Size and Growth
 
@@ -656,15 +740,15 @@ review and a documented coverage assessment.
 | Theoretical Modeling | 7 | 15.2% |
 
 <!-- FIGURE: field_summary.png -->
-![Field summary dashboard for Exoplanet Atmospheres. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../figures/field_summary.png "Field Summary"){#fig:field_summary}
+![Field summary dashboard for Exoplanet Atmospheres. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../../output/figures/field_summary.png "Field Summary"){#fig:field_summary}
 
 <!-- FIGURE: subfield_distribution.png -->
-![Subfield distribution for Exoplanet Atmospheres. The 4-bucket taxonomy shows the relative weight of each configured sub-area, with Observational Methods dominant at 50.0\%.](../figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
+![Subfield distribution for Exoplanet Atmospheres. The 4-bucket taxonomy shows the relative weight of each configured sub-area, with Observational Methods dominant at 50.0\%.](../../output/figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
 
 \newpage
 
 <!-- FIGURE: subfield_timeline.png -->
-![Subfield timeline for Exoplanet Atmospheres. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
+![Subfield timeline for Exoplanet Atmospheres. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../../output/figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
 
 ## Identifier and Full-Text Coverage
 
@@ -696,7 +780,7 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | 500+ | 0 |
 
 <!-- FIGURE: citation_distribution.png -->
-![Citation distribution for Exoplanet Atmospheres. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
+![Citation distribution for Exoplanet Atmospheres. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../../output/figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
 
 \newpage
 
@@ -714,7 +798,7 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | The Astronomical Journal | 4 |
 
 <!-- FIGURE: top_venues.png -->
-![Top publication venues for Exoplanet Atmospheres. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../figures/top_venues.png "Top Venues"){#fig:top_venues}
+![Top publication venues for Exoplanet Atmospheres. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../../output/figures/top_venues.png "Top Venues"){#fig:top_venues}
 
 **Table 5. Top authors by publication count.**
 
@@ -732,13 +816,21 @@ the retained corpus and should not be generalized to citation behavior in the fi
 | 10 | C. Esposito | 2 |
 
 <!-- FIGURE: author_productivity.png -->
-![Author productivity for Exoplanet Atmospheres. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../figures/author_productivity.png "Author Productivity"){#fig:author_productivity}
+![Author productivity for Exoplanet Atmospheres. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../../output/figures/author_productivity.png "Author Productivity"){#fig:author_productivity}
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-10-end-->
+```
 
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-11-start-->
+```
 
 # Results: Subfield Structure
 
@@ -766,11 +858,19 @@ synthetic in the evidence registry.
 | Jwst Instruments | 9 | 19.6% |
 | Theoretical Modeling | 7 | 15.2% |
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-11-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-12-start-->
+```
 
 # Results: Language, Topics, and Embeddings
 
@@ -785,11 +885,11 @@ taxonomy. The top vocabulary terms are: atmospheric, uncertainty, spectra, tempe
 
 | Topic | Top terms |
 | --- | --- |
-| 0 | model, intervals, quantify, effect, noise, misspecification, record, data |
+| 0 | model, quantify, intervals, misspecification, effect, noise, reproducibility, dependencies |
 | 1 | population, harmonized, studies, reporting, preprocessing, require, metallicity, variation |
-| 2 | atmospheric, abundance, opacity, changes, species, cloud, retrieved, assumptions |
+| 2 | atmospheric, abundance, opacity, retrieved, species, changes, cloud, assumptions |
 | 3 | jwst, calibration, analyses, choices, reported, extend, characterization, wavelength |
-| 4 | signals, instrument, astrophysical, alongside, modelled, systematics, contributions, high |
+| 4 | signals, astrophysical, systematics, modelled, alongside, instrument, contributions, high |
 
 The topic labels are computed from the retained corpus and are not hand-assigned. Their
 interpretation should be checked against the generated topic-term weights and the
@@ -797,7 +897,7 @@ configured subfield taxonomy; fixture-derived topics describe synthetic text pat
 not the scientific field.
 
 <!-- FIGURE: topic_term_bars.png -->
-![Topic-term bar charts for Exoplanet Atmospheres. Each panel shows the top weighted terms for one of 5 NMF topics, with bar length proportional to the topic-term weight in the $\mathbf{H}$ matrix.](../figures/topic_term_bars.png "Topic-Term Weights"){#fig:topic_term_bars}
+![Topic-term bar charts for Exoplanet Atmospheres. Each panel shows the top weighted terms for one of 5 NMF topics, with bar length proportional to the topic-term weight in the $\mathbf{H}$ matrix.](../../output/figures/topic_term_bars.png "Topic-Term Weights"){#fig:topic_term_bars}
 
 ## Document Embeddings
 
@@ -807,10 +907,10 @@ vectors, so the derived similarity matrix, nearest-neighbour lists, clusters, an
 two-dimensional projection are all reproducible.
 
 <!-- FIGURE: pca_embeddings.png -->
-![PCA projection of document embeddings for Exoplanet Atmospheres. Each point represents one document projected onto the first two principal components of the TF-IDF/SVD embedding. Colours indicate subfield assignment, showing how the topical geography relates to the keyword taxonomy.](../figures/pca_embeddings.png "PCA Embeddings"){#fig:pca_embeddings}
+![PCA projection of document embeddings for Exoplanet Atmospheres. Each point represents one document projected onto the first two principal components of the TF-IDF/SVD embedding. Colours indicate subfield assignment, showing how the topical geography relates to the keyword taxonomy.](../../output/figures/pca_embeddings.png "PCA Embeddings"){#fig:pca_embeddings}
 
 <!-- FIGURE: dendrogram.png -->
-![Hierarchical clustering dendrogram of document embeddings. The tree shows the similarity structure of the corpus: documents that join low in the tree are semantically similar, while high-level splits separate the major topical clusters.](../figures/dendrogram.png "Document Dendrogram"){#fig:dendrogram}
+![Hierarchical clustering dendrogram of document embeddings. The tree shows the similarity structure of the corpus: documents that join low in the tree are semantically similar, while high-level splits separate the major topical clusters.](../../output/figures/dendrogram.png "Document Dendrogram"){#fig:dendrogram}
 
 ## Term Analysis
 
@@ -818,7 +918,7 @@ The TF-IDF term heatmap reveals which terms discriminate between subfields: term
 high between-subfield variance (rather than high global mean) are selected for display.
 
 <!-- FIGURE: term_heatmap.png -->
-![Term heatmap for Exoplanet Atmospheres. Each cell shows the mean TF-IDF weight of a term within a subfield. Terms are selected by between-subfield variance to highlight discriminative vocabulary rather than globally frequent terms.](../figures/term_heatmap.png "Term Heatmap"){#fig:term_heatmap}
+![Term heatmap for Exoplanet Atmospheres. Each cell shows the mean TF-IDF weight of a term within a subfield. Terms are selected by between-subfield variance to highlight discriminative vocabulary rather than globally frequent terms.](../../output/figures/term_heatmap.png "Term Heatmap"){#fig:term_heatmap}
 
 \newpage
 
@@ -836,7 +936,7 @@ be interpreted.
 | JWST | 15 |
 
 <!-- FIGURE: entity_bar_chart.png -->
-![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
+![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../../output/figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
 
 \clearpage
 
@@ -883,22 +983,30 @@ reveal the most closely related works in the corpus.
 | doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
 
 <!-- FIGURE: similarity_heatmap.png -->
-![Document similarity for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most similar document pairs ranked by cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs share topical and lexical content.](../figures/similarity_heatmap.png "Similar Document Pairs"){#fig:similarity_heatmap}
+![Document similarity for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most similar document pairs ranked by cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs share topical and lexical content.](../../output/figures/similarity_heatmap.png "Similar Document Pairs"){#fig:similarity_heatmap}
 
 <!-- FIGURE: word_cloud.png -->
-![Term cloud for Exoplanet Atmospheres. Term sizes are proportional to their TF-IDF weights across the corpus, providing a visual summary of the dominant vocabulary.](../figures/word_cloud.png "Term Cloud"){#fig:word_cloud}
+![Term cloud for Exoplanet Atmospheres. Term sizes are proportional to their TF-IDF weights across the corpus, providing a visual summary of the dominant vocabulary.](../../output/figures/word_cloud.png "Term Cloud"){#fig:word_cloud}
 
 <!-- FIGURE: cooccurrence_matrix.png -->
-![Term co-occurrence matrix for Exoplanet Atmospheres. Each cell shows the normalized co-occurrence frequency of two terms within the same document, revealing which concepts tend to appear together in the literature.](../figures/cooccurrence_matrix.png "Term Co-occurrence"){#fig:cooccurrence_matrix}
+![Term co-occurrence matrix for Exoplanet Atmospheres. Each cell shows the normalized co-occurrence frequency of two terms within the same document, revealing which concepts tend to appear together in the literature.](../../output/figures/cooccurrence_matrix.png "Term Co-occurrence"){#fig:cooccurrence_matrix}
 
 These embeddings support semantic retrieval over the corpus and the visual map of the
 literature's topical geography.
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-12-end-->
+```
 
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-13-start-->
+```
 
 # Results: Citation Network
 
@@ -962,10 +1070,10 @@ connect threads of the retrieved literature, but their role should be checked ag
 their source type and content.
 
 <!-- FIGURE: citation_network.png -->
-![Citation network for Exoplanet Atmospheres. Nodes represent papers; directed edges represent citation links. Node colours indicate community membership (15 communities detected by modularity optimization). Layout uses a spring-based algorithm with a fixed seed for reproducibility.](../figures/citation_network.png "Citation Network"){#fig:citation_network}
+![Citation network for Exoplanet Atmospheres. Nodes represent papers; directed edges represent citation links. Node colours indicate community membership (15 communities detected by modularity optimization). Layout uses a spring-based algorithm with a fixed seed for reproducibility.](../../output/figures/citation_network.png "Citation Network"){#fig:citation_network}
 
 <!-- FIGURE: degree_distribution.png -->
-![Degree distribution for the Exoplanet Atmospheres citation network. The histogram shows the frequency of each in-degree value on a log-linear scale, revealing the heavy-tailed structure characteristic of citation networks.](../figures/degree_distribution.png "Degree Distribution"){#fig:degree_distribution}
+![Degree distribution for the Exoplanet Atmospheres citation network. The histogram shows the frequency of each in-degree value on a log-linear scale, revealing the heavy-tailed structure characteristic of citation networks.](../../output/figures/degree_distribution.png "Degree Distribution"){#fig:degree_distribution}
 
 The heavy-tailed degree distribution is characteristic of citation networks: a small
 number of highly-cited papers anchor the structure, while the long tail of low-degree
@@ -1002,11 +1110,19 @@ the retained graph. Removing one may alter connectivity, but that graph operatio
 not by itself establish that the paper is a review or methodological bridge in the
 scientific field. Source-type and content review are required for that interpretation.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-13-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-14-start-->
+```
 
 # Results: Reproducibility Assessment
 
@@ -1034,8 +1150,8 @@ their content and structural component scores.
 This stage is optional and gated by full-text availability. With no fulltext
 available and no language model configured, the stage is skipped and the
 reproducibility aggregates read *pending* — the same graceful-degradation convention used by the
-knowledge-graph assertion-extraction stage (see
-[`02d_methods_knowledge_graph.md`](02d_methods_knowledge_graph.md)). When fulltext is
+assertion-extraction stage described in *Optional Knowledge-Graph Layer*.
+When fulltext is
 available and a language model is explicitly configured, the mean score, low-score
 count, and per-paper table are populated from extracted workflow graphs. The default
 fixture run does not imply that this optional model-backed assessment has occurred.
@@ -1049,11 +1165,19 @@ pipeline, or reference steps that were never themselves described). The two axes
 reported separately in Table 8 precisely so a low composite score can be diagnosed
 rather than treated as a single undifferentiated verdict.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-14-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-15-start-->
+```
 
 # Multi-Phase Results and Cross-Phase Analysis
 
@@ -1114,11 +1238,19 @@ papers successfully scored. This analysis examines the computational workflow
 transparency of each paper, evaluating source data availability, method
 documentation, experimental reproducibility, and output accessibility.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-15-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-16-start-->
+```
 
 # Discussion
 
@@ -1159,11 +1291,19 @@ pending and fixture-derived states rather than silently promoting demonstration 
 These limitations are represented as method-stage and review-required findings so a
 publication decision can distinguish deterministic failures from editorial judgment.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-16-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-17-start-->
+```
 
 # Conclusion
 
@@ -1186,11 +1326,19 @@ registries, and validation reports. A second clean run should match under the
 repository’s canonical normalized-diff rules. Any unexplained difference is a release
 finding. No generated output should be edited by hand.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-17-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-18-start-->
+```
 
 # Appendix A: Tooling and Reproduction
 
@@ -1208,14 +1356,14 @@ generation, assessment, evaluation, deep-research replay, bibliography export, a
 variable injection:
 
 ```bash
-uv run python projects/templates/template_advanced_literature_review/scripts/01b_fixture_phase_replay.py
-uv run python projects/templates/template_advanced_literature_review/scripts/02_meta_analysis_pipeline.py
-uv run python projects/templates/template_advanced_literature_review/scripts/04_generate_figures.py --dpi 300
-uv run python projects/templates/template_advanced_literature_review/scripts/06_fulltext_assessment.py
-uv run python projects/templates/template_advanced_literature_review/scripts/07_literature_evaluation.py
-uv run python projects/templates/template_advanced_literature_review/scripts/08_deep_research_dispatch.py
-uv run python projects/templates/template_advanced_literature_review/scripts/09_export_bibliography.py
-uv run python projects/templates/template_advanced_literature_review/scripts/05_inject_variables.py
+uv run python scripts/01b_fixture_phase_replay.py
+uv run python scripts/02_meta_analysis_pipeline.py
+uv run python scripts/04_generate_figures.py --dpi 300
+uv run python scripts/06_fulltext_assessment.py
+uv run python scripts/07_literature_evaluation.py
+uv run python scripts/08_deep_research_dispatch.py
+uv run python scripts/09_export_bibliography.py
+uv run python scripts/05_inject_variables.py
 ```
 
 `scripts/01b_fixture_phase_replay.py` replays the committed corpus through the
@@ -1226,10 +1374,10 @@ and `cross_phase_analysis.json` without any network access.
 
 Refreshing the evidence snapshot is an intentional live operation. The multi-phase
 search stage reads every phase's queries, engines, and filters from
-`manuscript/config.yaml` — there is no per-phase command-line surface:
+`docs/manuscript/config.yaml` — there is no per-phase command-line surface:
 
 ```bash
-uv run python projects/templates/template_advanced_literature_review/scripts/01_multi_phase_search.py
+uv run python scripts/01_multi_phase_search.py
 ```
 
 then re-run the deterministic downstream stages above and re-inject variables so
@@ -1239,7 +1387,7 @@ project `AGENTS.md` contracts.
 
 ## Re-target to Another Topic
 
-Edit `manuscript/config.yaml` — `project_config.search.term`, `query`,
+Edit `docs/manuscript/config.yaml` — `project_config.search.term`, `query`,
 `relevance_keywords`, `subfield_keywords`, `hypothesis_definitions`, and the phase
 definitions under `project_config.search_phases` (queries, engines, temporal
 filters, `depends_on`) — then regenerate the seed corpus and re-run. No code
@@ -1271,7 +1419,7 @@ dispatch, so a fork can enable real providers behind an explicit live-only comma
 
 ```bash
 # Offline (default): replays the recorded report, no key required
-uv run python projects/templates/template_advanced_literature_review/scripts/08_deep_research_dispatch.py
+uv run python scripts/08_deep_research_dispatch.py
 ```
 
 ## Test Suite
@@ -1293,11 +1441,19 @@ Symlinked shared modules (`src/analysis/`, `src/knowledge_graph/`,
 `src/reproducibility/`, `src/visualization/`) are covered by
 `template_literature_meta_analysis`'s own suite, not duplicated here.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-18-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-19-start-->
+```
 
 # Appendix B: Technical Notes
 
@@ -1362,7 +1518,7 @@ $t_d = \ln(2) / \ln(1 + \text{CAGR})$. For this run: CAGR = 12.27\%, doubling ti
 
 ## Configuration Surface
 
-A single `manuscript/config.yaml` controls the search term, per-engine query and keyword
+A single `docs/manuscript/config.yaml` controls the search term, per-engine query and keyword
 sets, engine enable toggles, subfield taxonomy, hypotheses, full-text and embedding
 options, and paper metadata. This run drew on 4 engines, a
 4-bucket taxonomy, and 4 hypotheses.
@@ -1386,11 +1542,19 @@ Intermediate and final outputs live under `output/` and are disposable and regen
 | `cross_phase_analysis.json` | 01 / 03 | Phase membership, overlap, citation sufficiency, and explicit hypothesis-score claim boundary |
 | `fulltext_assessment.json` | 06 | Abstract/OA/PDF coverage report |
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-19-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-20-start-->
+```
 
 # Appendix C: Accessibility and Provenance
 
@@ -1412,7 +1576,7 @@ an unresolved placeholder is a hard error, so the rendered manuscript can contai
 orphaned or stale figures. The configuration hash and artifact inventory bind the prose
 to the exact pipeline run that produced it. The provenance chain is:
 
-1. `manuscript/config.yaml` defines the search term, engines, taxonomy, and hypotheses
+1. `docs/manuscript/config.yaml` defines the search term, engines, taxonomy, and hypotheses
 2. `scripts/01_multi_phase_search.py` retrieves or fixtures records → `corpus.jsonl`
 3. `scripts/02_meta_analysis_pipeline.py` analyses the corpus → `*.json` data files
 4. `scripts/04_generate_figures.py` renders figures → `*.png` + `figure_registry.json`
@@ -1434,7 +1598,7 @@ principles:
   figures are standard PNG files.
 - **Interoperable**: The data model uses standard bibliographic fields (title, abstract,
   authors, DOI, year, venue); nanopublications are serialized as RDF/TriG.
-- **Reusable**: The entire pipeline is regenerable from `manuscript/config.yaml`;
+- **Reusable**: The entire pipeline is regenerable from `docs/manuscript/config.yaml`;
   re-running with the same configuration reproduces identical outputs.
 
 ## Honesty
@@ -1443,11 +1607,19 @@ The default corpus is synthetic and labelled as such; the manuscript does not pr
 fixture-derived numbers as empirical findings about exoplanet atmospheres. Live findings
 require a real retrieval run with regenerated artifacts and source-level provenance.
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-20-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-21-start-->
+```
 
 # Glossary
 
@@ -1465,11 +1637,19 @@ require a real retrieval run with regenerated artifacts and source-level provena
 | **CAGR** | Compound annual growth rate of publication volume (12.27\% for this corpus). |
 | **Living literature review** | A synthesis that can be re-executed as the field evolves, with every number regenerable. |
 
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-21-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-22-start-->
+```
 
 # References
 
@@ -1491,3 +1671,7 @@ References management notes:
 * When adding a new citation, run the integrity sweep documented in `AGENTS.md`
   to confirm a 1:1 match between cited keys and bibliography entries.
 -->
+
+```{=html}
+<!--template-web-source-d7de542c7f8a6ea9dfcdd0c29826c41ac1e8b213a8e9798f30bcc5372ac037e7-22-end-->
+```
