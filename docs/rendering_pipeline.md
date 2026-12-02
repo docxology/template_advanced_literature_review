@@ -18,7 +18,7 @@ project_copy="$renderer/projects/working/template_advanced_literature_review"
 git clone --no-hardlinks "$project_root" "$project_copy"
 git -C "$project_copy" checkout --detach "$(git -C "$project_root" rev-parse HEAD)"
 cd "$renderer"
-uv sync --locked --no-dev
+uv sync --locked --python 3.14 --no-dev
 
 cd "$project_copy"
 uv sync --locked --python 3.13 --extra dev
