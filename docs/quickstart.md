@@ -21,13 +21,15 @@ The configured 90% branch-coverage gate measures the project-owned
 
 ```sh
 uv run --no-sync python scripts/01b_fixture_phase_replay.py
-uv run --no-sync python scripts/02_meta_analysis_pipeline.py
+uv run --no-sync python scripts/02_meta_analysis_pipeline.py \
+  --corpus output/data/combined_corpus.jsonl
 ```
 
 Fixture replay reads the tracked `output/data/corpus.jsonl` and writes
-phase corpora, membership, and provenance under `output/data/`. It does not
-contact retrieval or model providers. Use a disposable checkout to keep the
-committed output snapshot available for comparison.
+phase corpora, membership, provenance, and the deduplicated corpus under
+`output/data/`. The analysis reads the deduplicated corpus. Both steps run
+offline. Use a disposable checkout to preserve the committed output snapshot
+for comparison.
 
 [Configuration](manuscript/config.yaml) defines the topic, phase order,
 queries, integration policy, and manuscript metadata. The complete

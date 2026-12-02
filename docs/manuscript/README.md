@@ -42,22 +42,27 @@ License: CC-BY-4.0
 Follow the [offline build procedure](../rendering_pipeline.md) for clean
 replay, hydration, PDF, HTML, and validation.
 
-## Running Stage 5 (Variable Injection)
+## Refreshing the hydrated Markdown
 
-```bash
-# From project root
-uv run python scripts/05_inject_variables.py
+After setup and fixture analysis, run this from the project root of your
+disposable checkout:
+
+```sh
+uv run --no-sync python scripts/05_inject_variables.py
 ```
 
-Output goes to `output/manuscript/`. Source files in `docs/manuscript/` are never overwritten.
+The command reads the authored sections here and writes the hydrated copies to
+`output/manuscript/`.
 
 ---
 
 ## Adding New Citations
 
-1. Add a BibTeX entry to `references.bib`
-2. Use `\citep{key}` or `\citet{key}` in the relevant `.md` section
-3. The build system resolves citations via the `references.bib` file during PDF rendering
+1. Add a BibTeX entry to [references.bib](references.bib).
+2. Cite it with `[@key]` in the relevant Markdown section.
+3. Rebuild the manuscript to resolve the citation in PDF and HTML.
+
+See [manuscript syntax](SYNTAX.md) for multiple citations and cross-references.
 
 ---
 
