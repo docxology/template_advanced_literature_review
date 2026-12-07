@@ -17,9 +17,10 @@ merely that the wiring was invoked.
 
 ## What each layer tests (this project's own `tests/`)
 
-Symlinked modules (`src/analysis/`, `src/knowledge_graph/`,
-`src/reproducibility/`, `src/visualization/`) are covered by
-`template_literature_meta_analysis`'s own test suite, not duplicated here.
+Shared `template_literature_meta_analysis` analysis, knowledge-graph,
+reproducibility and visualization methods have the Meta project's own complete
+source test and coverage gate. Advanced's consumer contracts verify integration
+with that declared provider; installed acceptance binds its genuine wheel.
 This project's `tests/` directory covers the project-specific surface:
 
 | File | Representative classes / test count | Covers |
@@ -48,9 +49,11 @@ than injected mock exceptions.
 
 ## Coverage
 
-```sh
-uv run --no-sync pytest -m 'not llm' -q
+```bash
+uv run pytest projects/templates/template_advanced_literature_review/tests/ \
+  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90 -q
 ```
 
-The test command reports the selected suite and measured coverage.
-Template also maintains a [monorepo counts snapshot](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/_generated/COUNTS.md).
+Live pass/fail counts and the current coverage percentage belong in
+[`../../../../docs/_generated/COUNTS.md`](../../../../docs/_generated/COUNTS.md)
+— do not hardcode them here.

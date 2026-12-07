@@ -19,8 +19,6 @@ PROJECT_ROOT = bootstrap_project()
 
 from config import CORPUS_PATH as DEFAULT_CORPUS_PATH
 from config import DATA_DIR as DEFAULT_DATA_DIR
-from config import MANUSCRIPT_DIR
-from config_loader import load_project_config
 from literature.corpus import Corpus
 from literature.evaluation import evaluate_corpus
 from literature.fixture_honesty import validate_fixture_honesty
@@ -62,19 +60,19 @@ def main() -> None:
 
     corpus = Corpus.load(corpus_path)
     if args.fixture_honesty:
-        search_term = load_project_config().get("search", {}).get("term")
-        violations = validate_fixture_honesty(MANUSCRIPT_DIR, search_term=search_term)
+        manuscript_dir = PROJECT_ROOT / "manuscript"
+        violations = validate_fixture_honesty(manuscript_dir, corpus_path)
         if violations:
             for v in violations:
                 logger.error(
                     "Fixture honesty: %s:%s %s — %s",
                     v.path,
-                    v.line_number,
-                    v.message,
+                    v.line,
+                    v.reason,
                     v.excerpt,
                 )
             sys.exit(1)
-        logger.info("Fixture honesty audit passed (%s)", MANUSCRIPT_DIR)
+        logger.info("Fixture honesty audit passed (%s)", manuscript_dir)
     results = evaluate_corpus(corpus, query=args.query)
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)

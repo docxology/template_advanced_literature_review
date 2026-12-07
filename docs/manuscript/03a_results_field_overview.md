@@ -1,14 +1,20 @@
 # Results: Field Overview
 
-The de-duplicated corpus for **{{SEARCH_TERM_TITLE}}** contains $N = {{CORPUS_SIZE}}$
-records spanning {{YEAR_START}}--{{YEAR_END}} ({{YEAR_SPAN}} years). Publication volume
+The bibliometric analysis corpus for **{{SEARCH_TERM_TITLE}}** contains
+$N = {{ANALYZED_CORPUS_SIZE}}$ records. Its dated temporal subset contains
+{{TEMPORAL_TOTAL_PAPERS}} records spanning {{YEAR_START}}--{{YEAR_END}} ({{YEAR_SPAN}} years). Publication volume
 grows at a compound annual rate of {{CAGR_PCT}}\% (mean year-over-year growth
 {{MEAN_YOY_GROWTH_PCT}}\%, doubling time {{DOUBLING_TIME}} years), peaking in {{PEAK_YEAR}}
 with {{PEAK_YEAR_PUBS}} records that year. The growth curve is a first-order descriptive
-summary of the retained corpus; it is not a field-wide estimate of research activity.
+summary of this analyzed corpus; it is not a field-wide estimate of research activity.
+The retrieved fixture contains {{RETRIEVED_CORPUS_SIZE}} records, while the configured
+phase union contains {{PHASE_CORPUS_SIZE}} unique records. The figures and descriptive
+bibliometrics in this section use the separate {{ANALYZED_CORPUS_SIZE}}-record analyzed
+corpus, with growth computed on its dated temporal subset; identifier and full-text
+coverage below use the retrieved fixture.
 
 <!-- FIGURE: growth_curve.png -->
-![Publication growth curve for {{SEARCH_TERM_TITLE}}. Annual publication counts (bars) and cumulative total (line) show sustained growth from {{YEAR_START}} through {{YEAR_END}}, peaking in {{PEAK_YEAR}}.](../../output/figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
+![Publication growth curve for {{SEARCH_TERM_TITLE}}. Annual publication counts (bars) and cumulative total (line) show sustained growth from {{YEAR_START}} through {{YEAR_END}}, peaking in {{PEAK_YEAR}}.](../output/figures/growth_curve.png "Publication Growth Curve"){#fig:growth_curve}
 
 ## RQ1: Field Size and Growth
 
@@ -36,20 +42,21 @@ review and a documented coverage assessment.
 {{SUBFIELD_TABLE}}
 
 <!-- FIGURE: field_summary.png -->
-![Field summary dashboard for {{SEARCH_TERM_TITLE}}. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../../output/figures/field_summary.png "Field Summary"){#fig:field_summary}
+![Field summary dashboard for {{SEARCH_TERM_TITLE}}. The dashboard combines corpus size, temporal range, subfield distribution, and key bibliometric indicators in a single overview panel.](../output/figures/field_summary.png "Field Summary"){#fig:field_summary}
 
 <!-- FIGURE: subfield_distribution.png -->
-![Subfield distribution for {{SEARCH_TERM_TITLE}}. The {{N_SUBFIELDS}}-bucket taxonomy shows the relative weight of each configured sub-area, with {{TOP_SUBFIELD}} dominant at {{TOP_SUBFIELD_PCT}}\%.](../../output/figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
+![Subfield distribution for {{SEARCH_TERM_TITLE}}. The {{N_SUBFIELDS}}-bucket taxonomy shows the relative weight of each configured sub-area, with {{TOP_SUBFIELD}} dominant at {{TOP_SUBFIELD_PCT}}\%.](../output/figures/subfield_distribution.png "Subfield Distribution"){#fig:subfield_distribution}
 
 \newpage
 
 <!-- FIGURE: subfield_timeline.png -->
-![Subfield timeline for {{SEARCH_TERM_TITLE}}. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../../output/figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
+![Subfield timeline for {{SEARCH_TERM_TITLE}}. Stacked annual publication counts by subfield show how each sub-area has evolved over time, revealing emerging and declining research threads.](../output/figures/subfield_timeline.png "Subfield Timeline"){#fig:subfield_timeline}
 
 ## Identifier and Full-Text Coverage
 
-The corpus has measurable identifier coverage: {{DOI_COUNT}} of {{CORPUS_SIZE}} records
-({{PCT_WITH_DOI}}\%) carry DOIs, supporting cross-engine de-duplication.
+The retrieved fixture has measurable identifier coverage: {{DOI_COUNT}} of
+{{RETRIEVED_CORPUS_SIZE}} records
+carry DOIs, supporting cross-engine de-duplication.
 OpenAlex IDs are present for {{OPENALEX_ID_COUNT}} records. Abstract coverage stands at
 {{ABSTRACT_COVERAGE_PCT}}\% ({{ABSTRACT_COUNT}} records), which limits the text analytics
 to that subset. Open-access status is confirmed for {{OA_PCT}}\% of records, and
@@ -57,7 +64,8 @@ to that subset. Open-access status is confirmed for {{OA_PCT}}\% of records, and
 
 ## Descriptive Bibliometrics
 
-The corpus spans {{UNIQUE_AUTHORS}} unique authors across {{CORPUS_SIZE}} papers, yielding
+The analyzed corpus spans {{UNIQUE_AUTHORS}} unique authors across
+{{ANALYZED_CORPUS_SIZE}} papers, yielding
 a mean of {{PAPERS_PER_AUTHOR_MEAN}} papers per author. Citation counts range from zero to
 {{CITATION_MAX}} (mean {{CITATION_MEAN}}, median {{CITATION_MEDIAN}}), with a total of
 {{CITATION_TOTAL}} citations across the corpus. The Gini coefficient of citation
@@ -69,7 +77,7 @@ the retained corpus and should not be generalized to citation behavior in the fi
 {{CITATION_DIST_TABLE}}
 
 <!-- FIGURE: citation_distribution.png -->
-![Citation distribution for {{SEARCH_TERM_TITLE}}. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../../output/figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
+![Citation distribution for {{SEARCH_TERM_TITLE}}. The histogram shows the number of papers in each citation-count bucket, with the Gini coefficient annotated. The distribution is a descriptive property of the retained corpus.](../output/figures/citation_distribution.png "Citation Distribution"){#fig:citation_distribution}
 
 \newpage
 
@@ -78,11 +86,11 @@ the retained corpus and should not be generalized to citation behavior in the fi
 {{TOP_VENUES_TABLE}}
 
 <!-- FIGURE: top_venues.png -->
-![Top publication venues for {{SEARCH_TERM_TITLE}}. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../../output/figures/top_venues.png "Top Venues"){#fig:top_venues}
+![Top publication venues for {{SEARCH_TERM_TITLE}}. The horizontal bar chart shows the venues with the most retained records; it describes this corpus rather than the complete field.](../output/figures/top_venues.png "Top Venues"){#fig:top_venues}
 
 **Table 5. Top authors by publication count.**
 
 {{TOP_AUTHORS_TABLE}}
 
 <!-- FIGURE: author_productivity.png -->
-![Author productivity for {{SEARCH_TERM_TITLE}}. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../../output/figures/author_productivity.png "Author Productivity"){#fig:author_productivity}
+![Author productivity for {{SEARCH_TERM_TITLE}}. The horizontal bar chart shows authors with the most retained records; names and counts depend on source coverage and deduplication.](../output/figures/author_productivity.png "Author Productivity"){#fig:author_productivity}

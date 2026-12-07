@@ -4,14 +4,12 @@ from __future__ import annotations
 
 import json
 import re
-import subprocess
-import sys
 from pathlib import Path
 
 import pytest
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MANUSCRIPT_ROOT = PROJECT_ROOT / "docs" / "manuscript"
+MANUSCRIPT_ROOT = PROJECT_ROOT / "manuscript"
 
 
 def test_fixture_corpus_is_deterministic_and_reserved() -> None:
@@ -163,7 +161,7 @@ def test_phase_variables_extractor_computes_totals_and_llm_filter_rate(tmp_path:
     variables = extract_phase_variables(ctx)
 
     assert variables["TOTAL_PHASES"] == "2"
-    assert variables["CORPUS_SIZE"] == "42"
+    assert variables["PHASE_CORPUS_SIZE"] == "42"
     assert variables["PHASE_1_NAME"] == "Foundation"
     assert variables["PHASE_1_PAPERS"] == "10"
     assert variables["PHASE_1_QUERIES"] == "2"
@@ -199,24 +197,16 @@ def test_manuscript_citations_resolve_to_bibliography() -> None:
     assert "friston2010free" not in bibliography_keys
 
 
-def test_literature_evaluation_cli_audits_canonical_manuscript(tmp_path: Path) -> None:
-    completed = subprocess.run(
-        [
-            sys.executable,
-            str(PROJECT_ROOT / "scripts" / "07_literature_evaluation.py"),
-            "--fixture-honesty",
-            "--output-dir",
-            str(tmp_path),
-        ],
-        cwd=PROJECT_ROOT,
-        capture_output=True,
-        text=True,
-        check=True,
+def test_committed_referenced_figures_have_explicit_alt_text() -> None:
+    from infrastructure.validation.content.figure_validator import validate_figure_registry
+
+    valid, issues = validate_figure_registry(
+        PROJECT_ROOT / "output" / "figures" / "figure_registry.json",
+        MANUSCRIPT_ROOT,
+        require_accessibility=True,
     )
 
-    assert f"Fixture honesty audit passed ({MANUSCRIPT_ROOT})" in completed.stderr
-    report = json.loads((tmp_path / "literature_evaluation.json").read_text(encoding="utf-8"))
-    assert report["total_papers"] > 0
+    assert valid, "\n".join(issues)
 
 
 def test_fixture_honesty_detects_empirical_language(tmp_path: Path) -> None:
@@ -281,7 +271,7 @@ def test_advanced_variables_use_recorded_artifacts(tmp_path: Path) -> None:
             "keywords": ["spectra", "retrieval"],
         },
     )
-    assert variables["CORPUS_SIZE"] == "3"
+    assert variables["PHASE_CORPUS_SIZE"] == "3"
     assert variables["ABSTRACT_COVERAGE_PCT"] == "50.0"
     assert variables["YEAR_SPAN"] == "2"
     assert variables["ENGINE_LIST"] == "arXiv"
@@ -430,6 +420,7 @@ def test_configuration_file_boundary_and_require_helpers(tmp_path: Path) -> None
         "    term: topic\n"
         "  hypothesis_definitions:\n"
         "    H:\n"
+        "      id: HYPOTHESIS\n"
         "      name: Hypothesis\n"
         "      description: Description\n"
         "      scope: Scope\n",

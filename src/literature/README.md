@@ -124,10 +124,8 @@ escapes LaTeX-special characters, and renders the whole corpus to a single `.bib
 ### `fulltext_download.py`
 Full-text resolution, download, and extraction. Resolves open-access PDF URLs via Unpaywall
 (opt-in, `unpaywall_email` config), downloads with retry, extracts plaintext and figures from
-PDFs, and reports coverage and extraction statistics across the corpus. The
-`scripts/11_fulltext_download.py` entry point runs the optional enrichment
-workflow. The separate `scripts/06_fulltext_assessment.py` step reads corpus
-metadata and writes the offline availability report.
+PDFs, and reports coverage/extraction statistics across the corpus. Backs
+`scripts/06_fulltext_assessment.py`.
 
 - `resolve_fulltext_url(paper, unpaywall_email, base_url, session) -> str | None`
 - `download_fulltext(paper, dest_dir, session) -> Path | None`
@@ -165,7 +163,7 @@ deduplication decisions can be audited.
 `output/data/literature_evaluation.json` — corpus summary from the stage-07 evaluation harness.
 `output/data/bibliography.bib` — unified BibTeX export from `scripts/09_export_bibliography.py`.
 Corpus size, engine mix, and year range vary per run/topic — see the generated
-`retrieval_report.json` and the manuscript's injected `{{N_ENGINES}}`/`{{CORPUS_SIZE}}`
+`retrieval_report.json` and the manuscript's injected `{{N_ENGINES}}`/`{{RETRIEVED_CORPUS_SIZE}}`
 variables for the authoritative figures of the most recent run, rather than a hand-maintained
 count here.
 

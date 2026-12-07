@@ -21,9 +21,12 @@ new phased literature-review pipeline.
 
 ## Quick Reference
 
-Use the [standalone quick start](../../../docs/quickstart.md) for local tests
-and the [pinned build](../../../docs/rendering_pipeline.md) for synthetic
-fixture replay and PDF/HTML verification.
+```bash
+uv run python scripts/pipeline/stage_01_test.py --project templates/template_advanced_literature_review --project-only
+uv run python scripts/pipeline/stage_02_analysis.py --project templates/template_advanced_literature_review
+uv run python scripts/pipeline/stage_03_render.py --project templates/template_advanced_literature_review
+uv run python scripts/pipeline/stage_04_validate.py --project templates/template_advanced_literature_review
+```
 
 ## Pitfalls
 
@@ -31,3 +34,10 @@ fixture replay and PDF/HTML verification.
 - Keep phase logic in `src/multi_phase/` and numbered scripts thin.
 - Use real local HTTP servers in tests; never introduce mock frameworks.
 - Run stage 11 before stage 10 when adding full-text reproducibility evidence.
+
+## Optional gap-filler search (Monid)
+
+Prefer MCP connectors and configured retrieval keys first. Monid
+(`infrastructure/search/monid/`) is infrastructure-only gap filler — see
+[`PRICING.md`](../../../../../infrastructure/search/monid/PRICING.md). Offline
+`deep_research` replay remains the exemplar default for long-form synthesis.

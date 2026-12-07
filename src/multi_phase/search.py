@@ -5,7 +5,7 @@ previous phases, apply both deterministic and LLM-based filters, and
 maintain detailed phase metadata for analysis.
 
 Usage:
-    python 01_multi_phase_search.py [--config-path docs/manuscript/config.yaml]
+    python 01_multi_phase_search.py [--config-path manuscript/config.yaml]
 """
 
 from __future__ import annotations
@@ -49,6 +49,7 @@ class MultiPhaseSearchRunner:
         *,
         project_root: Path = PROJECT_ROOT,
         output_dir: Path | None = None,
+        config_source_bytes: bytes | None = None,
     ):
         """Initialize the multi-phase search runner from a config file.
 
@@ -61,7 +62,7 @@ class MultiPhaseSearchRunner:
         self.config_path = config_path
         self.project_root = project_root.resolve()
         self.output_dir = output_dir.resolve() if output_dir is not None else self.project_root / "output" / "data"
-        self.config = _load_yaml(config_path)
+        self.config = _load_yaml(config_path, source_bytes=config_source_bytes)
         self.project_config = self.config.get("project_config", {})
         self.search_phases: dict[str, Any] = self.project_config.get("search_phases", {})
         self.llm_filters: dict[str, Any] = self.project_config.get("llm_filters", {})
@@ -751,7 +752,7 @@ def main() -> None:  # pragma: no cover - exercised through the thin CLI script
     parser.add_argument(
         "--config-path",
         type=Path,
-        default=PROJECT_ROOT / "docs" / "manuscript" / "config.yaml",
+        default=PROJECT_ROOT / "manuscript" / "config.yaml",
         help="Path to configuration file",
     )
     parser.add_argument("--phase", type=str, help="Run only a specific phase")
