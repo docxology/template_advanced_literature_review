@@ -17,12 +17,13 @@ if str(_SCRIPTS) not in sys.path:
 
 from _bootstrap import bootstrap_project
 
-bootstrap_project(include_infrastructure=True)
+bootstrap_project()
+
+from template_literature_meta_analysis.visualization.figure_runner import generate_all_figures
 
 from config import DATA_DIR as DEFAULT_DATA_DIR
 from config import DEFAULT_DPI
 from config import FIGURES_DIR as DEFAULT_FIGURES_DIR
-from visualization.figure_runner import generate_all_figures
 
 
 def parse_args() -> argparse.Namespace:
@@ -30,6 +31,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate all figures for the literature meta-analysis.")
     parser.add_argument("--input-dir", type=str, default=str(DEFAULT_DATA_DIR))
     parser.add_argument("--output-dir", type=str, default=str(DEFAULT_FIGURES_DIR))
+    parser.add_argument("--project-root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument(
         "--log-level",
         default="INFO",

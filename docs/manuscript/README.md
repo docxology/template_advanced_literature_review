@@ -11,58 +11,60 @@ License: CC-BY-4.0
 
 | File | Section | Key Variables Injected | Generating Script |
 | --- | --- | --- | --- |
-| [`00_abstract.md`](00_abstract.md) | Abstract | `{{CORPUS_SIZE}}`, `{{YEAR_START}}`, `{{YEAR_END}}`, `{{CAGR_PCT}}`, `{{CITATION_EDGES}}`, `{{CITATION_RESOLUTION_PCT}}` | Stage 5 |
-| [`01_introduction.md`](01_introduction.md) | Introduction | — | — |
-| [`02_methods_overview.md`](02_methods_overview.md) | Methods overview | `{{CORPUS_SIZE}}` | Stage 5 |
-| [`02a_methods_retrieval.md`](02a_methods_retrieval.md) | Stage 1: retrieval | `{{CORPUS_SIZE}}`, `{{YEAR_START}}`, `{{YEAR_END}}` | Stage 1 + 5 |
-| [`02b_methods_extraction.md`](02b_methods_extraction.md) | Stage 2: LLM extraction | `{{TOTAL_ASSERTIONS}}` | Stage 3 + 5 |
-| [`02c_methods_bibliometrics.md`](02c_methods_bibliometrics.md) | Stage 2: bibliometrics | `{{NUM_TOPICS}}`, `{{NUM_VOCAB_FEATURES}}` | Stage 2 + 5 |
-| [`02d_methods_knowledge_graph.md`](02d_methods_knowledge_graph.md) | Stage 3: knowledge graph | `{{TOTAL_ASSERTIONS}}`, `{{CITATION_RESOLUTION_PCT}}` | Stage 3 + 5 |
-| [`02e_methods_viz_injection.md`](02e_methods_viz_injection.md) | Stages 4–5 | `{{NUM_FIGURES}}` | Stage 4 + 5 |
-| [`02f_methods_multi_phase.md`](02f_methods_multi_phase.md) | Multi-phase search strategy | `{{PHASE_1_PAPERS}}`, `{{PHASE_2_PAPERS}}`, `{{PHASE_3_PAPERS}}`, `{{CROSS_PHASE_OVERLAP_PCT}}`, `{{CROSS_PHASE_CITATION_RATE}}` | Stage 1 + 5 |
-| [`03_results_hypothesis.md`](03_results_hypothesis.md) | Hypothesis results | `{{N_HYPOTHESES}}`, `{{HYPOTHESIS_TABLE}}` and configuration-keyed score variables | Stage 3 + 5 |
-| [`03a_results_field_overview.md`](03a_results_field_overview.md) | Field overview | generated corpus, temporal, and configured-subfield variables | Stage 2 + 5 |
-| [`03b_results_subfields.md`](03b_results_subfields.md) | Subfield analysis | counts and percentages for configured subfields | Stage 2 + 5 |
-| [`03c_results_text_analytics.md`](03c_results_text_analytics.md) | Text analytics | `{{NUM_TOPICS}}`, `{{NUM_VOCAB_FEATURES}}` | Stage 2 + 5 |
-| [`03d_results_citation_network.md`](03d_results_citation_network.md) | Citation network | `{{CITATION_NODES}}`, `{{CITATION_EDGES}}`, `{{CITATION_DENSITY_PCT}}` | Stage 2 + 5 |
-| [`03e_results_reproducibility.md`](03e_results_reproducibility.md) | Reproducibility assessment | `{{REPRODUCIBILITY_MEAN_SCORE}}`, `{{REPRODUCIBILITY_N_PAPERS_SCORED}}`, `{{REPRODUCIBILITY_LOW_SCORE_COUNT}}` | Stage 5 |
-| [`03f_results_multi_phase.md`](03f_results_multi_phase.md) | Multi-phase results | `{{PHASE_1_PAPERS}}`, `{{PHASE_2_PAPERS}}`, `{{PHASE_3_PAPERS}}`, `{{TOTAL_ASSERTIONS}}`, `{{HYPOTHESIS_TABLE}}` | Stage 1 + 3 + 5 |
-| [`04_discussion.md`](04_discussion.md) | Discussion | — | — |
-| [`05_conclusion.md`](05_conclusion.md) | Conclusion | `{{CORPUS_SIZE}}`, `{{TOTAL_ASSERTIONS}}` | Stage 5 |
-| [`06_appendix_tooling.md`](06_appendix_tooling.md) | Tooling appendix | — | — |
-| [`07_appendix_technical.md`](07_appendix_technical.md) | Technical appendix | — | — |
-| [`08_appendix_accessibility.md`](08_appendix_accessibility.md) | Accessibility appendix | — | — |
-| [`98_symbols_glossary.md`](98_symbols_glossary.md) | Notation + glossary | — | — |
-| [`99_references.md`](99_references.md) | Bibliography | — | — |
+| `00_abstract.md` | Abstract | `{{RETRIEVED_CORPUS_SIZE}}`, `{{YEAR_START}}`, `{{YEAR_END}}`, `{{CAGR_PCT}}`, `{{CITATION_EDGES}}`, `{{CITATION_RESOLUTION_PCT}}` | Stage 5 |
+| `01_introduction.md` | Introduction | — | — |
+| `02_methods_overview.md` | Methods overview | `{{RETRIEVED_CORPUS_SIZE}}` | Stage 5 |
+| `02a_methods_retrieval.md` | Stage 1: retrieval | `{{RETRIEVED_CORPUS_SIZE}}`, `{{PHASE_CORPUS_SIZE}}`, `{{ANALYZED_CORPUS_SIZE}}`, `{{TEMPORAL_TOTAL_PAPERS}}` | Stage 1 + 5 |
+| `02b_methods_extraction.md` | Stage 2: LLM extraction | `{{TOTAL_ASSERTIONS}}` | Stage 3 + 5 |
+| `02c_methods_bibliometrics.md` | Stage 2: bibliometrics | `{{NUM_TOPICS}}`, `{{NUM_VOCAB_FEATURES}}` | Stage 2 + 5 |
+| `02d_methods_knowledge_graph.md` | Stage 3: knowledge graph | `{{TOTAL_ASSERTIONS}}`, `{{CITATION_RESOLUTION_PCT}}` | Stage 3 + 5 |
+| `02e_methods_viz_injection.md` | Stages 4–5 | `{{NUM_FIGURES}}` | Stage 4 + 5 |
+| `02f_methods_multi_phase.md` | Multi-phase search strategy | `{{PHASE_1_PAPERS}}`, `{{PHASE_2_PAPERS}}`, `{{PHASE_3_PAPERS}}`, `{{CROSS_PHASE_OVERLAP_PCT}}`, `{{CROSS_PHASE_CITATION_RATE}}` | Stage 1 + 5 |
+| `03_results_hypothesis.md` | Hypothesis results | `{{N_HYPOTHESES}}`, `{{HYPOTHESIS_TABLE}}` and configuration-keyed score variables | Stage 3 + 5 |
+| `03a_results_field_overview.md` | Field overview | generated corpus, temporal, and configured-subfield variables | Stage 2 + 5 |
+| `03b_results_subfields.md` | Subfield analysis | counts and percentages for configured subfields | Stage 2 + 5 |
+| `03c_results_text_analytics.md` | Text analytics | `{{NUM_TOPICS}}`, `{{NUM_VOCAB_FEATURES}}` | Stage 2 + 5 |
+| `03d_results_citation_network.md` | Citation network | `{{CITATION_NODES}}`, `{{CITATION_EDGES}}`, `{{CITATION_DENSITY_PCT}}` | Stage 2 + 5 |
+| `03e_results_reproducibility.md` | Reproducibility assessment | `{{REPRODUCIBILITY_MEAN_SCORE}}`, `{{REPRODUCIBILITY_N_PAPERS_SCORED}}`, `{{REPRODUCIBILITY_LOW_SCORE_COUNT}}` | Stage 5 |
+| `03f_results_multi_phase.md` | Multi-phase results | `{{PHASE_1_PAPERS}}`, `{{PHASE_2_PAPERS}}`, `{{PHASE_3_PAPERS}}`, `{{TOTAL_ASSERTIONS}}`, `{{HYPOTHESIS_TABLE}}` | Stage 1 + 3 + 5 |
+| `04_discussion.md` | Discussion | — | — |
+| `05_conclusion.md` | Conclusion | `{{RETRIEVED_CORPUS_SIZE}}`, `{{TOTAL_ASSERTIONS}}` | Stage 5 |
+| `06_appendix_tooling.md` | Tooling appendix | — | — |
+| `07_appendix_technical.md` | Technical appendix | — | — |
+| `08_appendix_accessibility.md` | Accessibility appendix | — | — |
+| `98_symbols_glossary.md` | Notation + glossary | — | — |
+| `99_references.md` | Bibliography | — | — |
 
 ---
 
-## Building the manuscript
+## Corpus Scopes
 
-Follow the [offline build procedure](../rendering_pipeline.md) for clean
-replay, hydration, PDF, HTML, and validation.
+`RETRIEVED_CORPUS_SIZE` counts raw retrieved records in `corpus.jsonl`;
+`PHASE_CORPUS_SIZE` counts the unique configured phase union in `phase_metadata.json`;
+`ANALYZED_CORPUS_SIZE` reads the recorded `descriptive_stats.total`; and
+`TEMPORAL_TOTAL_PAPERS` reads the dated time-series total in `temporal_analysis.json`.
+These counts may differ. Missing descriptive-analysis totals remain `pending`; no raw
+retrieval count is substituted for them. Use the counter for the population a claim describes.
 
-## Refreshing the hydrated Markdown
+## Running Stage 5 (Variable Injection)
 
-After setup and fixture analysis, run this from the project root of your
-disposable checkout:
+```bash
+# From project root
+PYTHONPATH=/path/to/template python scripts/05_inject_variables.py
 
-```sh
-uv run --no-sync python scripts/05_inject_variables.py
+# The source manuscript is never overwritten
+PYTHONPATH=/path/to/template python scripts/05_inject_variables.py
 ```
 
-The command reads the authored sections here and writes the hydrated copies to
-`output/manuscript/`.
+Output goes to `output/manuscript/`. Source files in `manuscript/` are never overwritten.
 
 ---
 
 ## Adding New Citations
 
-1. Add a BibTeX entry to [references.bib](references.bib).
-2. Cite it with `[@key]` in the relevant Markdown section.
-3. Rebuild the manuscript to resolve the citation in PDF and HTML.
-
-See [manuscript syntax](SYNTAX.md) for multiple citations and cross-references.
+1. Add a BibTeX entry to `references.bib`
+2. Use `\citep{key}` or `\citet{key}` in the relevant `.md` section
+3. The build system resolves citations via the `references.bib` file during PDF rendering
 
 ---
 
@@ -74,7 +76,7 @@ Key sections:
 - `paper` — title, version
 - `authors` — name, ORCID, affiliation
 - `publication` — DOI, journal, year, license
-- `project_config.hypothesis_definitions` — configuration-keyed review questions (controls LLM extraction)
-- `project_config.subfield_keywords` — named domain subfield keyword lists (controls domain classification)
+- `hypothesis_definitions` — configuration-keyed review questions (controls LLM extraction)
+- `subfield_keywords` — A1–C5 keyword lists (controls domain classification)
 - `project_config.search` — arXiv queries, max results, resume behavior
 - `project_config.knowledge_graph` — checkpointing, LLM model, temperature

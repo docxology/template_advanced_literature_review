@@ -17,7 +17,10 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 _ROOT = Path(__file__).resolve().parent.parent
 _SRC = _ROOT / "src"
 _SCRIPTS = _ROOT / "scripts"
-_REPO_ROOT = _ROOT.parents[2]
-for _path in (str(_REPO_ROOT), str(_SCRIPTS), str(_SRC)):
+# Select the declared provider before exposing own source; standalone tests
+# use its actual installed wheel rather than guessing a parent checkout.
+import infrastructure  # noqa: E402,F401
+
+for _path in (str(_SCRIPTS), str(_SRC)):
     if _path not in sys.path:
         sys.path.insert(0, _path)
