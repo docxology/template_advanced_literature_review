@@ -172,7 +172,7 @@
     "tests/test_advanced_template.py": "5de2c1bca8da9f9c14767904784f38c6cf75418790e7a7fbfa33c09c5a85ea7a",
     "tests/test_deep_research_dispatch.py": "f48f745833fea9afe8eee1d813d283c48661c3fc0e74df55e261511942ea1761",
     "tests/test_engine_boundary.py": "42c1e748663d75342e9901850e646c9ef7f377ab72739e7012424a260928e613",
-    "tests/test_live_acceptance.py": "66ad16ec7c52f94da6ca658ee44c5e74744127bf3e51e674e1dcdf21210318b7",
+    "tests/test_live_acceptance.py": "50ee458cc52ee5888981d0e1c6b9a1cc1b095c085d0ca26e137f43196bfa9afb",
     "tests/test_local_config_loader.py": "03654eccf6b1809769fe194e6bf3d12f95e2e1b4821d08922f451e7cd17196bc",
     "tests/test_multi_phase_search.py": "a4e4040087b05906f77717825a21de24a1b3c9bb092f242d78ff93a1a328b146",
     "tests/test_publication_extensions.py": "e3085309cea3b06164a07848c2a43d3a8d569e36051065e370c000e7945535ae",
@@ -181,6 +181,6 @@
   "infrastructure_version": "5.2.0",
   "resource_dependencies": [],
   "schema_version": 2,
-  "source_commit": "5dacf2fbd214bd99998858d34a8e4df0155726d6",
+  "source_commit": "5f6566160ed5787b91a20fab984d31ce1366a8ee",
   "source_project": "templates/template_advanced_literature_review"
 }
