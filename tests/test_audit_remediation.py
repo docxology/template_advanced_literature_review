@@ -187,3 +187,67 @@ def test_injection_runs_with_docs_manuscript_layout(tmp_path: Path):
     assert completed.returncode == 0, completed.stderr
     assert (output / "manuscript" / section.name).read_text(encoding="utf-8") == "café and 12.50%.\n"
     assert (data / "manuscript_variables.json").is_file()
+
+
+def test_fixture_replay_and_stage_02_use_phase_filtered_defaults(tmp_path: Path):
+    project = tmp_path.resolve() / "templates" / "renamed_review"
+    (project / "docs" / "manuscript").mkdir(parents=True)
+    for name in ("scripts", "src"):
+        shutil.copytree(ROOT / name, project / name, ignore=shutil.ignore_patterns("__pycache__", "*.egg-info"))
+    shutil.copy2(ROOT / "pyproject.toml", project / "pyproject.toml")
+    (project / "docs" / "manuscript" / "config.yaml").write_text(
+        yaml.safe_dump(
+            {
+                "project_config": {
+                    "search": {"term": "test", "engines": {}},
+                    "search_phases": {
+                        "phase_1": {
+                            "name": "Foundation",
+                            "queries": ["test"],
+                            "engines": {},
+                            "deterministic_filters": {"min_year": 2010},
+                        }
+                    },
+                    "subfield_keywords": {"atmospheres": ["atmosphere"]},
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    data = project / "output" / "data"
+    data.mkdir(parents=True)
+    Corpus(
+        papers=[
+            Paper(title="Old", abstract="old paper", year=2005),
+            Paper(title="New one", abstract="new paper", year=2020),
+            Paper(title="New two", abstract="new paper", year=2022),
+        ]
+    ).save(data / "corpus.jsonl")
+
+    replay = subprocess.run(
+        [sys.executable, "-IB", str(project / "scripts" / "01b_fixture_phase_replay.py")],
+        cwd=project,
+        check=False,
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+    assert replay.returncode == 0, replay.stderr
+    combined = [
+        json.loads(line)
+        for line in (data / "combined_corpus.jsonl").read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    assert len(combined) == 2
+
+    analysis = subprocess.run(
+        [sys.executable, "-IB", str(project / "scripts" / "02_meta_analysis_pipeline.py")],
+        cwd=project,
+        check=False,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert analysis.returncode == 0, analysis.stderr
+    stats = json.loads((data / "descriptive_stats.json").read_text(encoding="utf-8"))
+    assert stats["descriptive_stats"]["total"] == len(combined)
