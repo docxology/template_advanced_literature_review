@@ -22,8 +22,11 @@ def _pending(value: Any = None) -> str:
 
 
 def _corpus_records(data_dir: Path) -> list[dict[str, Any]]:
-    path = data_dir / "corpus.jsonl"
-    if not path.exists():
+    for candidate in (data_dir / "combined_corpus.jsonl", data_dir / "corpus.jsonl"):
+        if candidate.exists():
+            path = candidate
+            break
+    else:
         return []
     records: list[dict[str, Any]] = []
     with path.open(encoding="utf-8") as handle:

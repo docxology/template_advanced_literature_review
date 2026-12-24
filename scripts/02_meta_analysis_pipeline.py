@@ -19,7 +19,7 @@ PROJECT_ROOT = bootstrap_project()
 from template_literature_meta_analysis.analysis.pipeline_runner import run_meta_analysis_pipeline
 
 from config import (
-    CORPUS_PATH as DEFAULT_CORPUS_PATH,
+    COMBINED_CORPUS_PATH as DEFAULT_CORPUS_PATH,
 )
 from config import (
     DEFAULT_MAX_FEATURES,
@@ -30,6 +30,7 @@ from config import (
 from config import (
     OUTPUT_DIR as DEFAULT_OUTPUT_DIR,
 )
+from config_loader import provider_config_root
 
 
 def parse_args() -> argparse.Namespace:
@@ -57,7 +58,8 @@ def main() -> None:
         format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
-    run_meta_analysis_pipeline(args, project_root=PROJECT_ROOT)
+    with provider_config_root(PROJECT_ROOT) as provider_root:
+        run_meta_analysis_pipeline(args, project_root=provider_root)
 
 
 if __name__ == "__main__":

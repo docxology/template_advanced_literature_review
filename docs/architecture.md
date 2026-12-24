@@ -6,7 +6,7 @@ Project-owned business logic lives in `src/`; scripts coordinate it with the dec
 
 | Kind | Modules | Rule |
 | --- | --- | --- |
-| **Declared shared provider** | `template_literature_meta_analysis.analysis`, `.knowledge_graph`, `.reproducibility`, `.visualization` | Canonical methods live in the Meta project's `src/` and are imported through its namespaced distribution. Prepare the exact provider declared in `pyproject.toml`; installed acceptance requires its admitted wheel. Advanced exports do not duplicate these packages. |
+| **Declared shared provider** | `template_literature_meta_analysis.analysis`, `.visualization` | Canonical analysis and visualization methods live in the Meta project's `src/` and are imported through its namespaced distribution. Prepare the exact provider declared in `pyproject.toml`; installed acceptance requires its admitted wheel. |
 | **Project-specific (advanced)** | `src/multi_phase/`, `src/literature/`, `src/manuscript/variables/`, `src/deep_research/`, `src/config.py`, `src/config_loader.py`, `src/config_validation.py` | Owned here. Implements the phase policy, retrieval adapters, sampling, provenance and phase-aware manuscript variables. |
 
 This boundary lets Advanced focus its own code and tests on phase policy while the Meta engine supplies common scientific methods. A shared change needs provider tests and consumer parity controls. The dated `ISA.md` decisions describe the earlier design; the declared dependency and current script imports define the executable boundary.
@@ -20,8 +20,8 @@ This boundary lets Advanced focus its own code and tests on phase policy while t
 | **Model & cross-phase de-dup** | `src/literature/models.py`, `corpus.py` | Canonical `Paper` record; merge duplicates by DOI/arXiv/S2/OpenAlex/title-hash across phases, per `phase_integration.duplicate_resolution` | `TestCorpusCoverage`, `TestPhaseOverlap` |
 | **Full text** | `src/literature/fulltext_download.py`, `fulltext_download_cli.py`, `fulltext_assessment.py` | Resolve + download OA PDFs (opt-in); summarize availability | full-text test module |
 | **Analysis** (provider) | `template_literature_meta_analysis.analysis` | Descriptive stats + meta-report, entities, embeddings, topics, temporal trends, citation network — runs once over the combined corpus | Meta source suite and Advanced consumer parity |
-| **Knowledge graph** (provider, optional) | `template_literature_meta_analysis.knowledge_graph` | Assertion extraction, hypothesis scoring, RDF/TriG nanopublications (local-model gated) | Meta source suite and Advanced consumer parity |
-| **Reproducibility** (provider, optional) | `template_literature_meta_analysis.reproducibility` | Workflow-graph reproducibility assessment | Meta source suite and Advanced consumer parity |
+| **Knowledge graph** (local orchestration, optional) | `src/knowledge_graph/` | Assertion extraction, hypothesis scoring, RDF/TriG nanopublications (local-model gated); `kg_runner.py` is the stage entry point | knowledge-graph tests and consumer parity |
+| **Reproducibility** (local orchestration, optional) | `src/reproducibility/` | Workflow-graph reproducibility assessment; `runner.py` is the stage entry point | reproducibility tests and consumer parity |
 | **Deep research** (project-specific, optional) | `src/deep_research/dispatch.py` | Deterministic offline replay of a recorded deep-research report; opt-in live dispatch | deep-research dispatch tests |
 | **Visualization** (provider) | `template_literature_meta_analysis.visualization` | Headless matplotlib figures from analysis JSON | Meta source suite and Advanced consumer parity |
 | **Manuscript** | `src/manuscript/variables/` | Compute `{{TOKEN}}` values including phase-aware ones (`extractors/multi_phase.py`, `extractors/hypotheses.py`); inject into manuscript sections | manuscript variable test classes |
@@ -29,7 +29,7 @@ This boundary lets Advanced focus its own code and tests on phase policy while t
 ## Data flow
 
 ```
-manuscript/config.yaml (search_phases: phase_1_foundation, phase_2_jwst, phase_3_molecules)
+docs/manuscript/config.yaml (search_phases: phase_1_foundation, phase_2_jwst, phase_3_molecules)
         │
         ▼
 scripts/01_multi_phase_search.py ─→ per-phase corpora
@@ -61,5 +61,5 @@ is the explicit live/network refresh path — see `agent_instructions.md` Rule 5
 | --- | --- | --- |
 | Math/parsing inside `scripts/` | Cannot be unit-tested without running the script | Move to `src/`, add a test class |
 | Copying shared provider methods into Advanced | Creates a second implementation that can drift from the admitted provider | Change Meta's canonical `src/`, prepare its exact declared distribution, and verify both provider and consumer contracts |
-| Hard-coding a phase name, domain term, or temporal boundary in `src/multi_phase/` | Breaks retargeting to a new domain/phase design | Read phase definitions from `manuscript/config.yaml` → `project_config.search_phases` |
+| Hard-coding a phase name, domain term, or temporal boundary in `src/multi_phase/` | Breaks retargeting to a new domain/phase design | Read phase definitions from `docs/manuscript/config.yaml` → `project_config.search_phases` |
 | Adding a new phase without a `depends_on` entry when it should cross-validate an earlier phase | Silently breaks `phase_integration.citation_validation` | Declare `depends_on` explicitly, matching `phase_2_jwst`/`phase_3_molecules` in `config.yaml` |

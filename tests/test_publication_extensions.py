@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MANUSCRIPT_ROOT = PROJECT_ROOT / "manuscript"
+MANUSCRIPT_ROOT = PROJECT_ROOT / "docs" / "manuscript"
 
 
 def test_fixture_corpus_is_deterministic_and_reserved() -> None:

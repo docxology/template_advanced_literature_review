@@ -17,7 +17,7 @@ from _bootstrap import bootstrap_project
 
 bootstrap_project()
 
-from config import CORPUS_PATH as DEFAULT_CORPUS_PATH
+from config import COMBINED_CORPUS_PATH as DEFAULT_CORPUS_PATH
 from config import DATA_DIR as DEFAULT_DATA_DIR
 from literature.corpus import Corpus
 from literature.fulltext_assessment import assess_corpus

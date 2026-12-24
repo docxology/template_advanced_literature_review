@@ -8,7 +8,7 @@ Paths are relative to `projects/templates/template_advanced_literature_review/`.
 | `output/data/phase_2_jwst_corpus.jsonl` | Phase 2 (JWST-era) search results | `src/multi_phase/search.py` façade, with `models.py`/`llm_filter.py`, via `scripts/01_multi_phase_search.py` |
 | `output/data/phase_3_molecules_corpus.jsonl` | Phase 3 (molecular detection) search results | `src/multi_phase/search.py` façade, with `models.py`/`llm_filter.py`, via `scripts/01_multi_phase_search.py` |
 | `output/data/combined_corpus.jsonl` | Cross-phase deduplicated corpus | `src/multi_phase/search.py` façade + `src/multi_phase/models.py` + `src/literature/corpus.py` |
-| `output/data/corpus.jsonl` | Provider-compatible corpus consumed by the declared Meta analysis/KG methods | `scripts/01_multi_phase_search.py` |
+| `output/data/corpus.jsonl` | Raw retrieved fixture corpus (phase replay input) | `scripts/01_multi_phase_search.py` |
 | `output/data/phase_metadata.json` | Per-phase provenance and cross-phase overlap | `src/multi_phase/search.py` + `src/multi_phase/models.py` |
 | `output/data/subfield_classification.json` | Per-subfield counts | `template_literature_meta_analysis.analysis.pipeline_runner` (provider) via `scripts/02_meta_analysis_pipeline.py` |
 | `output/data/subfield_timeline.json` | Year-by-subfield matrix | `template_literature_meta_analysis.analysis.pipeline_runner` (provider) |

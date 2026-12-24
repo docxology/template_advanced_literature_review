@@ -17,7 +17,7 @@ from _bootstrap import bootstrap_project
 
 PROJECT_ROOT = bootstrap_project()
 
-from config import CORPUS_PATH as DEFAULT_CORPUS_PATH
+from config import COMBINED_CORPUS_PATH as DEFAULT_CORPUS_PATH
 from config import DATA_DIR as DEFAULT_DATA_DIR
 from literature.corpus import Corpus
 from literature.evaluation import evaluate_corpus
@@ -60,7 +60,10 @@ def main() -> None:
 
     corpus = Corpus.load(corpus_path)
     if args.fixture_honesty:
-        manuscript_dir = PROJECT_ROOT / "manuscript"
+        manuscript_dir = PROJECT_ROOT / "docs" / "manuscript"
+        if not manuscript_dir.is_dir():
+            logger.error("Manuscript directory not found: %s", manuscript_dir)
+            sys.exit(1)
         violations = validate_fixture_honesty(manuscript_dir, corpus_path)
         if violations:
             for v in violations:

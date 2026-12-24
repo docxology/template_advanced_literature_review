@@ -24,6 +24,7 @@ from template_literature_meta_analysis.visualization.figure_runner import genera
 from config import DATA_DIR as DEFAULT_DATA_DIR
 from config import DEFAULT_DPI
 from config import FIGURES_DIR as DEFAULT_FIGURES_DIR
+from config_loader import provider_config_root
 
 
 def parse_args() -> argparse.Namespace:
@@ -49,7 +50,9 @@ def main() -> None:
         format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
-    generate_all_figures(args)
+    with provider_config_root(Path(args.project_root)) as provider_root:
+        args.project_root = provider_root
+        generate_all_figures(args)
 
 
 if __name__ == "__main__":

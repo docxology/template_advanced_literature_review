@@ -3,7 +3,7 @@
 ## Source Code
 
 - Keep pure computation in `src/`; scripts only orchestrate.
-- Keep phase logic (`src/multi_phase/`) reading its configuration from `manuscript/config.yaml` → `project_config.search_phases`; never hard-code a phase name, temporal boundary, or query string.
+- Keep phase logic (`src/multi_phase/`) reading its configuration from `docs/manuscript/config.yaml` → `project_config.search_phases`; never hard-code a phase name, temporal boundary, or query string.
 - Change shared `template_literature_meta_analysis` methods in the Meta project's canonical `src/`, prepare its exact declared distribution, and verify both provider and consumer contracts — see `architecture.md`.
 - Keep retrieval clients injectable: tests must be able to point clients at local `pytest-httpserver` URLs.
 - Keep random behavior seeded through config or constants. The default seed is `42`.
