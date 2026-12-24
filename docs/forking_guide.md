@@ -11,7 +11,7 @@
 ## The one idea to internalize
 
 **Every domain-specific fact in the paper is injected from
-[`manuscript/config.yaml`](../manuscript/config.yaml) and the pipeline's own
+[`docs/manuscript/config.yaml`](manuscript/config.yaml) and the pipeline's own
 outputs**, the same discipline as `template_literature_meta_analysis`. On top
 of that, this template adds a second control surface: **the phase design
 itself** — how many phases, what each phase searches for, what temporal
@@ -40,7 +40,7 @@ uv run python scripts/audit/copy_exemplar.py \
   --dest projects/working/my_phased_review \
   --new-name my_phased_review
 
-# 2. Adapt manuscript/config.yaml and the actual Meta provider in pyproject.toml.
+# 2. Adapt docs/manuscript/config.yaml and the actual Meta provider in pyproject.toml.
 #    In this checkout-local working fork, Meta's path resolver is
 #    ../../templates/template_literature_meta_analysis, not the copied ../ sibling.
 #    An independent export instead requires its real accepted Meta provider.
@@ -126,7 +126,7 @@ value keeps a paper:
 The bundled `study_type_classifier`, `jwst_data_filter`, and
 `molecular_detection_filter` ship with `apply_to_phases: []` (disabled) so the
 default offline run maximizes coverage; enable them per phase once you have a
-local Ollama server (see `manuscript/config.yaml` → `project_config.llm_extraction`).
+local Ollama server (see `docs/manuscript/config.yaml` → `project_config.llm_extraction`).
 
 ## Cross-phase policy: `phase_integration`
 
@@ -192,9 +192,9 @@ uv run python scripts/audit/check_template_drift.py
 ## Sibling exemplars
 
 If your review is single-phase, fork
-[`template_literature_meta_analysis`](../../template_literature_meta_analysis) instead.
+[`template_literature_meta_analysis`](https://github.com/docxology/template_literature_meta_analysis) instead.
 For code-centric algorithm work, see
-[`template_code_project`](../../template_code_project).
+[`template_code_project`](https://github.com/docxology/template_code_project).
 
 ## See also
 

@@ -55,5 +55,5 @@ uv run pytest projects/templates/template_advanced_literature_review/tests/ \
 ```
 
 Live pass/fail counts and the current coverage percentage belong in
-[`../../../../docs/_generated/COUNTS.md`](../../../../docs/_generated/COUNTS.md)
+[`COUNTS.md`](https://github.com/docxology/template/blob/main/docs/_generated/COUNTS.md)
 — do not hardcode them here.

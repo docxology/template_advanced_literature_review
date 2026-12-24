@@ -15,7 +15,7 @@ from config_loader import (
 
 
 def test_real_current_project_configuration_loads_without_sibling_alias():
-    path = Path(__file__).resolve().parents[1] / "manuscript/config.yaml"
+    path = Path(__file__).resolve().parents[1] / "docs/manuscript/config.yaml"
     raw = _load_yaml(path)
     assert load_project_config(path) == raw["project_config"]
     search = load_search_config(path)
@@ -25,7 +25,7 @@ def test_real_current_project_configuration_loads_without_sibling_alias():
     # The loader is project-owned even when the declared literature engine has
     # already been imported by another test in this process.
     assert _load_yaml.__module__ == "config_loader"
-    assert Path(__import__("config_loader").__file__).parent == path.parents[1] / "src"
+    assert Path(__import__("config_loader").__file__).parent == Path(__file__).resolve().parents[1] / "src"
 
 
 @pytest.mark.parametrize("raw", ["", "[]", "null", "17"])

@@ -26,11 +26,11 @@ uv run pytest projects/templates/template_advanced_literature_review/tests/ -v -
 ```
 
 Expected: a passing suite at ≥90% coverage of `src/`. Live collection counts are tracked in
-[`../../../../docs/_generated/COUNTS.md`](../../../../docs/_generated/COUNTS.md).
+[`COUNTS.md`](https://github.com/docxology/template/blob/main/docs/_generated/COUNTS.md).
 
 ## The Single Control Surface
 
-Everything phase-related is driven by [`manuscript/config.yaml`](../manuscript/config.yaml) →
+Everything phase-related is driven by [`docs/manuscript/config.yaml`](manuscript/config.yaml) →
 `project_config.search_phases`. The bundled defaults:
 
 ```yaml

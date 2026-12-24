@@ -35,7 +35,7 @@ instead. See `STANDALONE.md` for the fork checklist and template-integrity gates
 ## Publication and rendering
 
 This exemplar is an explicit public draft: its publication status and repository
-identity come from `manuscript/config.yaml`, while the committed offline replay
+identity come from `docs/manuscript/config.yaml`, while the committed offline replay
 and claim ledger provide the reproducible evidence boundary. Run it in the
 [template monorepo](https://github.com/docxology/template) with:
 
@@ -76,7 +76,7 @@ project config and the generated publication records are refreshed.
 
 ## Quick Start
 
-1. **Configure your domain** in `manuscript/config.yaml`:
+1. **Configure your domain** in `docs/manuscript/config.yaml`:
    ```yaml
    project_config:
      search_phases:
@@ -124,7 +124,7 @@ astronomy. Rendering uses the separate prepared monorepo
 
 ## Configuration
 
-The template is configured through `manuscript/config.yaml`:
+The template is configured through `docs/manuscript/config.yaml`:
 
 ### Search Phases
 Each phase defines:
@@ -170,10 +170,11 @@ template_advanced_literature_review/
 │   ├── analysis/                    # Bibliometric analysis
 │   ├── knowledge_graph/             # LLM-based extraction
 │   └── manuscript/variables/        # Template variable injection
-├── manuscript/
-│   ├── config.yaml                  # Complete configuration
-│   ├── 00_abstract.md              # Multi-phase aware abstract
-│   └── ...
+├── docs/
+│   └── manuscript/
+│       ├── config.yaml              # Complete configuration
+│       ├── 00_abstract.md           # Multi-phase aware abstract
+│       └── ...
 └── tests/                           # Comprehensive test suite
 ```
 
@@ -278,7 +279,7 @@ _Status legend: ✅ published (durable identifier recorded in `config.yaml`) · 
 
 CC-BY-4.0, granted by this exemplar's own [`LICENSE`](LICENSE) and declared in
 [`CITATION.cff`](CITATION.cff) (`license:`), [`pyproject.toml`](pyproject.toml)
-(`[project] license`), and [`manuscript/config.yaml`](manuscript/config.yaml)
+(`[project] license`), and [`docs/manuscript/config.yaml`](docs/manuscript/config.yaml)
 (`metadata.license`), from which the `codemeta.json` and `.zenodo.json` sidecars
 are generated. The template monorepo's own root `LICENSE` is Apache-2.0 and does
 not govern this project's content.
@@ -286,7 +287,8 @@ not govern this project's content.
 
 ## Optional hardening
 
-Default CI builds this template's wheel and runs focused behavioral tests. Further
-hardening can add provider-wheel compatibility and reproducible live connector retrieval. The complete suites and native/provider acceptance remain opt-in;
-see [functional CI and hardening](../../../docs/development/ci.md) for commands
-and the evidence each lane establishes.
+Default CI runs the repository's test and lint gates in
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml). Further hardening can add
+provider-wheel compatibility and reproducible live connector retrieval. The complete
+suites and native/provider acceptance remain opt-in; see `STANDALONE.md` for the manual
+preparation recipe and the evidence each lane establishes.

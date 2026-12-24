@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
+import tempfile
 import time
 from dataclasses import asdict
 from pathlib import Path
@@ -137,14 +139,43 @@ def run_live(
     europepmc_endpoint: str = EUROPEPMC_URL,
     openalex_endpoint: str = OPENALEX_URL,
 ) -> Path:
+    project_root = Path(project_root)
+    staged: tempfile.TemporaryDirectory[str] | None = None
+    session_root = project_root
+    if not (project_root / "manuscript" / "config.yaml").is_file():
+        docs_config = project_root / "docs" / "manuscript" / "config.yaml"
+        if not docs_config.is_file():
+            raise FileNotFoundError(f"Configuration file not found: {docs_config}")
+        staged = tempfile.TemporaryDirectory(prefix="advanced-live-acceptance-")
+        session_root = Path(staged.name).resolve()
+        shutil.copytree(project_root / "src", session_root / "src", ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copytree(project_root / "data", session_root / "data", ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copy2(project_root / "pyproject.toml", session_root / "pyproject.toml")
+        (session_root / "manuscript").mkdir()
+        shutil.copy2(docs_config, session_root / "manuscript" / "config.yaml")
+
+    final_directory = (
+        Path(directory) if Path(directory).is_absolute() else project_root / Path(directory)
+    )
     session = LiveSession(
-        project_root,
+        session_root,
         directory,
         settings,
         CAPABILITIES,
         active_source_root=Path(__file__).absolute().parents[1],
     )
     generator = LocalGenerator(session, max_calls=7)
+
+    def _finish(status: str, *, issue: str | None = None) -> Path:
+        receipt = session.finalize(status, issue=issue)
+        if session_root != project_root:
+            final_directory.parent.mkdir(parents=True, exist_ok=True)
+            shutil.move(str(session.directory), str(final_directory))
+            receipt = final_directory / receipt.name
+        if staged is not None:
+            staged.cleanup()
+        return receipt
+
     try:
         config_bytes = session.freeze_project_input_bytes("manuscript/config.yaml")
         runner = MultiPhaseSearchRunner(
@@ -321,9 +352,9 @@ def run_live(
             pmc_contact_email=contact_email,
         )
         session.receipt["producer_results"]["licensed-fulltext"] = fulltext_receipt
-        return session.finalize("passed")
+        return _finish("passed")
     except LiteratureBlocked as exc:
-        return session.finalize("blocked", issue=str(exc))
+        return _finish("blocked", issue=str(exc))
     except (
         LiteratureFailed,
         OSError,
@@ -332,7 +363,7 @@ def run_live(
         TypeError,
         RuntimeError,
     ) as exc:
-        return session.finalize("failed", issue=f"{type(exc).__name__}: {exc}")
+        return _finish("failed", issue=f"{type(exc).__name__}: {exc}")
 
 
 def main(project_root: Path, argv: list[str] | None = None) -> int:

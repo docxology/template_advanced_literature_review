@@ -28,9 +28,9 @@ def copied_project(tmp_path):
     root = tmp_path / ROOT.name
     shutil.copytree(ROOT / "src", root / "src", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(ROOT / "data", root / "data")
-    shutil.copytree(ROOT / "manuscript", root / "manuscript")
+    shutil.copytree(ROOT / "docs" / "manuscript", root / "docs" / "manuscript")
     shutil.copy2(ROOT / "pyproject.toml", root / "pyproject.toml")
-    config_path = root / "manuscript/config.yaml"
+    config_path = root / "docs" / "manuscript" / "config.yaml"
     config = yaml.safe_load(config_path.read_text())
     corresponding = [row for row in config["authors"] if row.get("corresponding") is True]
     assert len(corresponding) == 1
@@ -198,11 +198,11 @@ def test_controlled_openalex_requires_the_declared_contact(httpserver, offered):
 
 
 def test_copied_protocol_contact_preserves_original_source(tmp_path):
-    original = (ROOT / "manuscript/config.yaml").read_bytes()
+    original = (ROOT / "docs/manuscript/config.yaml").read_bytes()
     root = copied_project(tmp_path)
-    config = yaml.safe_load((root / "manuscript/config.yaml").read_text())
+    config = yaml.safe_load((root / "docs/manuscript/config.yaml").read_text())
     assert [row["email"] for row in config["authors"] if row.get("corresponding") is True] == [CONTACT]
-    assert (ROOT / "manuscript/config.yaml").read_bytes() == original
+    assert (ROOT / "docs/manuscript/config.yaml").read_bytes() == original
 
 
 def test_all_selected_phases_calibration_classification_and_licensed_text_run(tmp_path, httpserver):

@@ -26,7 +26,7 @@ def test_actual_local_parser_value_and_error_parity(tmp_path: Path, raw: bytes):
 
 @pytest.mark.parametrize("restore", [False, True], ids=["lasting", "aba"])
 def test_real_phase_runner_consumes_admitted_config_under_path_replacement(tmp_path: Path, restore):
-    path = Path(__file__).resolve().parents[1] / "manuscript/config.yaml"
+    path = Path(__file__).resolve().parents[1] / "docs/manuscript/config.yaml"
     admitted = path.read_bytes()
     owned = tmp_path / "config.yaml"
     owned.write_bytes(admitted)

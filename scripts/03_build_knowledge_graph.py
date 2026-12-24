@@ -16,10 +16,8 @@ from _bootstrap import bootstrap_project
 
 PROJECT_ROOT = bootstrap_project()
 
-from template_literature_meta_analysis.knowledge_graph.kg_runner import run_knowledge_graph_pipeline
-
 from config import (
-    CORPUS_PATH as DEFAULT_CORPUS_PATH,
+    COMBINED_CORPUS_PATH as DEFAULT_CORPUS_PATH,
 )
 from config import (
     DEFAULT_CHECKPOINT_INTERVAL,
@@ -29,6 +27,7 @@ from config import (
 from config import (
     OUTPUT_DIR as DEFAULT_OUTPUT_DIR,
 )
+from knowledge_graph.kg_runner import run_knowledge_graph_pipeline
 
 
 def parse_args() -> argparse.Namespace:

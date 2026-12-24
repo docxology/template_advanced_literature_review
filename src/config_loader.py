@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
+import tempfile
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
 from importlib import import_module
 from pathlib import Path
 from typing import Any
@@ -38,6 +40,29 @@ def default_config_path() -> Path:
     return Path(MANUSCRIPT_DIR / "config.yaml")
 
 
+@contextmanager
+def provider_config_root(project_root: Path) -> Iterator[Path]:
+    """Yield a project root whose ``manuscript/config.yaml`` carries the canonical config.
+
+    Shared provider modules still resolve ``<project_root>/manuscript/config.yaml``.
+    For the standalone ``docs/manuscript`` layout, materialize a temporary config
+    shadow so the provider reads the canonical bytes without duplicating the tree.
+    """
+    root = Path(project_root)
+    if (root / "manuscript" / "config.yaml").is_file():
+        yield root
+        return
+    docs_config = root / "docs" / "manuscript" / "config.yaml"
+    if not docs_config.is_file():
+        yield root
+        return
+    with tempfile.TemporaryDirectory(prefix="provider-config-") as temp:
+        shadow = Path(temp)
+        (shadow / "manuscript").mkdir()
+        (shadow / "manuscript" / "config.yaml").write_bytes(docs_config.read_bytes())
+        yield shadow
+
+
 def load_project_config(config_path: Path | None = None, *, source_bytes: bytes | None = None) -> dict[str, Any]:
     """Return the project-specific configuration mapping.
 
@@ -71,6 +96,55 @@ def load_search_config(config_path: Path | None = None) -> dict[str, Any]:
         "chinarxiv": search_cfg.get("chinarxiv") or {},
     }
     return cfg
+
+
+def load_kg_config(config_path: Path | None = None) -> dict[str, Any]:
+    """Load knowledge-graph and LLM settings from YAML."""
+    data = _load_yaml(config_path or default_config_path())
+    project_cfg = data.get("project_config", {})
+    kg_cfg = data.get("knowledge_graph", {}) or project_cfg.get("knowledge_graph", {})
+    llm_cfg = data.get("llm_extraction", {}) or project_cfg.get("llm_extraction", {})
+    return {
+        "checkpoint_interval": kg_cfg.get("checkpoint_interval"),
+        "clear_assertions": kg_cfg.get("clear_assertions"),
+        "max_papers": kg_cfg.get("max_papers"),
+        "llm_model": llm_cfg.get("model"),
+        "llm_url": llm_cfg.get("base_url"),
+        "llm_temperature": llm_cfg.get("temperature"),
+        "llm_max_tokens": llm_cfg.get("max_tokens"),
+        "llm_timeout": llm_cfg.get("timeout_seconds"),
+        "llm_max_retries": llm_cfg.get("max_retries"),
+        "llm_min_confidence": llm_cfg.get("min_confidence"),
+    }
+
+
+def load_reproducibility_config(config_path: Path | None = None) -> dict[str, Any]:
+    """Load reproducibility-assessment settings from YAML.
+
+    Mirrors :func:`load_kg_config`'s shape: looks for a
+    ``reproducibility_assessment`` block either at the YAML top level or
+    nested under ``project_config`` (top-level wins when both are present),
+    and returns every key with a default of ``None`` when absent so callers
+    can safely ``cfg.get(...)``-chain against argparse/module defaults.
+    """
+    data = _load_yaml(config_path or default_config_path())
+    project_cfg = data.get("project_config", {})
+    repro_cfg = data.get("reproducibility_assessment", {}) or project_cfg.get("reproducibility_assessment", {})
+    return {
+        "checkpoint_interval": repro_cfg.get("checkpoint_interval"),
+        "clear_workflow_graphs": repro_cfg.get("clear_workflow_graphs"),
+        "max_papers": repro_cfg.get("max_papers"),
+        "llm_model": repro_cfg.get("llm_model"),
+        "llm_url": repro_cfg.get("llm_url"),
+        "llm_temperature": repro_cfg.get("llm_temperature"),
+        "llm_max_tokens": repro_cfg.get("llm_max_tokens"),
+        "llm_timeout": repro_cfg.get("llm_timeout"),
+        "llm_max_retries": repro_cfg.get("llm_max_retries"),
+        "content_weights": repro_cfg.get("content_weights"),
+        "structural_weights": repro_cfg.get("structural_weights"),
+        "low_score_threshold": repro_cfg.get("low_score_threshold"),
+        "fuzzy_quote_threshold": repro_cfg.get("fuzzy_quote_threshold"),
+    }
 
 
 def load_fulltext_config(config_path: Path | None = None) -> dict[str, Any]:

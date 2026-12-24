@@ -395,7 +395,7 @@ class TestMultiPhaseConfig:
 
     def test_config_has_three_phases(self):
         """Test that the advanced config has three search phases."""
-        config_path = _ROOT / "manuscript" / "config.yaml"
+        config_path = _ROOT / "docs" / "manuscript" / "config.yaml"
         if not config_path.exists():
             pytest.skip("Config file not found")
 
@@ -410,7 +410,7 @@ class TestMultiPhaseConfig:
 
     def test_phase_1_queries(self):
         """Test Phase 1 has the expected queries."""
-        config_path = _ROOT / "manuscript" / "config.yaml"
+        config_path = _ROOT / "docs" / "manuscript" / "config.yaml"
         if not config_path.exists():
             pytest.skip("Config file not found")
 
@@ -424,7 +424,7 @@ class TestMultiPhaseConfig:
 
     def test_phase_2_year_filter(self):
         """Test Phase 2 has the expected year filter."""
-        config_path = _ROOT / "manuscript" / "config.yaml"
+        config_path = _ROOT / "docs" / "manuscript" / "config.yaml"
         if not config_path.exists():
             pytest.skip("Config file not found")
 
@@ -437,7 +437,7 @@ class TestMultiPhaseConfig:
 
     def test_phase_dependencies(self):
         """Test that phases have correct dependency tracking."""
-        config_path = _ROOT / "manuscript" / "config.yaml"
+        config_path = _ROOT / "docs" / "manuscript" / "config.yaml"
         if not config_path.exists():
             pytest.skip("Config file not found")
 
@@ -453,7 +453,7 @@ class TestMultiPhaseConfig:
 
     def test_llm_filters_configured(self):
         """Test that LLM filters are configured but disabled for initial run."""
-        config_path = _ROOT / "manuscript" / "config.yaml"
+        config_path = _ROOT / "docs" / "manuscript" / "config.yaml"
         if not config_path.exists():
             pytest.skip("Config file not found")
 
