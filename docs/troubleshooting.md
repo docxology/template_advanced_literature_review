@@ -77,8 +77,7 @@ ls projects/templates/template_advanced_literature_review/output/figures/
 ## Coverage Gate Fails
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-report=term-missing -v
+uv run pytest projects/templates/template_advanced_literature_review/tests/ --cov-report=term-missing -v
 ```
 
 Add real-data tests for uncovered branches — including uncovered phases or
@@ -115,8 +114,7 @@ uv run python scripts/pipeline/stage_03_render.py --project templates/template_a
 Run the project suite directly from the repo root:
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90
+uv run pytest projects/templates/template_advanced_literature_review/tests/ -q
 ```
 
 A green exit from a wrapper with zero collected tests is not evidence of

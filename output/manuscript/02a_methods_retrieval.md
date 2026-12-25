@@ -49,20 +49,18 @@ paper intentionally does not reconstruct source-specific counts from the merged 
 
 ## Canonical Identifier Hierarchy
 
-Heterogeneous records are reconciled by a **canonical identifier hierarchy** —
-DOI $>$ arXiv ID $>$ Semantic Scholar ID $>$ OpenAlex ID $>$ a stable digest of the
-normalized title. When two records share a canonical identifier they are merged, keeping
-the version with the most complete metadata (a count of non-None optional fields). The
-DOI is normalized: case-folded, resolver-prefix stripped, so the same paper returned by
-two engines under case/format-variant DOIs merges. For this run, 46 records
-carry DOIs, 5 carry OpenAlex IDs, and 0 carry arXiv
-IDs. The de-duplicated corpus for this run holds $N = 46$ records published
-across 2010--2023.
+The pipeline ranks identifiers as DOI $>$ PMID $>$ arXiv ID $>$ Semantic Scholar
+ID $>$ OpenAlex ID, with a stable digest of the normalized title as a fallback.
+It strips DOI resolver prefixes and ignores case. For duplicate keys it keeps
+the record with the largest number of populated optional fields. Identifier
+counts were 46 for DOI, 5 for OpenAlex and
+0 for arXiv. The fixture contains 80 records.
+The union of search phases contains 46 unique records. Of the
+46 records in the separate bibliometric analysis,
+46 date from 2010 to 2023.
 
 ## Relevance Filtering
 
-After de-duplication, a relevance filter drops papers whose title and abstract contain
-none of the configured relevance keywords (exoplanet, atmosphere, transit spectroscopy, JWST, molecular detection, atmospheric composition). Keywords are matched
-case-insensitively; an empty keyword list is treated as no filter to avoid silently
-wiping the corpus. A year filter then excludes papers published before the configured
-start year (2010).
+After deduplication, we match any keyword (exoplanet, atmosphere, transit spectroscopy, JWST, molecular detection, atmospheric composition) in titles
+or abstracts, ignoring case. An empty list skips this step. The search applies
+its configured year cutoff. The bibliometric series starts in 2010.

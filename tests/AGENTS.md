@@ -8,10 +8,10 @@ Keep tests hermetic: no external search engine or LLM access. Assertions should
 prove filtering boundaries, phase provenance, cross-phase relationships,
 configuration validation, and output-path containment.
 
-The project-local 90% coverage gate measures `src/multi_phase/`. Shared
-literature, config-validation, and manuscript-variable modules are inherited
-from `template_literature_meta_analysis` and remain covered by that exemplar's
-own complete suite.
+The project-local 90% coverage gate measures the Advanced-owned modules
+(`src/multi_phase/`, `src/literature/`, `src/manuscript/`, `src/deep_research/`,
+and the `src/config*.py` modules). The declared provider packages are covered by
+the Meta project's own complete suite.
 
 Provider custody tests admit the actual selected source checkout or genuine Meta
 0.2.0 installed distribution separately. Installed origin, METADATA, RECORD and

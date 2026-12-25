@@ -55,13 +55,14 @@ $$
 $$
 
 where $N_{\text{start}}$ and $N_{\text{end}}$ are the publication counts in the first and
-last years of the corpus, respectively. The doubling time is
-$t_d = \ln(2) / \ln(1 + \text{CAGR})$. For this run: CAGR = 12.27\%, doubling time
-= 1.4 years.
+last years of the analysis, respectively. The compound annual growth rate is
+12.27\%. To estimate doubling time, the pipeline uses the arithmetic
+mean of annual growth rates $\bar{g}$. For a positive mean, the estimate is
+$t_d = \ln(2) / \ln(1 + \bar{g})$, or 1.4 years in this run.
 
 ## Configuration Surface
 
-A single `docs/manuscript/config.yaml` controls the search term, per-engine query and keyword
+A single `manuscript/config.yaml` controls the search term, per-engine query and keyword
 sets, engine enable toggles, subfield taxonomy, hypotheses, full-text and embedding
 options, and paper metadata. This run drew on 4 engines, a
 4-bucket taxonomy, and 4 hypotheses.
@@ -72,8 +73,9 @@ Intermediate and final outputs live under `output/` and are disposable and regen
 
 | File | Stage | Description |
 | --- | --- | --- |
-| `corpus.jsonl` | 01 | De-duplicated corpus (46 records) |
-| `temporal_analysis.json` | 02 | Year counts, CAGR, doubling time, peak year |
+| `corpus.jsonl` | 01 | Retrieved fixture (80 records) |
+| `combined_corpus.jsonl` | 01 | Configured phase union (46 unique records) |
+| `temporal_analysis.json` | 02 | Year-filtered analysis (46 records), CAGR, doubling time, peak year |
 | `subfield_classification.json` | 02 | Per-bucket paper counts |
 | `subfield_timeline.json` | 02 | Per-subfield annual breakdown |
 | `tfidf_data.json` | 02 | TF-IDF matrix, feature names, doc tokens |

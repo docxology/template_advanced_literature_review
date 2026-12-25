@@ -22,13 +22,12 @@ This directory documents how to work on the `template_advanced_literature_review
 
 ## Why This Project Has Its Own docs/ Hub
 
-Advanced imports common analysis, knowledge-graph, reproducibility and figure methods from the declared `template_literature_meta_analysis` distribution. It owns the distinct phase policy, retrieval adapters, configuration and phase-aware manuscript variables. Document the actual `manuscript/config.yaml` → `project_config.search_phases` control surface and the separately admitted provider boundary described in `architecture.md`.
+Advanced imports common analysis, knowledge-graph, reproducibility and figure methods from the declared `template_literature_meta_analysis` distribution. It owns the distinct phase policy, retrieval adapters, configuration and phase-aware manuscript variables. Document the actual `docs/manuscript/config.yaml` → `project_config.search_phases` control surface and the separately admitted provider boundary described in `architecture.md`.
 
 ## Verification
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90 -q
+uv run pytest projects/templates/template_advanced_literature_review/tests/ -q
 uv run python scripts/audit/check_template_drift.py --strict --project templates/template_advanced_literature_review
 uv run python scripts/docgen/exemplar_roster.py --check
 ```

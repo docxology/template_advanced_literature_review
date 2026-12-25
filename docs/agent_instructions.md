@@ -72,8 +72,7 @@ to complete this end-to-end.
 ## Rule 9: Verify The Touched Surface
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90 -q
+uv run pytest projects/templates/template_advanced_literature_review/tests/ -q
 uv run python projects/templates/template_advanced_literature_review/scripts/02_meta_analysis_pipeline.py
 uv run python projects/templates/template_advanced_literature_review/scripts/04_generate_figures.py --dpi 300
 uv run python projects/templates/template_advanced_literature_review/scripts/05_inject_variables.py

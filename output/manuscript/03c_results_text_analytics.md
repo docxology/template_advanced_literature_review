@@ -62,7 +62,7 @@ be interpreted.
 | JWST | 15 |
 
 <!-- FIGURE: entity_bar_chart.png -->
-![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the 20 most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../../output/figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
+![Top named entities for Exoplanet Atmospheres. The horizontal bar chart shows the most frequently extracted entities from abstracts, revealing recurring objects, instruments, methods, and concepts in the retained corpus.](../../output/figures/entity_bar_chart.png "Named Entities"){#fig:entity_bar_chart}
 
 \clearpage
 
@@ -97,16 +97,16 @@ reveal the most closely related works in the corpus.
 
 | Paper A | Paper B | Similarity |
 | --- | --- | --- |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
-| doi:10.5555/exoplanet atmosphe | doi:10.5555/exoplanet atmosphe | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0017` | `doi:10.5555/exoplanet atmospheres.0029` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0017` | `doi:10.5555/exoplanet atmospheres.0047` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0017` | `doi:10.5555/exoplanet atmospheres.0053` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0029` | `doi:10.5555/exoplanet atmospheres.0017` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0029` | `doi:10.5555/exoplanet atmospheres.0047` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0029` | `doi:10.5555/exoplanet atmospheres.0053` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0047` | `doi:10.5555/exoplanet atmospheres.0029` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0047` | `doi:10.5555/exoplanet atmospheres.0017` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0047` | `doi:10.5555/exoplanet atmospheres.0053` | 1.0000 |
+| `doi:10.5555/exoplanet atmospheres.0053` | `doi:10.5555/exoplanet atmospheres.0029` | 1.0000 |
 
 <!-- FIGURE: similarity_heatmap.png -->
 ![Document similarity for Exoplanet Atmospheres. The horizontal bar chart shows the 15 most similar document pairs ranked by cosine similarity of their TF-IDF/SVD embeddings. High-similarity pairs share topical and lexical content.](../../output/figures/similarity_heatmap.png "Similar Document Pairs"){#fig:similarity_heatmap}

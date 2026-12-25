@@ -11,22 +11,25 @@ jobs:
     timeout-minutes: 30
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Python 3.14
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.14"
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
         with:
           version: "0.14.0"
 
       - name: Prepare declared providers
         run: |
-          curl -fsSL -o /tmp/research_project_template-5.3.0-py3-none-any.whl \
+          WHEEL=/tmp/research_project_template-5.3.0-py3-none-any.whl
+          WHEEL_SHA256=a772ae6957638d56200b4aa62738b68d7f070a201f66e071d6646d7afac75d9f
+          curl -fsSL -o "$WHEEL" \
             https://github.com/docxology/template/releases/download/v5.3.0/research_project_template-5.3.0-py3-none-any.whl
+          echo "${WHEEL_SHA256}  ${WHEEL}" | sha256sum -c -
           git clone https://github.com/docxology/template_literature_meta_analysis.git /tmp/template_literature_meta_analysis
           git -C /tmp/template_literature_meta_analysis checkout 13745acaf0344dc5b1785dfaf5ee7415381f9652
 
@@ -46,4 +49,4 @@ jobs:
           scripts tests
 
       - name: Test
-        run: .venv/bin/python -m pytest tests/ -q --no-cov
+        run: .venv/bin/python -m pytest tests/ -q

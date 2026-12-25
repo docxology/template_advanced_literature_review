@@ -557,3 +557,79 @@ def test_injection_retains_exact_inputs_for_native_hydration(tmp_path: Path) -> 
     invoke()
     assert json.loads(retained.read_bytes()) == compute_variables(output)
     assert rendered.read_bytes() == b"changed\n"
+
+
+def test_fixture_honesty_cli_passes_and_reports_violations(tmp_path: Path) -> None:
+    import subprocess
+    import sys
+
+    corpus = PROJECT_ROOT / "output" / "data" / "combined_corpus.jsonl"
+    script = PROJECT_ROOT / "scripts" / "07_literature_evaluation.py"
+
+    clean = subprocess.run(
+        [
+            sys.executable,
+            str(script),
+            "--fixture-honesty",
+            "--corpus",
+            str(corpus),
+            "--output-dir",
+            str(tmp_path / "clean"),
+        ],
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert clean.returncode == 0, clean.stderr
+
+    manuscript = tmp_path / "manuscript"
+    manuscript.mkdir()
+    (manuscript / "claim.md").write_text(
+        "We found a universal effect in the exoplanet atmospheres literature.\n",
+        encoding="utf-8",
+    )
+    violating = subprocess.run(
+        [
+            sys.executable,
+            str(script),
+            "--fixture-honesty",
+            "--manuscript-dir",
+            str(manuscript),
+            "--corpus",
+            str(corpus),
+            "--output-dir",
+            str(tmp_path / "violating"),
+        ],
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert violating.returncode != 0
+    assert "claim.md:1" in violating.stderr
+    assert "Empirical claim phrasing" in violating.stderr
+
+
+def test_tracked_output_manuscript_matches_canonical_regeneration() -> None:
+    from infrastructure.core.files.portability import sanitize_machine_local_text
+
+    from manuscript.variables import compute_variables, inject_variables
+
+    variables = compute_variables(PROJECT_ROOT / "output")
+    output = PROJECT_ROOT / "output" / "manuscript"
+    excluded = {"AGENTS.md", "MANUSCRIPT_STATUS.md", "README.md", "SYNTAX.md"}
+    for path in sorted(MANUSCRIPT_ROOT.iterdir()):
+        if not path.is_file() or path.name in excluded:
+            continue
+        if not (
+            path.name in {"config.yaml", "preamble.md", "references.bib"}
+            or re.fullmatch(r"[0-9]{2}[a-z]?_.+\.md", path.name)
+        ):
+            continue
+        expected = path.read_text(encoding="utf-8")
+        if path.suffix == ".md":
+            expected = inject_variables(expected, variables, filename=path.name)
+        expected = sanitize_machine_local_text(expected)
+        rendered = (output / path.name).read_text(encoding="utf-8")
+        assert rendered == expected, (
+            f"output/manuscript/{path.name} is stale; rerun scripts/05_inject_variables.py"
+        )
