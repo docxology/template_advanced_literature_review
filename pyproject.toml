@@ -108,9 +108,13 @@ timeout = 120
 [tool.coverage.run]
 source = ["src"]
 branch = true
-# Coverage measures every Python module owned by this exemplar. The declared
-# meta-analysis engine has its own independent complete-source coverage gate.
+# Coverage measures the Advanced-owned modules. The declared provider packages
+# have their own independent complete-source coverage gate in the Meta project.
 omit = [
+    "src/analysis/*",
+    "src/knowledge_graph/*",
+    "src/reproducibility/*",
+    "src/visualization/*",
     "*/tests/*",
     "*/test_*.py",
     "*/__pycache__/*",

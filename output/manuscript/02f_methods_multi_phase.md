@@ -54,8 +54,8 @@ instrumental capability or scientific findings requires live, source-backed revi
 
 ### Phase 3: Molecular Detection Studies
 
-**Objective:** Identify papers focused on detecting and analyzing specific
-atmospheric molecules (H₂O, CO₂, CH₄, H₂S, Na, K) in the configured domain.
+Our **objective** was to find studies that detect or analyze water vapor, carbon
+dioxide, methane, hydrogen sulfide, sodium or potassium in exoplanet atmospheres.
 
 **Queries:**
 1. `"water vapor" AND "exoplanet" AND ("detection" OR "abundance")`
@@ -90,9 +90,9 @@ connection statistic for the retained corpus; it does not establish methodologic
 coherence across the field.
 
 ### Combined Corpus
-The deduplicated combined corpus contains 46 unique papers spanning
-2010--2023 (13 years). It provides a multi-phase
-description of the retained retrieval slice, not a field-wide account.
+Combining the phases and removing duplicates left 46 papers.
+The separate bibliometric series covers 2010 to 2023
+(13 years). Each count describes its own sample.
 
 ## LLM-Based Content Filtering
 
@@ -108,7 +108,7 @@ Three LLM-based content filters were designed for this review:
 3. **Molecular Detection Focus**: Filters for papers primarily focused on
    detecting and measuring specific atmospheric molecules.
 
-These filters are configurable through `docs/manuscript/config.yaml` and can be
+These filters are configurable through `manuscript/config.yaml` and can be
 enabled for specific phases or applied across the entire corpus. When enabled,
 they use a local Ollama LLM instance for cost-effective, privacy-preserving
 content classification.

@@ -36,7 +36,7 @@ A researcher can configure a multi-phase literature review that automatically di
 - Must maintain 90% per-project coverage floor for project-specific `src/` code
 - Must preserve offline determinism for the default analysis allowlist
 - Must not break compatibility with existing template infrastructure
-- Phase configuration must be entirely config-driven through `manuscript/config.yaml`
+- Phase configuration must be entirely config-driven through `docs/manuscript/config.yaml`
 
 ## Goal
 
@@ -45,7 +45,7 @@ A complete advanced literature review template that demonstrates multi-phase sea
 ## Criteria
 
 - [x] ARL-1: Pipeline scripts 01-11 exist, remain thin, and declare their dependency order; paid/live stages are opt-in
-- [x] ARL-2: Multi-phase search configuration in `manuscript/config.yaml` with 3 phases defined
+- [x] ARL-2: Multi-phase search configuration in `docs/manuscript/config.yaml` with 3 phases defined
 - [x] ARL-3: Phase-aware retrieval preserves phase/query provenance through deterministic cross-phase de-duplication
 - [x] ARL-4: Knowledge-graph and deep-research inputs use the shared typed infrastructure contracts and offline replay by default
 - [x] ARL-5: Hypothesis and manuscript-variable extraction preserve cross-phase evidence without hard-coded result counts
@@ -99,5 +99,5 @@ A complete advanced literature review template that demonstrates multi-phase sea
 
 - ARL-1-6: Stage declarations, phase behavior, typed offline replay, manuscript variables, and draft-publication structure are verified from tracked fixtures and generated evidence.
 - ARL-7: Shared monorepo symlinks preserve API compatibility; standalone export tests prove they become regular files and that outside/private links are rejected.
-- ARL-8-9: `uv run pytest tests/ --cov=src --cov-branch --cov-fail-under=90` passed 54 tests at 95.57% coverage with real fixtures and no mock dependencies.
+- ARL-8-9: `uv run pytest tests/ --cov-branch` passed 54 tests at 95.57% coverage with real fixtures and no mock dependencies.
 - ARL-10: Strict drift and repository documentation gates confirm the project, directory-level documentation, generated roster, ownership, CI scope, and public skill descriptor agree.

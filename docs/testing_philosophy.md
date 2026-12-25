@@ -2,9 +2,13 @@
 
 The suite enforces the repository **no-mocks** rule: real code runs on real
 data, HTTP is served locally by `pytest-httpserver`, and file I/O uses real
-temp files. `src/` coverage is gated at **≥ 90%** (`pyproject.toml` →
-`fail_under = 90`). See [`../tests/AGENTS.md`](../tests/AGENTS.md) for the
-concrete per-boundary patterns.
+temp files. Advanced-owned `src/` coverage (config, literature, multi-phase,
+manuscript variables, and deep research) is gated at **≥ 90%**
+(`pyproject.toml` → `fail_under = 90`). Declared provider packages
+(`analysis`, `knowledge_graph`, `reproducibility`, `visualization`) are omitted
+from this gate because the Meta project's complete-source suite covers them.
+See [`../tests/AGENTS.md`](../tests/AGENTS.md) for the concrete per-boundary
+patterns.
 
 ## Why no mocks
 
@@ -50,8 +54,7 @@ than injected mock exceptions.
 ## Coverage
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90 -q
+uv run pytest projects/templates/template_advanced_literature_review/tests/ -q
 ```
 
 Live pass/fail counts and the current coverage percentage belong in

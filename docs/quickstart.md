@@ -25,7 +25,9 @@ uv run python --version
 uv run pytest projects/templates/template_advanced_literature_review/tests/ -v --tb=short
 ```
 
-Expected: a passing suite at ≥90% coverage of `src/`. Live collection counts are tracked in
+Expected: a passing suite at ≥90% coverage of the Advanced-owned `src/` modules
+(config, literature, multi-phase, manuscript variables, and deep research). Live
+collection counts are tracked in
 [`COUNTS.md`](https://github.com/docxology/template/blob/main/docs/_generated/COUNTS.md).
 
 ## The Single Control Surface

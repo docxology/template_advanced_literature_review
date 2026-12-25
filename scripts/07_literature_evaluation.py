@@ -31,6 +31,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--query", type=str, default=None)
     parser.add_argument("--output-dir", type=str, default=str(DEFAULT_DATA_DIR))
     parser.add_argument(
+        "--manuscript-dir",
+        type=str,
+        default=str(PROJECT_ROOT / "docs" / "manuscript"),
+        help="Canonical manuscript directory audited by --fixture-honesty",
+    )
+    parser.add_argument(
         "--fixture-honesty",
         action="store_true",
         help="Audit manuscript for undisclosed empirical claims on synthetic fixture corpora",
@@ -60,18 +66,18 @@ def main() -> None:
 
     corpus = Corpus.load(corpus_path)
     if args.fixture_honesty:
-        manuscript_dir = PROJECT_ROOT / "docs" / "manuscript"
+        manuscript_dir = Path(args.manuscript_dir)
         if not manuscript_dir.is_dir():
             logger.error("Manuscript directory not found: %s", manuscript_dir)
             sys.exit(1)
-        violations = validate_fixture_honesty(manuscript_dir, corpus_path)
+        violations = validate_fixture_honesty(manuscript_dir, search_term=args.query)
         if violations:
             for v in violations:
                 logger.error(
                     "Fixture honesty: %s:%s %s — %s",
                     v.path,
-                    v.line,
-                    v.reason,
+                    v.line_number,
+                    v.message,
                     v.excerpt,
                 )
             sys.exit(1)

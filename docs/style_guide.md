@@ -34,8 +34,7 @@ Use real `Paper` objects, JSON/JSONL fixtures (including per-phase corpora),
 Use full project paths in commands from the repository root:
 
 ```bash
-uv run pytest projects/templates/template_advanced_literature_review/tests/ \
-  --cov=projects/templates/template_advanced_literature_review/src --cov-fail-under=90
+uv run pytest projects/templates/template_advanced_literature_review/tests/ -q
 uv run python projects/templates/template_advanced_literature_review/scripts/02_meta_analysis_pipeline.py
 ```
 

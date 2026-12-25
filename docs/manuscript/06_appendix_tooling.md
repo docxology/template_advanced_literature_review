@@ -84,7 +84,7 @@ uv run python projects/templates/template_advanced_literature_review/scripts/08_
 
 Every project-owned stage is covered by a no-mocks test suite (real computation and
 `pytest-httpserver` for network adapters) gated at $\geq 90\%$ coverage on the
-project-owned `src/multi_phase/` surface (`pyproject.toml` → `fail_under = 90`).
+Advanced-owned `src/` modules (`pyproject.toml` → `fail_under = 90`).
 The suite covers:
 
 - Multi-phase configuration validation (search, sampling, hypotheses, LLM filters)

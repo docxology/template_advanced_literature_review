@@ -181,8 +181,7 @@ injection raises — there are no silent `{{…}}` leaks in the rendered PDF. Se
 ## Verify your fork
 
 ```bash
-uv run pytest projects/working/my_phased_review/tests/ \
-  --cov=projects/working/my_phased_review/src --cov-fail-under=90 -q
+uv run pytest projects/working/my_phased_review/tests/ -q
 
 grep -ro '{{[A-Z_0-9]*}}' projects/working/my_phased_review/output/manuscript/ ; echo "exit=$? (1 = none found = good)"
 

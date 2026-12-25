@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,6 +17,7 @@ from _bootstrap import bootstrap_project
 
 PROJECT_ROOT = bootstrap_project()
 
+from infrastructure.core.files.portability import sanitize_machine_local_text
 from infrastructure.core.pipeline.artifacts import (
     snapshot_current_artifact_manifest,
     validate_artifact_manifest,
@@ -26,6 +28,37 @@ from infrastructure.validation.evidence_registry import (
     build_project_evidence_registry,
     write_evidence_registry_report,
 )
+
+from manuscript.variables import compute_variables, inject_variables
+
+_EXCLUDED_MANUSCRIPT_FILES = frozenset({"AGENTS.md", "MANUSCRIPT_STATUS.md", "README.md", "SYNTAX.md"})
+
+
+def _manuscript_drift_issues(project_root: Path) -> list[str]:
+    """Return rendered sections that differ from the canonical docs/manuscript source."""
+    output_dir = project_root / "output"
+    source_dir = project_root / "docs" / "manuscript"
+    rendered_dir = output_dir / "manuscript"
+    variables = compute_variables(output_dir)
+    issues: list[str] = []
+    for path in sorted(source_dir.iterdir()):
+        if not path.is_file() or path.name in _EXCLUDED_MANUSCRIPT_FILES:
+            continue
+        if not (
+            path.name in {"config.yaml", "preamble.md", "references.bib"}
+            or re.fullmatch(r"[0-9]{2}[a-z]?_.+\.md", path.name)
+        ):
+            continue
+        expected = path.read_text(encoding="utf-8")
+        if path.suffix == ".md":
+            expected = inject_variables(expected, variables, filename=path.name)
+        expected = sanitize_machine_local_text(expected)
+        rendered_path = rendered_dir / path.name
+        if not rendered_path.is_file():
+            issues.append(f"missing rendered manuscript file: {path.name}")
+        elif rendered_path.read_text(encoding="utf-8") != expected:
+            issues.append(f"rendered manuscript file is stale: {path.name}")
+    return issues
 
 
 def _parse_args() -> argparse.Namespace:
@@ -80,6 +113,7 @@ def main() -> int:
         cross_phase_issues.append("cross_phase_analysis.json is missing")
 
     reports_dir = output_dir / "reports"
+    manuscript_drift_issues = _manuscript_drift_issues(project_root)
     payload = {
         "schema_version": "advanced-literature-review-validation-v1",
         "project": args.project,
@@ -88,11 +122,15 @@ def main() -> int:
             "evidence_registry": evidence_path.exists(),
             "figure_registry": figure_ok,
             "cross_phase_analysis": cross_phase_ok,
+            "manuscript_sync": not manuscript_drift_issues,
         },
         "manifest_issues": list(manifest_report.issues),
         "figure_issues": figure_issues,
         "cross_phase_issues": cross_phase_issues,
-        "status": "pass" if manifest_report.valid and figure_ok and cross_phase_ok else "fail",
+        "manuscript_drift_issues": manuscript_drift_issues,
+        "status": "pass"
+        if manifest_report.valid and figure_ok and cross_phase_ok and not manuscript_drift_issues
+        else "fail",
     }
     report_path = reports_dir / "validation_report.json"
     report_path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
