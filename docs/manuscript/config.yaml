@@ -436,3 +436,10 @@ project_config:
       - "chemical equilibrium"
       - "circulation models"
       - "retrieval algorithms"
+files:
+  - 02_methods.md
+  - 02_methods_overview.md
+  - 03_results.md
+  - 04_discussion.md
+  - 06_appendix_tooling.md
+  - 99_references.md
