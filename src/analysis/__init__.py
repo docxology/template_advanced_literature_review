@@ -14,6 +14,8 @@ from .temporal_analysis import compute_temporal_metrics, estimate_growth_rate
 from .text_processing import build_tfidf_matrix, remove_stopwords, tokenize
 from .topic_modeling import fit_nmf_topics, get_document_topics
 
+__version__ = "0.2.0"
+
 __all__ = [
     "build_citation_graph",
     "build_reference_index",
