@@ -190,12 +190,18 @@ class MultiPhaseSearchRunner:
 
     def _resolve_duplicate(self, first: Paper, second: Paper) -> Paper:
         """Resolve repeated canonical IDs according to the configured phase policy."""
-        if self.duplicate_resolution == "keep_first":
+        if first is second or self.duplicate_resolution == "keep_first":
             return first
         if self.duplicate_resolution == "keep_last":
             return second
-        preferred = Corpus(papers=[first, second]).papers[0]
-        other = first if preferred is second else second
+        # Meta's record ranking uses numeric citation counts. Coerce unknown
+        # values only for that comparison and keep the retrieved values intact.
+        first_ranked = replace(first, citation_count=0) if first.citation_count is None else first
+        second_ranked = replace(second, citation_count=0) if second.citation_count is None else second
+        if Corpus(papers=[first_ranked, second_ranked]).papers[0] is first_ranked:
+            preferred, other = first, second
+        else:
+            preferred, other = second, first
         return replace(
             preferred,
             abstract=preferred.abstract or other.abstract,
@@ -207,7 +213,7 @@ class MultiPhaseSearchRunner:
             s2_id=preferred.s2_id or other.s2_id,
             openalex_id=preferred.openalex_id or other.openalex_id,
             venue=preferred.venue or other.venue,
-            citation_count=preferred.citation_count if preferred.citation_count else other.citation_count,
+            citation_count=preferred.citation_count if preferred.citation_count is not None else other.citation_count,
             references=list(dict.fromkeys([*(preferred.references or []), *(other.references or [])])),
             publication_date=preferred.publication_date or other.publication_date,
             keywords=list(dict.fromkeys([*preferred.keywords, *other.keywords])),

@@ -667,6 +667,21 @@ def test_phase_duplicate_policy_merges_metadata_without_mutating_inputs(tmp_path
     assert paper.references == ["doi:10.1234/ref1"]
 
 
+@pytest.mark.parametrize("observed_count", [None, 0, 5])
+def test_phase_merge_preserves_missing_and_measured_citation_counts(tmp_path: Path, observed_count: int | None) -> None:
+    path = tmp_path / "config.yaml"
+    path.write_text("project_config: {phase_integration: {duplicate_resolution: merge_metadata}}\n", encoding="utf-8")
+    runner = MultiPhaseSearchRunner(path)
+    unknown = Paper(
+        title="Same", doi="10.1234/same", citation_count=None, abstract="Observed", venue="Journal", openalex_id="W12"
+    )
+    other = Paper(title="Same", doi="10.1234/same", citation_count=observed_count)
+    runner._record_phase_papers([unknown], "first")
+    runner._record_phase_papers([other], "second")
+    assert runner.all_phased_papers[unknown.canonical_id].paper.citation_count == observed_count
+    assert unknown.citation_count is None
+
+
 def test_cross_phase_citation_validation_can_be_disabled(config_path: Path, tmp_path: Path) -> None:
     runner = MultiPhaseSearchRunner(config_path, output_dir=tmp_path / "output")
     assert runner.validate_cross_phase_citations() == {}
