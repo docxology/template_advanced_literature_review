@@ -50,26 +50,12 @@ before execution. Installed acceptance requires its admitted wheel; copying
 Advanced's source tree alone does not supply that dependency. See
 [`STANDALONE.md`](STANDALONE.md) for the installation boundary.
 
-The default offline lane is `scripts/01b_fixture_phase_replay.py` followed by the
-deterministic stages below (that is what `analysis.scripts` in
-`docs/manuscript/config.yaml` runs). For a live corpus refresh instead, run from the
-template repository root:
-
-```bash
-# Prepare the genuine SDK/Meta and own environment first (README Dependencies).
-PROJECT=projects/templates/template_advanced_literature_review
-PYTHON="$PWD/$PROJECT/.venv/bin/python"
-# This is an intentional live refresh, not the default fixture replay:
-"$PYTHON" "$PROJECT/scripts/01_multi_phase_search.py" --live
-"$PYTHON" "$PROJECT/scripts/02_meta_analysis_pipeline.py"
-"$PYTHON" "$PROJECT/scripts/03_build_knowledge_graph.py" --max-papers 0
-"$PYTHON" "$PROJECT/scripts/04_generate_figures.py" --dpi 300
-"$PYTHON" "$PROJECT/scripts/06_fulltext_assessment.py"
-"$PYTHON" "$PROJECT/scripts/07_literature_evaluation.py"
-"$PYTHON" "$PROJECT/scripts/08_deep_research_dispatch.py"
-"$PYTHON" "$PROJECT/scripts/09_export_bibliography.py"
-"$PYTHON" "$PROJECT/scripts/05_inject_variables.py"
-```
+The default offline lane reads the committed synthetic corpus. For actual
+exoplanet observations, follow the [evidence-map guide](docs/guides/exoplanet-evidence-map.md).
+The legacy `01_multi_phase_search.py --live --output-dir PATH` requires a fresh
+directory and writes its partial artifacts before returning a failed outcome.
+Pass a screened corpus and an output directory explicitly to downstream stages
+for any separate run. Stage 08 replays the synthetic demonstration.
 
 Full-text download and reproducibility scoring are explicit network/LLM
 enrichments. Run their dependency chain in this order, then reinject the

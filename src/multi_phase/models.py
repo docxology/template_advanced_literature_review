@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from literature.models import Paper
+from multi_phase.retrieval import QueryReceipt
 
 
 @dataclass
@@ -18,6 +19,10 @@ class PhaseMetadata:
     start_time: float
     end_time: float | None = None
     queries_executed: list[str] = field(default_factory=list)
+    queries_planned: list[str] = field(default_factory=list)
+    query_receipts: list[QueryReceipt] = field(default_factory=list)
+    query_outcomes: dict[str, int] = field(default_factory=dict)
+    retrieval_complete: bool = False
     papers_discovered: int = 0
     papers_after_deterministic_filters: int = 0
     papers_after_llm_filters: int = 0

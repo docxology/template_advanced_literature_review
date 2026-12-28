@@ -84,10 +84,12 @@ discovered in multiple phases are tracked with full provenance, enabling
 analysis of papers that span multiple research paradigms.
 
 ### Citation Validation
-Cross-phase citation analysis records that 39.4% of
-later-phase papers cite foundational work from Phase 1. This is a descriptive
-connection statistic for the retained corpus; it does not establish methodological
-coherence across the field.
+The unweighted mean of the per-phase citation sufficiency rates is
+25.6%. Each phase rate divides the number of retained
+works meeting the configured threshold for distinct citations into its
+dependency phases by that phase's retained work count. Works with missing
+reference data remain visible separately. These rates describe recorded links
+in the synthetic fixture.
 
 ### Combined Corpus
 Combining the phases and removing duplicates left 46 papers.

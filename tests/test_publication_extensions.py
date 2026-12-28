@@ -630,6 +630,24 @@ def test_tracked_output_manuscript_matches_canonical_regeneration() -> None:
             expected = inject_variables(expected, variables, filename=path.name)
         expected = sanitize_machine_local_text(expected)
         rendered = (output / path.name).read_text(encoding="utf-8")
-        assert rendered == expected, (
-            f"output/manuscript/{path.name} is stale; rerun scripts/05_inject_variables.py"
-        )
+        assert rendered == expected, f"output/manuscript/{path.name} is stale; rerun scripts/05_inject_variables.py"
+
+
+def test_citation_rate_mean_includes_a_populated_phase_with_no_qualifying_works(tmp_path: Path) -> None:
+    from manuscript.variables import compute_variables
+
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "phase_metadata.json").write_text(
+        json.dumps(
+            {
+                "citation_validation": {
+                    "with_links": {"total_papers": 2, "citation_rate": 0.5},
+                    "without_links": {"total_papers": 4, "citation_rate": 0.0},
+                    "empty": {"total_papers": 0, "citation_rate": 0.0},
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    assert compute_variables(tmp_path)["CROSS_PHASE_CITATION_RATE"] == "25.0"

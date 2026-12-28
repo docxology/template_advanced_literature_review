@@ -12,6 +12,7 @@ _SCRIPTS = Path(__file__).resolve().parent
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
+from _artifact_scope import parse_scoped_paths
 from _bootstrap import bootstrap_project
 
 PROJECT_ROOT = bootstrap_project()
@@ -25,14 +26,12 @@ from literature.corpus import Corpus
 def parse_args() -> argparse.Namespace:
     """Parse args."""
     parser = argparse.ArgumentParser(description="Export the literature corpus to a unified BibTeX file.")
-    parser.add_argument("--corpus", type=str, default=str(DEFAULT_CORPUS_PATH))
-    parser.add_argument("--output-dir", type=str, default=str(DEFAULT_DATA_DIR))
     parser.add_argument(
         "--log-level",
         default="INFO",
         choices=["DEBUG", "INFO", "WARNING", "ERROR"],
     )
-    return parser.parse_args()
+    return parse_scoped_paths(parser, "--corpus", DEFAULT_CORPUS_PATH, DEFAULT_DATA_DIR)
 
 
 def main() -> None:

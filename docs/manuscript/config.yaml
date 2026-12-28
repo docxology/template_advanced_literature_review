@@ -138,7 +138,7 @@ project_config:
       queries:
         - '"James Webb" AND "atmosphere" AND ("exoplanet" OR "planet")'
         - '"JWST" AND "transit" AND "spectroscopy"'
-        - '"NIRSpec" OR "MIRI" OR "NIRCam" AND "exoplanet"'
+        - '("NIRSpec" OR "MIRI" OR "NIRCam" OR "NIRISS") AND "exoplanet"'
       max_results_per_query: 300
       engines:
         arxiv: true
@@ -163,8 +163,8 @@ project_config:
         - '"water vapor" AND "exoplanet" AND ("detection" OR "abundance")'
         - '"carbon dioxide" AND "exoplanet" AND ("CO2" OR "atmosphere")'
         - '"methane" AND "exoplanet" AND ("CH4" OR "atmosphere")'
-        - '"hydrogen sulfide" OR "H2S" AND "exoplanet"'
-        - '"sodium" OR "potassium" AND "exoplanet atmosphere"'
+        - '("hydrogen sulfide" OR "hydrogen sulphide" OR "H2S") AND "exoplanet"'
+        - '("sodium" OR "potassium") AND "exoplanet atmosphere"'
       max_results_per_query: 200
       engines:
         arxiv: true
@@ -241,7 +241,7 @@ project_config:
     # Validation: papers from later phases should cite papers from earlier phases
     citation_validation:
       enabled: true
-      min_cross_phase_citations: 2  # Phase 2/3 papers should cite ≥2 Phase 1 papers
+      min_cross_phase_citations: 2  # Count two distinct recorded targets across the declared dependency phases
     # Quality gates: phase-specific minimum quality thresholds
     quality_gates:
       phase_1_foundation:

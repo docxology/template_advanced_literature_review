@@ -69,7 +69,7 @@ export has no fixture. From the prepared project directory:
 
 This is synthetic replay, not live retrieval. `--max-papers 0` reloads retained
 assertions rather than calling a model. A separately authorized actual search
-uses `scripts/01_multi_phase_search.py --live` and retains engine/phase evidence.
+uses `scripts/01_multi_phase_search.py --live --output-dir PATH` and retains engine/phase evidence.
 
 See `rendering_pipeline.md` for the full 11-stage sequence, including the optional
 full-text/reproducibility enrichment stages (10, 11) and the offline deep-research

@@ -1,0 +1,283 @@
+{
+  "schema": "advanced-discovery-profile/v1",
+  "protocol_version": "1.1.0",
+  "from_year": 1995,
+  "cutoff_utc": "2026-12-28",
+  "providers": {
+    "ads": {
+      "page_size": 10,
+      "pages": 2
+    },
+    "arxiv": {
+      "page_size": 10,
+      "pages": 2
+    },
+    "openalex": {
+      "page_size": 15,
+      "pages": 1
+    },
+    "crossref": {
+      "page_size": 10,
+      "pages": 2,
+      "sort": "score"
+    }
+  },
+  "queries": [
+    {
+      "id": "F01",
+      "phase": "foundation",
+      "targets": [
+        "exoplanet",
+        "extrasolar planet"
+      ],
+      "topics": [
+        "transmission spectroscopy",
+        "transit spectroscopy",
+        "atmospheric spectrum"
+      ],
+      "crossref": "exoplanet atmosphere transmission spectroscopy extrasolar giant planet"
+    },
+    {
+      "id": "F02",
+      "phase": "foundation",
+      "targets": [
+        "exoplanet",
+        "extrasolar planet"
+      ],
+      "topics": [
+        "emission spectrum",
+        "secondary eclipse",
+        "thermal phase curve"
+      ],
+      "crossref": "exoplanet atmosphere thermal emission secondary eclipse phase curve"
+    },
+    {
+      "id": "F03",
+      "phase": "foundation",
+      "targets": [
+        "exoplanet",
+        "extrasolar planet"
+      ],
+      "topics": [
+        "high resolution spectroscopy",
+        "cross correlation",
+        "direct imaging spectrum"
+      ],
+      "crossref": "exoplanet atmospheric high resolution spectroscopy cross correlation direct imaging spectrum"
+    },
+    {
+      "id": "F04",
+      "phase": "foundation",
+      "targets": [
+        "exoplanet",
+        "extrasolar planet"
+      ],
+      "topics": [
+        "flat transmission spectrum",
+        "clouds",
+        "haze",
+        "stellar contamination"
+      ],
+      "crossref": "exoplanet atmosphere flat transmission spectrum clouds haze stellar contamination"
+    },
+    {
+      "id": "F05",
+      "phase": "foundation",
+      "targets": [
+        "HD 209458 b",
+        "HD209458b"
+      ],
+      "topics": [
+        "sodium",
+        "carbon monoxide",
+        "transit spectrum"
+      ],
+      "crossref": "HD 209458 b sodium carbon monoxide transit spectrum"
+    },
+    {
+      "id": "J01",
+      "phase": "jwst",
+      "targets": [
+        "exoplanet",
+        "extrasolar planet"
+      ],
+      "topics": [
+        "JWST",
+        "James Webb",
+        "NIRISS",
+        "NIRSpec",
+        "NIRCam",
+        "MIRI"
+      ],
+      "crossref": "James Webb JWST exoplanet atmosphere NIRISS NIRSpec NIRCam MIRI spectroscopy"
+    },
+    {
+      "id": "J02",
+      "phase": "jwst",
+      "targets": [
+        "WASP-39 b",
+        "WASP-39b"
+      ],
+      "topics": [
+        "JWST",
+        "NIRISS",
+        "NIRSpec",
+        "NIRCam",
+        "MIRI"
+      ],
+      "crossref": "WASP-39 b JWST spectroscopy NIRISS NIRSpec NIRCam MIRI atmosphere"
+    },
+    {
+      "id": "J03",
+      "phase": "jwst",
+      "targets": [
+        "TRAPPIST-1 b",
+        "TRAPPIST-1 c",
+        "TRAPPIST-1b",
+        "TRAPPIST-1c"
+      ],
+      "topics": [
+        "eclipse",
+        "emission",
+        "phase curve"
+      ],
+      "crossref": "TRAPPIST-1 b c thermal emission eclipse phase curve"
+    },
+    {
+      "id": "J04",
+      "phase": "jwst",
+      "targets": [
+        "VHS 1256",
+        "WASP-121 b"
+      ],
+      "topics": [
+        "JWST",
+        "direct spectrum",
+        "transit spectroscopy"
+      ],
+      "crossref": "VHS 1256 WASP-121 b JWST direct spectrum transit spectroscopy"
+    },
+    {
+      "id": "S01",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "WASP-43b",
+        "WASP-43 b"
+      ],
+      "topics": [
+        "water vapor",
+        "water vapour",
+        "H2O",
+        "water abundance"
+      ],
+      "crossref": "exoplanet WASP-43b water vapor vapour H2O abundance spectroscopy"
+    },
+    {
+      "id": "S02",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "WASP-39b",
+        "HD 209458 b"
+      ],
+      "topics": [
+        "carbon dioxide",
+        "carbon monoxide",
+        "CO2"
+      ],
+      "crossref": "exoplanet WASP-39b HD 209458 b carbon dioxide monoxide CO2 spectrum"
+    },
+    {
+      "id": "S03",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "WASP-80 b",
+        "WASP-80b"
+      ],
+      "topics": [
+        "methane",
+        "CH4"
+      ],
+      "crossref": "exoplanet WASP-80 b methane CH4 transmission emission"
+    },
+    {
+      "id": "S04",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "WASP-39b"
+      ],
+      "topics": [
+        "sulfur dioxide",
+        "sulphur dioxide",
+        "SO2"
+      ],
+      "crossref": "exoplanet WASP-39b sulfur sulphur dioxide SO2 atmosphere"
+    },
+    {
+      "id": "S05",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "HD 189733 b",
+        "HD 189733b"
+      ],
+      "topics": [
+        "hydrogen sulfide",
+        "hydrogen sulphide",
+        "H2S"
+      ],
+      "crossref": "exoplanet HD 189733 b hydrogen sulfide sulphide H2S atmosphere"
+    },
+    {
+      "id": "S06",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "hot Jupiter"
+      ],
+      "topics": [
+        "atomic sodium",
+        "atomic potassium",
+        "sodium absorption",
+        "potassium absorption"
+      ],
+      "crossref": "exoplanet hot Jupiter atomic sodium potassium absorption spectrum"
+    },
+    {
+      "id": "S07",
+      "phase": "species",
+      "targets": [
+        "K2-18 b",
+        "K2-18b"
+      ],
+      "topics": [
+        "dimethyl sulfide",
+        "dimethyl sulphide",
+        "dimethyl disulfide",
+        "dimethyl disulphide",
+        "DMS",
+        "DMDS"
+      ],
+      "crossref": "K2-18 b dimethyl sulfide sulphide disulfide disulphide DMS DMDS"
+    },
+    {
+      "id": "S08",
+      "phase": "species",
+      "targets": [
+        "exoplanet",
+        "K2-18 b",
+        "TRAPPIST-1 b"
+      ],
+      "topics": [
+        "upper limit",
+        "non detection",
+        "reanalysis",
+        "stellar contamination"
+      ],
+      "crossref": "exoplanet K2-18 b TRAPPIST-1 b upper limit reanalysis stellar contamination"
+    }
+  ]
+}

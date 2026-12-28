@@ -14,8 +14,11 @@ import argparse
 import hashlib
 import json
 import logging
+import re
+import tempfile
 import time
-from dataclasses import asdict
+from copy import deepcopy
+from dataclasses import asdict, replace
 from pathlib import Path
 from typing import Any
 
@@ -25,6 +28,7 @@ from config_loader import _load_yaml
 from literature.corpus import Corpus
 from literature.models import Paper
 from literature.search_runner import run_literature_search
+from multi_phase.citations import normalize_reference, reference_aliases
 from multi_phase.contracts import (
     build_cross_phase_conflict_report,
     validate_phase_artifact_manifest,
@@ -32,10 +36,20 @@ from multi_phase.contracts import (
 )
 from multi_phase.llm_filter import LLMFilterEngine
 from multi_phase.models import PhasedPaper, PhaseMetadata
+from multi_phase.retrieval import (
+    ENGINE_NAMES,
+    QueryReceipt,
+    arxiv_query,
+    count_query_outcomes,
+    missing_engine_receipts,
+    query_status,
+    read_engine_receipts,
+)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PHASE_ARTIFACT_MANIFEST_SCHEMA = "advanced-literature-review/phase-artifact-manifest/1"
 CROSS_PHASE_ANALYSIS_SCHEMA = "advanced-literature-review/cross-phase-analysis/1"
+PHASE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*")
 
 logger = logging.getLogger(__name__)
 
@@ -50,6 +64,7 @@ class MultiPhaseSearchRunner:
         project_root: Path = PROJECT_ROOT,
         output_dir: Path | None = None,
         config_source_bytes: bytes | None = None,
+        engine_endpoints: dict[str, str] | None = None,
     ):
         """Initialize the multi-phase search runner from a config file.
 
@@ -58,17 +73,27 @@ class MultiPhaseSearchRunner:
             project_root: Root directory of the project.
             output_dir: Directory for output data; defaults to
                 ``project_root / "output" / "data"``.
+            config_source_bytes: An already admitted copy of the YAML source.
+            engine_endpoints: Explicit Meta client endpoint overrides for local HTTP tests.
         """
         self.config_path = config_path
         self.project_root = project_root.resolve()
         self.output_dir = output_dir.resolve() if output_dir is not None else self.project_root / "output" / "data"
         if config_source_bytes is None and not Path(config_path).is_file():
             raise FileNotFoundError(f"Configuration file not found: {config_path}")
-        self.config = _load_yaml(config_path, source_bytes=config_source_bytes)
+        config_bytes = config_source_bytes if config_source_bytes is not None else Path(config_path).read_bytes()
+        self.config = _load_yaml(config_path, source_bytes=config_bytes)
+        self.config_sha256 = hashlib.sha256(config_bytes).hexdigest()
         self.project_config = self.config.get("project_config", {})
         self.search_phases: dict[str, Any] = self.project_config.get("search_phases", {})
         self.llm_filters: dict[str, Any] = self.project_config.get("llm_filters", {})
         self.llm_phase_status: dict[str, str] = {}
+        self.engine_endpoints = engine_endpoints or {}
+        self.duplicate_resolution = self.project_config.get("phase_integration", {}).get(
+            "duplicate_resolution", "keep_first"
+        )
+        if self.duplicate_resolution not in {"keep_first", "keep_last", "merge_metadata"}:
+            raise ValueError("duplicate_resolution must be keep_first, keep_last, or merge_metadata")
 
         self.phase_metadata: dict[str, PhaseMetadata] = {}
         self.all_phased_papers: dict[str, PhasedPaper] = {}
@@ -163,17 +188,45 @@ class MultiPhaseSearchRunner:
         )
         return filtered
 
-    @staticmethod
-    def _deduplicate_papers(papers: list[Paper]) -> list[Paper]:
-        """Return the first record for each canonical paper identifier."""
-        seen_ids: set[str] = set()
-        unique_papers: list[Paper] = []
+    def _resolve_duplicate(self, first: Paper, second: Paper) -> Paper:
+        """Resolve repeated canonical IDs according to the configured phase policy."""
+        if first is second or self.duplicate_resolution == "keep_first":
+            return first
+        if self.duplicate_resolution == "keep_last":
+            return second
+        # Meta's record ranking uses numeric citation counts. Coerce unknown
+        # values only for that comparison and keep the retrieved values intact.
+        first_ranked = replace(first, citation_count=0) if first.citation_count is None else first
+        second_ranked = replace(second, citation_count=0) if second.citation_count is None else second
+        if Corpus(papers=[first_ranked, second_ranked]).papers[0] is first_ranked:
+            preferred, other = first, second
+        else:
+            preferred, other = second, first
+        return replace(
+            preferred,
+            abstract=preferred.abstract or other.abstract,
+            authors=preferred.authors or other.authors,
+            year=preferred.year if preferred.year is not None else other.year,
+            doi=preferred.doi or other.doi,
+            pmid=preferred.pmid or other.pmid,
+            arxiv_id=preferred.arxiv_id or other.arxiv_id,
+            s2_id=preferred.s2_id or other.s2_id,
+            openalex_id=preferred.openalex_id or other.openalex_id,
+            venue=preferred.venue or other.venue,
+            citation_count=preferred.citation_count if preferred.citation_count is not None else other.citation_count,
+            references=list(dict.fromkeys([*(preferred.references or []), *(other.references or [])])),
+            publication_date=preferred.publication_date or other.publication_date,
+            keywords=list(dict.fromkeys([*preferred.keywords, *other.keywords])),
+        )
+
+    def _deduplicate_papers(self, papers: list[Paper]) -> list[Paper]:
+        """Preserve first-seen work order and resolve repeated canonical IDs."""
+        unique_papers: dict[str, Paper] = {}
         for paper in papers:
             canonical_id = paper.canonical_id
-            if canonical_id not in seen_ids:
-                seen_ids.add(canonical_id)
-                unique_papers.append(paper)
-        return unique_papers
+            first = unique_papers.get(canonical_id)
+            unique_papers[canonical_id] = paper if first is None else self._resolve_duplicate(first, paper)
+        return list(unique_papers.values())
 
     def _record_phase_papers(self, papers: list[Paper], phase_id: str) -> None:
         """Merge retained papers into the cross-phase provenance registry."""
@@ -185,12 +238,84 @@ class MultiPhaseSearchRunner:
                     discovered_in_phase=phase_id,
                 )
                 continue
-            phases = self.all_phased_papers[canonical_id].phases_found_in
-            if phase_id not in phases:
-                phases.append(phase_id)
+            phased = self.all_phased_papers[canonical_id]
+            phased.paper = self._resolve_duplicate(phased.paper, paper)
+            if phase_id not in phased.phases_found_in:
+                phased.phases_found_in.append(phase_id)
+
+    def _execute_query(
+        self,
+        phase_id: str,
+        index: int,
+        query: str,
+        max_results: int,
+        planned_queries: dict[str, str],
+    ) -> tuple[list[Paper], QueryReceipt]:
+        """Dispatch a single query and reconcile its fresh provider reports."""
+        receipt: QueryReceipt = {
+            "query": query,
+            "query_index": index,
+            "attempted": False,
+            "status": "skipped",
+            "detail": "",
+            "provider_report": None,
+            "engines": missing_engine_receipts(planned_queries),
+        }
+        if not planned_queries:
+            receipt["detail"] = "no engines enabled"
+            return [], receipt
+
+        destination = self.output_dir / "queries" / phase_id / str(index)
+        expected_corpus = destination / "data" / "corpus.jsonl"
+        report_path = expected_corpus.with_name("retrieval_report.json")
+        papers: list[Paper] = []
+        try:
+            destination.mkdir(parents=True, exist_ok=False)
+            config = deepcopy(self.config)
+            config["project_config"].setdefault("search", {}).update(
+                query=query,
+                max_results=max_results,
+                resume=False,
+                clear_corpus=True,
+                engines={engine: engine in planned_queries for engine in ENGINE_NAMES},
+                arxiv_queries=[planned_queries["arxiv"]] if "arxiv" in planned_queries else [],
+            )
+            with tempfile.TemporaryDirectory(dir=destination, prefix=".query-config-") as directory:
+                config_path = Path(directory) / "config.yaml"
+                config_path.write_text(yaml.safe_dump(config), encoding="utf-8")
+                flags = {
+                    f"skip_{'s2' if engine == 'semantic_scholar' else engine}": engine not in planned_queries
+                    for engine in ENGINE_NAMES
+                }
+                args = argparse.Namespace(
+                    config=str(config_path),
+                    query=query,
+                    max_results=max_results,
+                    start_year=None,
+                    resume=False,
+                    clear_corpus=True,
+                    output_dir=str(destination),
+                    **flags,
+                )
+                receipt["attempted"] = True
+                corpus_path = run_literature_search(args, project_root=self.project_root, **self.engine_endpoints)
+                if corpus_path.resolve() != expected_corpus or not expected_corpus.is_file():
+                    raise ValueError("Provider did not produce a fresh query corpus inside the run directory")
+                papers = Corpus.load(expected_corpus).papers
+                receipt["engines"] = read_engine_receipts(report_path, query, max_results, planned_queries, len(papers))
+                receipt["status"] = query_status(receipt["engines"])
+                if report_path.is_file():
+                    receipt["provider_report"] = report_path.relative_to(self.output_dir).as_posix()
+        except (OSError, RuntimeError, TypeError, ValueError, yaml.YAMLError) as exc:
+            receipt["status"] = "failed"
+            receipt["detail"] = type(exc).__name__
+            logger.error("Phase %s query %d failed: %s", phase_id, index + 1, type(exc).__name__)
+        return papers, receipt
 
     def execute_phase(self, phase_id: str, phase_config: dict[str, Any]) -> list[Paper]:
         """Execute a single search phase using the existing search infrastructure."""
+        if not PHASE_ID.fullmatch(phase_id):
+            raise ValueError("Invalid phase ID")
         logger.info(f"=== Starting phase: {phase_id} ===")
 
         metadata = PhaseMetadata(
@@ -205,69 +330,20 @@ class MultiPhaseSearchRunner:
         max_results_per_query = phase_config.get("max_results_per_query", 500)
         engines_config = phase_config.get("engines", {})
 
-        metadata.queries_executed = queries
-
+        metadata.queries_planned = list(queries)
         all_papers: list[Paper] = []
-
-        import argparse
-
-        # Execute each query using the existing search runner
-        for i, query in enumerate(queries):
-            logger.info(f"Phase {phase_id} query {i + 1}/{len(queries)}: {query}")
-
-            # Create a temporary config with this query to prevent override
-            import copy
-            import tempfile
-
-            temp_config = copy.deepcopy(self.config)
-            temp_config["project_config"]["search"]["query"] = query
-            temp_config["project_config"]["search"]["max_results"] = max_results_per_query
-            temp_config["project_config"]["search"]["engines"] = engines_config
-
-            with tempfile.NamedTemporaryFile(mode="w", suffix=".yaml", delete=False, dir=str(self.project_root)) as f:
-                yaml.dump(temp_config, f)
-                temp_config_path = Path(f.name)
-
-            try:
-                phase_output_dir = self.output_dir / "queries" / phase_id / str(i)
-
-                args = argparse.Namespace(
-                    config=str(temp_config_path),
-                    query=query,
-                    max_results=max_results_per_query,
-                    start_year=None,
-                    resume=False,
-                    clear_corpus=True,
-                    output_dir=str(phase_output_dir),
-                    skip_arxiv=not engines_config.get("arxiv", False),
-                    skip_s2=not engines_config.get("semantic_scholar", False),
-                    skip_openalex=not engines_config.get("openalex", False),
-                    skip_crossref=not engines_config.get("crossref", False),
-                    skip_pubmed=not engines_config.get("pubmed", False),
-                    skip_sovietrxiv=not engines_config.get("sovietrxiv", False),
-                    skip_chinarxiv=not engines_config.get("chinarxiv", False),
-                    skip_europepmc=not engines_config.get("europepmc", False),
-                    skip_biorxiv=not engines_config.get("biorxiv", False),
-                )
-
-                corpus_path = run_literature_search(args, project_root=self.project_root)
-                if corpus_path.exists():
-                    query_corpus = Corpus.load(corpus_path)
-                    all_papers.extend(query_corpus.papers)
-                    logger.info(f"  Query {i + 1}: {len(query_corpus.papers)} papers")
-                else:
-                    logger.warning(f"  Query {i + 1}: No results file created")
-            except (
-                OSError,
-                RuntimeError,
-                TypeError,
-                ValueError,
-                yaml.YAMLError,
-            ) as exc:
-                logger.error("  Query %d failed: %s", i + 1, exc)
-            finally:
-                if temp_config_path.exists():
-                    temp_config_path.unlink()
+        arxiv_overrides = phase_config.get("arxiv_query_overrides", {})
+        for index, query in enumerate(queries):
+            planned_queries = {engine: query for engine in ENGINE_NAMES if engines_config.get(engine) is True}
+            if "arxiv" in planned_queries:
+                planned_queries["arxiv"] = arxiv_overrides.get(query) or arxiv_query(query)
+            papers, receipt = self._execute_query(phase_id, index, query, max_results_per_query, planned_queries)
+            all_papers.extend(papers)
+            metadata.query_receipts.append(receipt)
+            if receipt["attempted"]:
+                metadata.queries_executed.append(query)
+        metadata.query_outcomes = count_query_outcomes(metadata.query_receipts)
+        metadata.retrieval_complete = bool(queries) and metadata.query_outcomes.keys() <= {"empty", "succeeded"}
 
         # Deduplicate within phase
         unique_papers = self._deduplicate_papers(all_papers)
@@ -320,6 +396,7 @@ class MultiPhaseSearchRunner:
                 phase_papers[phase_id].add(cid)
 
         validation_results: dict[str, Any] = {}
+        aliases = reference_aliases(self.all_phased_papers)
 
         for phase_id in self.search_phases:
             if phase_id not in phase_papers:
@@ -334,17 +411,26 @@ class MultiPhaseSearchRunner:
             citing_papers = 0
             total_papers = len(phase_papers[phase_id])
             papers_without_sufficient_citations: list[str] = []
+            papers_missing_references: list[str] = []
+            targets_by_paper: dict[str, list[str]] = {}
+            unresolved_references: dict[str, list[str]] = {}
+            prior_ids = set().union(*(phase_papers.get(dependency, set()) for dependency in depends_on))
 
-            for cid in phase_papers[phase_id]:
+            for cid in sorted(phase_papers[phase_id]):
                 paper = self.all_phased_papers[cid].paper
-                citations_found = 0
-                for dep_phase in depends_on:
-                    if dep_phase in phase_papers:
-                        for ref_id in paper.references:
-                            if ref_id in phase_papers[dep_phase]:
-                                citations_found += 1
+                references = {
+                    normalize_reference(reference) for reference in paper.references or [] if reference.strip()
+                }
+                if not references:
+                    papers_missing_references.append(cid)
+                unmatched = sorted(references - aliases.keys())
+                if unmatched:
+                    unresolved_references[cid] = unmatched
+                targets = prior_ids.intersection(aliases[reference] for reference in references if reference in aliases)
+                targets.discard(cid)
+                targets_by_paper[cid] = sorted(targets)
 
-                if citations_found >= min_citations:
+                if len(targets) >= min_citations:
                     citing_papers += 1
                 else:
                     papers_without_sufficient_citations.append(cid)
@@ -352,7 +438,11 @@ class MultiPhaseSearchRunner:
             validation_results[phase_id] = {
                 "total_papers": total_papers,
                 "papers_with_sufficient_citations": citing_papers,
-                "papers_without_sufficient_citations": sorted(papers_without_sufficient_citations),
+                "papers_without_sufficient_citations": papers_without_sufficient_citations,
+                "papers_without_recorded_references": papers_missing_references,
+                "distinct_prior_targets_by_paper": targets_by_paper,
+                "unresolved_or_out_of_corpus_references": unresolved_references,
+                "reference_scope": "recorded reference identifiers only; absent lists leave citation coverage unknown",
                 "citation_rate": citing_papers / total_papers if total_papers > 0 else 0,
                 "min_required_citations": min_citations,
                 "depends_on": depends_on,
@@ -451,8 +541,46 @@ class MultiPhaseSearchRunner:
         issues: list[dict[str, str]] = []
         for index, (phase_id, raw_config) in enumerate(self.search_phases.items()):
             config = raw_config if isinstance(raw_config, dict) else {}
+            if not isinstance(phase_id, str) or not PHASE_ID.fullmatch(phase_id):
+                issues.append(
+                    {
+                        "phase": str(phase_id),
+                        "code": "unsafe_phase_id",
+                        "message": "phase ID must be a safe path component",
+                    }
+                )
             if "queries" not in config:
                 issues.append({"phase": phase_id, "code": "missing_queries", "message": "phase has no queries"})
+            engines = config.get("engines", {})
+            if not isinstance(engines, dict) or any(
+                engine not in ENGINE_NAMES or type(enabled) is not bool for engine, enabled in engines.items()
+            ):
+                issues.append({"phase": phase_id, "code": "invalid_engines", "message": "invalid Meta engine toggles"})
+            max_results = config.get("max_results_per_query", 500)
+            if type(max_results) is not int or max_results < 1:
+                issues.append(
+                    {
+                        "phase": phase_id,
+                        "code": "invalid_result_limit",
+                        "message": "result limit must be a positive integer",
+                    }
+                )
+            arxiv_overrides = config.get("arxiv_query_overrides", {})
+            planned_queries = config.get("queries")
+            if not isinstance(arxiv_overrides, dict) or any(
+                not isinstance(planned_queries, list)
+                or query not in planned_queries
+                or not isinstance(value, str)
+                or not value.strip()
+                for query, value in arxiv_overrides.items()
+            ):
+                issues.append(
+                    {
+                        "phase": phase_id,
+                        "code": "invalid_arxiv_overrides",
+                        "message": "override must name a planned query",
+                    }
+                )
             dependencies = config.get("depends_on", [])
             if not isinstance(dependencies, list):
                 dependencies = [dependencies]
@@ -523,6 +651,16 @@ class MultiPhaseSearchRunner:
                 {"path": "cross_phase_analysis.json", "phases": all_phases},
             ]
         )
+        if execution_mode == "live":
+            for phase_id in phase_ids:
+                for receipt in self.phase_metadata[phase_id].query_receipts:
+                    if receipt["provider_report"] is None:
+                        continue
+                    report_path = Path(receipt["provider_report"])
+                    for filename in ("retrieval_report.json", "retrieval_run_manifest.json", "corpus.jsonl"):
+                        companion = report_path.with_name(filename)
+                        if (output_dir / companion).is_file():
+                            artifacts.append({"path": companion.as_posix(), "phases": [phase_id]})
         for artifact in artifacts:
             artifact_path = output_dir / str(artifact["path"])
             if not artifact_path.is_file():
@@ -547,6 +685,7 @@ class MultiPhaseSearchRunner:
         manifest = {
             "schema_version": PHASE_ARTIFACT_MANIFEST_SCHEMA,
             "execution_mode": execution_mode,
+            "config_sha256": self.config_sha256,
             "phase_order": all_phases,
             "artifacts": artifacts,
             "provenance": provenance,
@@ -558,8 +697,8 @@ class MultiPhaseSearchRunner:
             json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
         )
 
-    def run(self, specific_phase: str | None = None) -> None:
-        """Run the multi-phase search pipeline."""
+    def run(self, specific_phase: str | None = None) -> bool:
+        """Run live in a fresh directory and report retrieval status for the selection."""
         phase_validation = self._ensure_valid_phase_configuration()
         if specific_phase:
             if specific_phase not in self.search_phases:
@@ -568,7 +707,12 @@ class MultiPhaseSearchRunner:
         else:
             phases_to_run = list(self.search_phases.keys())
 
-        # Execute phases in order
+        output_dir = self.output_dir
+        output_dir.mkdir(parents=True, exist_ok=False)
+        self.phase_metadata.clear()
+        self.all_phased_papers.clear()
+        self.llm_phase_status.clear()
+
         for phase_id in phases_to_run:
             phase_config = self.search_phases[phase_id]
             self.execute_phase(phase_id, phase_config)
@@ -578,9 +722,6 @@ class MultiPhaseSearchRunner:
         cross_phase_analysis = self.build_cross_phase_analysis(citation_validation)
 
         # Save phase-specific corpora
-        output_dir = self.output_dir
-        output_dir.mkdir(parents=True, exist_ok=True)
-
         for phase_id in phases_to_run:
             phase_papers = [
                 phased.paper for phased in self.all_phased_papers.values() if phase_id in phased.phases_found_in
@@ -598,8 +739,13 @@ class MultiPhaseSearchRunner:
         logger.info(f"Saved {len(all_paper_list)} total papers to {combined_path}")
 
         # Save phase metadata
+        selection_complete = bool(phases_to_run) and all(
+            self.phase_metadata[phase_id].retrieval_complete for phase_id in phases_to_run
+        )
         metadata_summary = {
             "phase_validation": phase_validation,
+            "retrieval_complete": selection_complete and phases_to_run == list(self.search_phases),
+            "selected_phases_complete": selection_complete,
             "phases": {pid: asdict(meta) for pid, meta in self.phase_metadata.items()},
             "citation_validation": citation_validation,
             "conflict_validation": cross_phase_analysis["conflict_validation"],
@@ -630,6 +776,7 @@ class MultiPhaseSearchRunner:
             )
         print(f"  Total unique papers: {len(all_paper_list)}")
         print(f"  Combined corpus: {combined_path}")
+        return selection_complete
 
     def replay_fixture(self, corpus_path: Path, specific_phase: str | None = None) -> None:
         """Build phase artifacts from the committed corpus without network access.
@@ -689,6 +836,11 @@ class MultiPhaseSearchRunner:
             )
 
         output_dir = self.output_dir
+        manifest_path = output_dir / "phase_artifact_manifest.json"
+        if manifest_path.is_file():
+            prior_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if prior_manifest.get("execution_mode") != "fixture":
+                raise ValueError("Fixture replay cannot overwrite a run produced in a different execution mode")
         output_dir.mkdir(parents=True, exist_ok=True)
         phase_sets = {
             phase_id: [phased.paper for phased in self.all_phased_papers.values() if phase_id in phased.phases_found_in]
@@ -762,8 +914,7 @@ def main() -> None:  # pragma: no cover - exercised through the thin CLI script
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=PROJECT_ROOT / "output" / "data",
-        help="Output directory for results",
+        help="Output directory for results (must be a new path when using --live)",
     )
     parser.add_argument(
         "--live",
@@ -785,12 +936,16 @@ def main() -> None:  # pragma: no cover - exercised through the thin CLI script
         datefmt="%Y-%m-%d %H:%M:%S",
     )
 
-    runner = MultiPhaseSearchRunner(args.config_path, output_dir=args.output_dir)
     if args.live:
-        runner.run(specific_phase=args.phase)
+        if args.output_dir is None:
+            parser.error("--live requires --output-dir pointing to a fresh path")
+        runner = MultiPhaseSearchRunner(args.config_path, output_dir=args.output_dir)
+        if not runner.run(specific_phase=args.phase):
+            parser.exit(1, "Live retrieval was incomplete; inspect the phase metadata and provider reports.\n")
     else:
         if not args.fixture_corpus.is_file():
             parser.error(f"offline fixture corpus not found: {args.fixture_corpus}")
+        runner = MultiPhaseSearchRunner(args.config_path, output_dir=args.output_dir)
         runner.replay_fixture(args.fixture_corpus, specific_phase=args.phase)
 
 

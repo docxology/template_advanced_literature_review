@@ -163,7 +163,7 @@ project_config:
     duplicate_resolution: "merge_metadata"
     citation_validation:
       enabled: true
-      min_cross_phase_citations: 1
+      min_cross_phase_citations: 2
     quality_gates:
       phase_1_foundation:
         min_papers: 10

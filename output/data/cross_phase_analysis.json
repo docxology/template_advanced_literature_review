@@ -11,8 +11,58 @@
         "depends_on": [
           "phase_1_foundation"
         ],
+        "distinct_prior_targets_by_paper": {
+          "doi:10.5555/exoplanet atmospheres.0008": [
+            "doi:10.5555/exoplanet atmospheres.0005"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0009": [],
+          "doi:10.5555/exoplanet atmospheres.0010": [
+            "doi:10.5555/exoplanet atmospheres.0008"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0015": [
+            "doi:10.5555/exoplanet atmospheres.0010"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0021": [
+            "doi:10.5555/exoplanet atmospheres.0008",
+            "doi:10.5555/exoplanet atmospheres.0009"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0030": [
+            "doi:10.5555/exoplanet atmospheres.0010"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0034": [
+            "doi:10.5555/exoplanet atmospheres.0015"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0043": [
+            "doi:10.5555/exoplanet atmospheres.0005",
+            "doi:10.5555/exoplanet atmospheres.0008"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0048": [
+            "doi:10.5555/exoplanet atmospheres.0021"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0051": [],
+          "doi:10.5555/exoplanet atmospheres.0054": [],
+          "doi:10.5555/exoplanet atmospheres.0055": [],
+          "doi:10.5555/exoplanet atmospheres.0057": [
+            "doi:10.5555/exoplanet atmospheres.0010",
+            "doi:10.5555/exoplanet atmospheres.0046",
+            "doi:10.5555/exoplanet atmospheres.0051"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0058": [],
+          "doi:10.5555/exoplanet atmospheres.0063": [
+            "doi:10.5555/exoplanet atmospheres.0051"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0066": [
+            "doi:10.5555/exoplanet atmospheres.0017",
+            "doi:10.5555/exoplanet atmospheres.0025",
+            "doi:10.5555/exoplanet atmospheres.0053"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0067": []
+        },
         "min_required_citations": 2,
         "papers_with_sufficient_citations": 4,
+        "papers_without_recorded_references": [
+          "doi:10.5555/exoplanet atmospheres.0058"
+        ],
         "papers_without_sufficient_citations": [
           "doi:10.5555/exoplanet atmospheres.0008",
           "doi:10.5555/exoplanet atmospheres.0009",
@@ -28,32 +78,250 @@
           "doi:10.5555/exoplanet atmospheres.0063",
           "doi:10.5555/exoplanet atmospheres.0067"
         ],
-        "total_papers": 17
+        "reference_scope": "recorded reference identifiers only; absent lists leave citation coverage unknown",
+        "total_papers": 17,
+        "unresolved_or_out_of_corpus_references": {
+          "doi:10.5555/exoplanet atmospheres.0009": [
+            "doi:10.5555/exoplanet atmospheres.0001"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0010": [
+            "doi:10.5555/exoplanet atmospheres.0001",
+            "doi:10.5555/exoplanet atmospheres.0003",
+            "doi:10.5555/exoplanet atmospheres.0006"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0015": [
+            "doi:10.5555/exoplanet atmospheres.0002",
+            "doi:10.5555/exoplanet atmospheres.0012",
+            "doi:10.5555/exoplanet atmospheres.0013"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0021": [
+            "doi:10.5555/exoplanet atmospheres.0014"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0034": [
+            "doi:10.5555/exoplanet atmospheres.0002",
+            "doi:10.5555/exoplanet atmospheres.0011",
+            "doi:10.5555/exoplanet atmospheres.0028"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0043": [
+            "doi:10.5555/exoplanet atmospheres.0038"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0051": [
+            "doi:10.5555/exoplanet atmospheres.0006",
+            "doi:10.5555/exoplanet atmospheres.0050"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0054": [
+            "doi:10.5555/exoplanet atmospheres.0039",
+            "doi:10.5555/exoplanet atmospheres.0049"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0055": [
+            "doi:10.5555/exoplanet atmospheres.0038"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0057": [
+            "doi:10.5555/exoplanet atmospheres.0028"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0063": [
+            "doi:10.5555/exoplanet atmospheres.0061"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0066": [
+            "doi:10.5555/exoplanet atmospheres.0020"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0067": [
+            "doi:10.5555/exoplanet atmospheres.0006",
+            "doi:10.5555/exoplanet atmospheres.0061"
+          ]
+        }
       },
       "phase_3_molecules": {
-        "citation_rate": 0.5517241379310345,
+        "citation_rate": 0.27586206896551724,
         "depends_on": [
           "phase_1_foundation",
           "phase_2_jwst"
         ],
+        "distinct_prior_targets_by_paper": {
+          "doi:10.5555/exoplanet atmospheres.0000": [],
+          "doi:10.5555/exoplanet atmospheres.0004": [
+            "doi:10.5555/exoplanet atmospheres.0000"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0008": [
+            "doi:10.5555/exoplanet atmospheres.0005"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0010": [
+            "doi:10.5555/exoplanet atmospheres.0008"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0015": [
+            "doi:10.5555/exoplanet atmospheres.0010"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0021": [
+            "doi:10.5555/exoplanet atmospheres.0008",
+            "doi:10.5555/exoplanet atmospheres.0009"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0024": [],
+          "doi:10.5555/exoplanet atmospheres.0025": [
+            "doi:10.5555/exoplanet atmospheres.0009"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0030": [
+            "doi:10.5555/exoplanet atmospheres.0010"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0031": [
+            "doi:10.5555/exoplanet atmospheres.0004",
+            "doi:10.5555/exoplanet atmospheres.0015",
+            "doi:10.5555/exoplanet atmospheres.0016",
+            "doi:10.5555/exoplanet atmospheres.0030"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0034": [
+            "doi:10.5555/exoplanet atmospheres.0015"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0041": [],
+          "doi:10.5555/exoplanet atmospheres.0043": [
+            "doi:10.5555/exoplanet atmospheres.0005",
+            "doi:10.5555/exoplanet atmospheres.0008"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0046": [
+            "doi:10.5555/exoplanet atmospheres.0005",
+            "doi:10.5555/exoplanet atmospheres.0027",
+            "doi:10.5555/exoplanet atmospheres.0041"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0048": [
+            "doi:10.5555/exoplanet atmospheres.0021"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0051": [],
+          "doi:10.5555/exoplanet atmospheres.0052": [
+            "doi:10.5555/exoplanet atmospheres.0034",
+            "doi:10.5555/exoplanet atmospheres.0047"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0054": [],
+          "doi:10.5555/exoplanet atmospheres.0055": [],
+          "doi:10.5555/exoplanet atmospheres.0057": [
+            "doi:10.5555/exoplanet atmospheres.0010",
+            "doi:10.5555/exoplanet atmospheres.0046",
+            "doi:10.5555/exoplanet atmospheres.0051"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0058": [],
+          "doi:10.5555/exoplanet atmospheres.0066": [
+            "doi:10.5555/exoplanet atmospheres.0017",
+            "doi:10.5555/exoplanet atmospheres.0025",
+            "doi:10.5555/exoplanet atmospheres.0053"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0067": [],
+          "doi:10.5555/exoplanet atmospheres.0068": [
+            "doi:10.5555/exoplanet atmospheres.0066"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0069": [],
+          "doi:10.5555/exoplanet atmospheres.0074": [
+            "doi:10.5555/exoplanet atmospheres.0057"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0075": [
+            "doi:10.5555/exoplanet atmospheres.0053"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0077": [
+            "doi:10.5555/exoplanet atmospheres.0030",
+            "doi:10.5555/exoplanet atmospheres.0047"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0079": []
+        },
         "min_required_citations": 2,
-        "papers_with_sufficient_citations": 16,
+        "papers_with_sufficient_citations": 8,
+        "papers_without_recorded_references": [
+          "doi:10.5555/exoplanet atmospheres.0000",
+          "doi:10.5555/exoplanet atmospheres.0024",
+          "doi:10.5555/exoplanet atmospheres.0041",
+          "doi:10.5555/exoplanet atmospheres.0058",
+          "doi:10.5555/exoplanet atmospheres.0069",
+          "doi:10.5555/exoplanet atmospheres.0079"
+        ],
         "papers_without_sufficient_citations": [
           "doi:10.5555/exoplanet atmospheres.0000",
           "doi:10.5555/exoplanet atmospheres.0004",
           "doi:10.5555/exoplanet atmospheres.0008",
+          "doi:10.5555/exoplanet atmospheres.0010",
+          "doi:10.5555/exoplanet atmospheres.0015",
           "doi:10.5555/exoplanet atmospheres.0024",
+          "doi:10.5555/exoplanet atmospheres.0025",
+          "doi:10.5555/exoplanet atmospheres.0030",
+          "doi:10.5555/exoplanet atmospheres.0034",
           "doi:10.5555/exoplanet atmospheres.0041",
+          "doi:10.5555/exoplanet atmospheres.0048",
           "doi:10.5555/exoplanet atmospheres.0051",
           "doi:10.5555/exoplanet atmospheres.0054",
           "doi:10.5555/exoplanet atmospheres.0055",
           "doi:10.5555/exoplanet atmospheres.0058",
           "doi:10.5555/exoplanet atmospheres.0067",
+          "doi:10.5555/exoplanet atmospheres.0068",
           "doi:10.5555/exoplanet atmospheres.0069",
+          "doi:10.5555/exoplanet atmospheres.0074",
           "doi:10.5555/exoplanet atmospheres.0075",
           "doi:10.5555/exoplanet atmospheres.0079"
         ],
-        "total_papers": 29
+        "reference_scope": "recorded reference identifiers only; absent lists leave citation coverage unknown",
+        "total_papers": 29,
+        "unresolved_or_out_of_corpus_references": {
+          "doi:10.5555/exoplanet atmospheres.0004": [
+            "doi:10.5555/exoplanet atmospheres.0001",
+            "doi:10.5555/exoplanet atmospheres.0002",
+            "doi:10.5555/exoplanet atmospheres.0003"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0010": [
+            "doi:10.5555/exoplanet atmospheres.0001",
+            "doi:10.5555/exoplanet atmospheres.0003",
+            "doi:10.5555/exoplanet atmospheres.0006"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0015": [
+            "doi:10.5555/exoplanet atmospheres.0002",
+            "doi:10.5555/exoplanet atmospheres.0012",
+            "doi:10.5555/exoplanet atmospheres.0013"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0021": [
+            "doi:10.5555/exoplanet atmospheres.0014"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0025": [
+            "doi:10.5555/exoplanet atmospheres.0002"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0034": [
+            "doi:10.5555/exoplanet atmospheres.0002",
+            "doi:10.5555/exoplanet atmospheres.0011",
+            "doi:10.5555/exoplanet atmospheres.0028"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0043": [
+            "doi:10.5555/exoplanet atmospheres.0038"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0046": [
+            "doi:10.5555/exoplanet atmospheres.0042"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0051": [
+            "doi:10.5555/exoplanet atmospheres.0006",
+            "doi:10.5555/exoplanet atmospheres.0050"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0052": [
+            "doi:10.5555/exoplanet atmospheres.0033",
+            "doi:10.5555/exoplanet atmospheres.0049"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0054": [
+            "doi:10.5555/exoplanet atmospheres.0039",
+            "doi:10.5555/exoplanet atmospheres.0049"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0055": [
+            "doi:10.5555/exoplanet atmospheres.0038"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0057": [
+            "doi:10.5555/exoplanet atmospheres.0028"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0066": [
+            "doi:10.5555/exoplanet atmospheres.0020"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0067": [
+            "doi:10.5555/exoplanet atmospheres.0006",
+            "doi:10.5555/exoplanet atmospheres.0061"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0068": [
+            "doi:10.5555/exoplanet atmospheres.0013"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0075": [
+            "doi:10.5555/exoplanet atmospheres.0003"
+          ],
+          "doi:10.5555/exoplanet atmospheres.0077": [
+            "doi:10.5555/exoplanet atmospheres.0064"
+          ]
+        }
       }
     },
     "status": "review"

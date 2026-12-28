@@ -62,7 +62,9 @@ def extract_phase_variables(ctx: Any) -> dict[str, Any]:
         citation_rates = []
         for phase_data in citation_validation.values():
             rate = phase_data.get("citation_rate", 0)
-            if rate > 0:
+            # Older snapshots omit the denominator. Retain their positive
+            # observations while allowing a measured zero in a populated phase.
+            if phase_data.get("total_papers", int(rate > 0)) > 0:
                 citation_rates.append(rate)
 
         if citation_rates:
