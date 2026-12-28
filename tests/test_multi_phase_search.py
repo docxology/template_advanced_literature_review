@@ -13,6 +13,7 @@ from pathlib import Path
 
 import pytest
 import yaml
+from pytest_httpserver import HTTPServer
 
 from literature.corpus import Corpus
 from literature.models import Paper
@@ -25,6 +26,7 @@ from multi_phase.contracts import (
     validate_phase_boundaries,
     validate_phase_provenance,
 )
+from multi_phase.retrieval import read_engine_receipts
 from multi_phase.search import (
     LLMFilterEngine,
     MultiPhaseSearchRunner,
@@ -573,6 +575,98 @@ def test_cross_phase_citation_validation(tmp_path: Path) -> None:
     assert "do not establish scientific support" in analysis["claim_boundary"]
 
 
+def test_cross_phase_citations_count_distinct_nonself_targets(tmp_path: Path) -> None:
+    """A reference shared by two earlier phases still contributes only one target."""
+    cfg = {
+        "project_config": {
+            "search_phases": {
+                "base": {"queries": ["base"]},
+                "obs": {"queries": ["obs"], "depends_on": ["base"]},
+                "species": {"queries": ["species"], "depends_on": ["base", "obs"]},
+            },
+            "phase_integration": {"citation_validation": {"enabled": True, "min_cross_phase_citations": 2}},
+        }
+    }
+    path = tmp_path / "config.yaml"
+    path.write_text(yaml.safe_dump(cfg), encoding="utf-8")
+    runner = MultiPhaseSearchRunner(path, output_dir=tmp_path / "output")
+    shared = Paper(title="Shared")
+    other = Paper(title="Additional observation")
+    later = Paper(title="Later study", references=[shared.canonical_id])
+    runner.all_phased_papers = {
+        shared.canonical_id: PhasedPaper(shared, "base", phases_found_in=["base", "obs"]),
+        other.canonical_id: PhasedPaper(other, "obs"),
+        later.canonical_id: PhasedPaper(later, "species", phases_found_in=["base", "species"]),
+    }
+    result = runner.validate_cross_phase_citations()["species"]
+    assert result["papers_without_sufficient_citations"] == [later.canonical_id]
+    later.references.extend([shared.canonical_id, later.canonical_id])
+    assert runner.validate_cross_phase_citations()["species"]["papers_with_sufficient_citations"] == 0
+    later.references.append(other.canonical_id)
+    assert runner.validate_cross_phase_citations()["species"]["papers_with_sufficient_citations"] == 1
+
+
+def test_citation_aliases_and_missing_reference_coverage(tmp_path: Path) -> None:
+    path = tmp_path / "config.yaml"
+    path.write_text(
+        "project_config:\n"
+        "  search_phases: {base: {queries: []}, followup: {queries: [], depends_on: [base]}}\n"
+        "  phase_integration: {citation_validation: {enabled: true, min_cross_phase_citations: 2}}\n",
+        encoding="utf-8",
+    )
+    runner = MultiPhaseSearchRunner(path, output_dir=tmp_path / "results")
+    prior = Paper(title="First", doi="10.1234/FIRST", openalex_id="W123", arxiv_id="1234.5678v1", pmid="777")
+    peer = Paper(title="Second", doi="10.1234/SECOND", pmid="777")
+    later = Paper(
+        title="Follow-up",
+        doi="10.1234/LATER",
+        s2_id="ABCD",
+        references=[
+            "https://doi.org/10.1234/fIRST",
+            "doi: https://dx.doi.org/10.1234/FIRST",
+            "https://openalex.org/w123",
+            "arXiv:1234.5678v2",
+            "https://arxiv.org/abs/1234.5678v3",
+            "pmid:777",
+            "s2:abcd",
+        ],
+    )
+    unknown = Paper(title="Reference availability unknown")
+    runner._record_phase_papers([prior, peer, later], "base")
+    runner._record_phase_papers([later, unknown], "followup")
+    result = runner.validate_cross_phase_citations()["followup"]
+    assert result["distinct_prior_targets_by_paper"][later.canonical_id] == [prior.canonical_id]
+    assert result["unresolved_or_out_of_corpus_references"] == {later.canonical_id: ["pmid:777"]}
+    assert result["papers_without_recorded_references"] == [unknown.canonical_id]
+    later.references.append("10.1234/Second")
+    assert runner.validate_cross_phase_citations()["followup"]["papers_with_sufficient_citations"] == 1
+
+
+@pytest.mark.parametrize("policy", ["keep_last", "merge_metadata"])
+def test_phase_duplicate_policy_merges_metadata_without_mutating_inputs(tmp_path: Path, policy: str) -> None:
+    path = tmp_path / "config.yaml"
+    path.write_text(f"project_config: {{phase_integration: {{duplicate_resolution: {policy}}}}}\n", encoding="utf-8")
+    runner = MultiPhaseSearchRunner(path)
+    paper = Paper(title="Same", doi="10.1234/SAME", venue="Primary journal", references=["doi:10.1234/ref1"])
+    duplicate = Paper(
+        title="Same", doi="10.1234/same", abstract="Earlier study", openalex_id="W12", references=["doi:10.1234/ref2"]
+    )
+    combined = runner._deduplicate_papers([paper, duplicate])
+    runner._record_phase_papers([paper], "a")
+    runner._record_phase_papers([duplicate], "b")
+    phased = runner.all_phased_papers[paper.canonical_id]
+    assert phased.phases_found_in == ["a", "b"]
+    assert combined == [phased.paper]
+    if policy == "merge_metadata":
+        assert set(phased.paper.references) == {"doi:10.1234/ref1", "doi:10.1234/ref2"}
+        assert phased.paper.venue == "Primary journal"
+    else:
+        assert phased.paper is duplicate
+    assert phased.paper.abstract == "Earlier study"
+    assert phased.paper.openalex_id == "W12"
+    assert paper.references == ["doi:10.1234/ref1"]
+
+
 def test_cross_phase_citation_validation_can_be_disabled(config_path: Path, tmp_path: Path) -> None:
     runner = MultiPhaseSearchRunner(config_path, output_dir=tmp_path / "output")
     assert runner.validate_cross_phase_citations() == {}
@@ -607,10 +701,114 @@ def test_execute_phase_with_disabled_engines_is_hermetic(tmp_path: Path) -> None
     )
     assert runner.execute_phase("phase_1", runner.search_phases["phase_1"]) == []
     metadata = runner.phase_metadata["phase_1"]
-    assert metadata.queries_executed == ["test"]
+    assert metadata.queries_planned == ["test"]
+    assert metadata.queries_executed == []
+    assert metadata.query_outcomes == {"skipped": 1}
+    assert not metadata.retrieval_complete
     assert metadata.papers_discovered == 0
     assert metadata.papers_final == 0
     assert not list(tmp_path.glob("tmp*.yaml"))
+
+
+def test_live_phases_record_actual_provider_outcomes(tmp_path: Path, httpserver: HTTPServer) -> None:
+    """An actual provider client receives grouped terms and preserves incomplete retrieval."""
+    queries = ['"NIRSpec" AND ("hot Jupiter" OR "atmosphere")', "found one", "no matches", "failed response"]
+    native_queries = [
+        'all:"NIRSpec" AND ( all:"hot Jupiter" OR all:"atmosphere" )',
+        'all:"found one"',
+        'all:"no matches"',
+        'all:"failed response"',
+    ]
+    payloads = []
+    for indices in ([1, 2], [3], []):
+        entries = "".join(
+            f"<entry><id>https://arxiv.org/abs/2401.{index:05d}v1</id><title>Exoplanet {index}</title></entry>"
+            for index in indices
+        )
+        payloads.append(f'<feed xmlns="http://www.w3.org/2005/Atom">{entries}</feed>')
+    payloads.append("invalid Atom content")
+    for native, payload in zip(native_queries, payloads, strict=True):
+        httpserver.expect_request(
+            "/arxiv",
+            query_string={
+                "search_query": native,
+                "start": "0",
+                "max_results": "2",
+                "sortBy": "submittedDate",
+                "sortOrder": "descending",
+            },
+        ).respond_with_data(payload, content_type="application/atom+xml")
+    config = {
+        "project_config": {
+            "search": {"relevance_keywords": ["exoplanet"]},
+            "search_phases": {"study": {"queries": queries, "max_results_per_query": 2, "engines": {"arxiv": True}}},
+        }
+    }
+    config_path = tmp_path / "config.yaml"
+    config_path.write_text(yaml.safe_dump(config), encoding="utf-8")
+    output = tmp_path / "run"
+    runner = MultiPhaseSearchRunner(
+        config_path,
+        output_dir=output,
+        engine_endpoints={"arxiv_base_url": httpserver.url_for("/arxiv")},
+    )
+    assert not runner.run()
+    phase = runner.phase_metadata["study"]
+    assert phase.queries_planned == phase.queries_executed == queries
+    assert phase.query_outcomes == {"at_result_limit": 1, "succeeded": 1, "empty": 1, "incomplete": 1}
+    assert [row["engines"][0]["status"] for row in phase.query_receipts] == [
+        "at_result_limit",
+        "succeeded",
+        "empty",
+        "failed",
+    ]
+    assert len(Corpus.load(output / "combined_corpus.jsonl")) == 3
+    manifest = json.loads((output / "phase_artifact_manifest.json").read_text(encoding="utf-8"))
+    assert validate_phase_artifact_manifest(manifest, artifact_root=output) == []
+    assert len([entry for entry in manifest["artifacts"] if entry["path"].endswith("retrieval_report.json")]) == 4
+    assert manifest["config_sha256"] == hashlib.sha256(config_path.read_bytes()).hexdigest()
+
+
+def test_missing_duplicate_and_opaque_engine_receipts_cannot_prove_query_coverage(tmp_path: Path) -> None:
+    path = tmp_path / "report.json"
+    plan = {"arxiv": 'all:"term"', "crossref": "term", "openalex": "term", "pubmed": "term"}
+    assert all(row["status"] == "missing_receipt" for row in read_engine_receipts(path, "term", 3, plan, 0))
+    payload = {
+        "schema_version": "template-literature-retrieval-report-v1",
+        "query": "term",
+        "max_results_per_engine": 3,
+        "run_mode": "retrieval",
+        "corpus_records": 0,
+        "engines": [
+            {"source": "arXiv[1]", "status": "ok", "fetched": 0},
+            {"source": "arXiv[1]", "status": "ok", "fetched": 0},
+            {"source": "Crossref", "status": "ok", "fetched": 0},
+            {"source": "OpenAlex", "status": "skipped", "fetched": 0},
+        ],
+    }
+    path.write_text(json.dumps(payload), encoding="utf-8")
+    assert [row["status"] for row in read_engine_receipts(path, "term", 3, plan, 0)] == [
+        "duplicate_receipt",
+        "transport_unverified",
+        "skipped",
+        "missing_receipt",
+    ]
+    with pytest.raises(ValueError, match="does not match"):
+        read_engine_receipts(path, "different query", 3, plan, 0)
+
+
+def test_live_run_refuses_fixture_directory_before_dispatch(tmp_path: Path) -> None:
+    path = tmp_path / "config.yaml"
+    path.write_text("project_config: {search_phases: {phase: {queries: []}}}\n", encoding="utf-8")
+    output = tmp_path / "run"
+    output.mkdir()
+    fixture_path = output / "combined_corpus.jsonl"
+    fixture_path.write_text("fixture sentinel\n", encoding="utf-8")
+    runner = MultiPhaseSearchRunner(path, output_dir=output)
+    with pytest.raises(FileExistsError):
+        runner.run()
+    assert fixture_path.read_text(encoding="utf-8") == "fixture sentinel\n"
+    assert not (output / "queries").exists()
 
 
 def test_empty_pipeline_writes_to_injected_output(tmp_path: Path) -> None:
