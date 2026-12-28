@@ -14,6 +14,8 @@ optional probe file is a CSV with `id` and `doi` columns.
 
 ```bash
 PY=.venv/bin/python
+: "${RUN:?Set RUN to a fresh absolute path outside the checkout}"
+mkdir "$RUN"
 "$PY" -B scripts/_run_exoplanet_discovery.py live \
   --profile data/exoplanet_discovery.json --output-dir "$RUN/discovery"
 "$PY" -B scripts/_run_exoplanet_discovery.py replay \
@@ -44,7 +46,9 @@ The column lists in [the reader module](../../src/multi_phase/evidence_reader.py
 define the fields for `studies` and `claims`. Use CSL author objects
 (`family` and `given`, or `literal` for a group). Each included study should
 carry one current citable version. Claims may share a version and must include
-a source locator, source depth, and reviewer.
+a source locator, source depth, and reviewer. If you read an arXiv version
+for a study cited by DOI, register the arXiv ID in the study's `aliases` and
+set the claim's `source_version_id` and link to the exact version read.
 
 ```bash
 "$PY" -B scripts/_render_evidence_reader.py \

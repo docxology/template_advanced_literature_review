@@ -106,12 +106,9 @@ The evidence-map lane has its own profile and fresh outputs.
    explicitly; never overwrite an actual live corpus to satisfy this step.
    Missing data is not silently replaced with live search.
 
-   Live retrieval is a separate authorized opt-in from that prepared project
-   root; it requires actual provider preparation and retained provenance:
-
-   ```bash
-   .venv/bin/python scripts/01_multi_phase_search.py --live
-   ```
+   For real retrieval, follow the [evidence-map instructions](docs/guides/exoplanet-evidence-map.md).
+   The advanced phase search is also available with `--live --output-dir` and
+   requires a fresh directory. Screen its discovery union before analysis.
 
 3. **Execute analysis from the same prepared project root**:
    ```bash

@@ -11,10 +11,12 @@ from collections.abc import Iterable, Mapping
 from datetime import date
 from pathlib import Path
 from typing import Any, cast
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 from matplotlib import rc_context
 from matplotlib.figure import Figure
+
+from multi_phase.discovery_providers import arxiv_base, normalize_doi
 
 Row = dict[str, Any]
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -52,6 +54,7 @@ CLAIM_FIELDS = (
     "claim_id",
     "work_id",
     "version_id",
+    "source_version_id",
     "proposition",
     "relationship",
     "locator",
@@ -105,7 +108,8 @@ def validate_edition(
     study_ids = _unique(studies, "work_id")
     _unique(claims, "claim_id")
     versions: dict[str, str] = {}
-    dois: set[str] = set()
+    studies_by_id = {row["work_id"]: row for row in studies}
+    manifestation_owners: dict[str, str] = {}
     for study in studies:
         work, version, doi, url = (study[key] for key in ("work_id", "version_id", "doi", "url"))
         _https(url)
@@ -116,22 +120,45 @@ def validate_edition(
             or doi != doi.lower()
             or doi.startswith("10.5555/")
             or url != f"https://doi.org/{doi}"
-            or doi in dois
+            or version != f"doi:{doi}"
         ):
-            raise ValueError(f"Invalid, duplicate, or mismatched DOI: {work}")
-        if not doi and not url.startswith("https://arxiv.org/abs/"):
+            raise ValueError(f"Invalid or mismatched DOI: {work}")
+        arxiv_id = version.removeprefix("arxiv:")
+        if not doi and (not arxiv_base(arxiv_id) or url != f"https://arxiv.org/abs/{arxiv_id}" or version == arxiv_id):
             raise ValueError(f"A study requires a DOI or arXiv version: {work}")
-        if version in versions:
-            raise ValueError(f"Duplicate version: {version}")
+        for manifestation in (version, *study.get("aliases", ())):
+            if manifestation.startswith("arxiv:"):
+                key = arxiv_base(manifestation.removeprefix("arxiv:"))
+                if not key:
+                    raise ValueError(f"Invalid arXiv alias: {manifestation}")
+                manifestation = f"arxiv:{key}"
+            if manifestation_owners.setdefault(manifestation, work) != work:
+                raise ValueError(f"Duplicate source identity: {manifestation}")
         versions[version] = work
-        if doi:
-            dois.add(doi)
     for claim in claims:
         if versions.get(claim["version_id"]) != claim["work_id"]:
             raise ValueError(f"Unresolved claim version: {claim['claim_id']}")
         if not all(claim.get(field) for field in ("proposition", "locator", "depth", "reviewed_by")):
             raise ValueError(f"Unreviewed claim: {claim['claim_id']}")
-        _https(claim["url"])
+        study = studies_by_id[claim["work_id"]]
+        source_version = claim.get("source_version_id", claim["version_id"])
+        link = urlsplit(_https(claim["url"]))
+        if source_version.startswith("arxiv:"):
+            source_id = source_version.removeprefix("arxiv:")
+            owner = manifestation_owners.get(f"arxiv:{arxiv_base(source_id)}")
+            if (
+                owner != study["work_id"]
+                or link.hostname != "arxiv.org"
+                or link.path
+                not in {f"/abs/{source_id}", f"/html/{source_id}", f"/pdf/{source_id}", f"/pdf/{source_id}.pdf"}
+            ):
+                raise ValueError(f"Mismatched arXiv source locator: {claim['claim_id']}")
+        elif source_version != claim["version_id"] or (
+            link.hostname in {"doi.org", "dx.doi.org"} and normalize_doi(unquote(link.path.lstrip("/"))) != study["doi"]
+        ):
+            raise ValueError(f"Mismatched claim source: {claim['claim_id']}")
+    for method in edition["methods"]:
+        _https(method["url"])
 
     populations = edition["populations"]
     all_work_sets = [set(populations[label]) for label in POPULATIONS]
@@ -244,11 +271,12 @@ def _study_row(study: Row, claims: list[Row]) -> str:
     display_authors = ", ".join(_creator(author) for author in study["authors"][:3])
     if len(study["authors"]) > 3:
         display_authors += " et al."
+    display_date = study.get("revision_date") or study["online_date"] or study["issue_date"]
     claim_links = ", ".join(_source("#" + claim["claim_id"], claim["result_type"]) for claim in linked)
     return (
         f'<tr id="{_text(study["work_id"])}" {attributes}><th scope="row">{_text(study["target"])}</th>'
         f"<td>{_source(study['url'], study['title'])}<br><small>{_text(display_authors)} · "
-        f"{_text(study['venue'])} · {_text(study['online_date'])} · {_text(study['document_type'])}</small></td>"
+        f"{_text(study['venue'])} · {_text(display_date)} · {_text(study['document_type'])}</small></td>"
         f"<td>{claim_links}</td></tr>"
     )
 
@@ -256,12 +284,13 @@ def _study_row(study: Row, claims: list[Row]) -> str:
 def _evidence_row(claim: Row) -> str:
     version = _source("#" + claim["work_id"], claim["work_id"])
     source = _source(claim["url"], claim["locator"])
+    source_version = claim.get("source_version_id", claim["version_id"])
     return (
         f'<tr id="{_text(claim["claim_id"])}"><th scope="row">{_text(claim["target"])}</th>'
         f"<td><strong>{_text(claim['proposition'])}</strong> "
         f"<small>{_text(claim.get('alternatives', ''))}</small></td>"
         f"<td>{_text(claim['instrument'])}<br>{_text(claim['observation'])}</td>"
-        f"<td>{source}<br><small>{version} · {_text(claim['depth'])}</small></td></tr>"
+        f"<td>{source}<br><small>{version} · {_text(claim['depth'])} · {_text(source_version)}</small></td></tr>"
     )
 
 
@@ -293,9 +322,9 @@ padding:.57rem .75rem;border-bottom:1px solid #cddce3}} thead {{background:#e7ef
 tr:target {{background:#fff6cf}} .scroll {{overflow:auto}} figure {{margin-inline:0}} img {{width:100%;max-width:650px}}
 fieldset {{display:flex;flex-wrap:wrap;gap:.7rem;margin:0 0 .6rem;border:1px solid #9fadb7;padding:.65rem}}
 label {{display:grid;gap:.15rem}} input {{font:inherit;max-width:10rem;border:1px solid #728891;padding:.2em .45em}}
-@media print {{@page {{margin:15mm}} :root {{background:#fff;font-size:11pt}} body {{padding:0}}
-fieldset,nav,#filter-count {{display:none}} section {{margin-top:16pt}} #studies,#evidence {{break-before:page}}
-tr {{break-inside:avoid}} a {{color:#075465}} table {{font-size:9.4pt}}}}
+@media print {{@page {{margin:15mm; @bottom-center {{content:counter(page)}}}} :root {{background:#fff;font-size:11pt}} body {{padding:0}}
+fieldset,nav,#filter-count,#downloads {{display:none}} section {{margin-top:14pt}} h2 {{break-after:avoid}}
+tr,figure {{break-inside:avoid}} a {{color:#075465}} table {{font-size:9.4pt}}}}
 </style>
 <body><header><h1>{_text(edition["title"])}</h1>
 <p><strong>Search date {_text(edition["search_date"])} UTC</strong> · Bounded observational evidence map</p>

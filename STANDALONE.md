@@ -130,7 +130,7 @@ machinery, not real retrieval or scientific temporal findings. Do not regenerate
 over an actual live corpus merely to make a missing prerequisite disappear.
 
 For a separately authorized live application, configure the review protocol and
-call `scripts/01_multi_phase_search.py --live`; without `--live` that CLI also
+call `scripts/01_multi_phase_search.py --live --output-dir PATH`; without `--live` that CLI also
 replays a fixture. Retain actual engine outcomes and source provenance. Choose
 per-phase limits from the protocol, not a promised yield.
 

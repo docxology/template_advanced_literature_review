@@ -325,3 +325,15 @@ def test_unsafe_queries_are_rejected(tmp_path: Path, field: str, change: Any) ->
     path.write_text(json.dumps(data))
     with pytest.raises(ValueError):
         load_profile(path)
+
+
+def test_page_total_cannot_be_lower_than_returned_records(httpserver: HTTPServer, tmp_path: Path) -> None:
+    profile = _profile(tmp_path, {"crossref": {"page_size": 1, "pages": 1}})
+    plan = load_profile(profile)
+    httpserver.expect_request(
+        "/crossref", query_string=urlencode(query_parameters("crossref", plan["queries"][0], plan, 1, None))
+    ).respond_with_json(_crossref_page(0, None, _paper(_DOI, "An exoplanet article")))
+    capture = tmp_path / "capture"
+    summary = live(profile, capture, endpoints={"crossref": httpserver.url_for("/crossref")})
+    assert summary["status_counts"] == {"crossref/failed": 1}
+    assert not summary["all_queries_uncapped_and_successful"]

@@ -120,7 +120,12 @@ def test_reader_exports_stable_identities_and_escaped_html(edition: dict[str, An
         ("study", {"corrections": "retracted"}, "ineligible"),
         ("study", {"url": "https://name:secret@example.com"}, "public HTTPS"),
         ("study", {"doi": ""}, "DOI or arXiv"),
-        ("preprint", {"version_id": "doi:10.1234/sample"}, "Duplicate version"),
+        ("preprint", {"version_id": "doi:10.1234/sample"}, "DOI or arXiv"),
+        ("study", {"version_id": "doi:10.1234/different"}, "mismatched DOI"),
+        ("study", {"aliases": ["arxiv:1234.00001v1"]}, "Duplicate source identity"),
+        ("study", {"aliases": ["arxiv:wrong"]}, "Invalid arXiv alias"),
+        ("claim", {"url": "https://doi.org/10.1234/another"}, "Mismatched claim source"),
+        ("claim", {"source_version_id": "arxiv:1234.00001v2"}, "Mismatched arXiv source"),
         ("claim", {"work_id": "other-work"}, "Unresolved claim version"),
         ("claim", {"version_id": "arxiv:1234.00001v2"}, "Unresolved claim version"),
         ("claim", {"locator": ""}, "Unreviewed claim"),
@@ -161,3 +166,10 @@ def test_dangling_overview_stops_before_render(edition: dict[str, Any], tmp_path
     source.write_text(json.dumps(edition), encoding="utf-8")
     with pytest.raises(ValueError, match="Unresolved overview"):
         render_edition(source, tmp_path / "reader")
+
+
+def test_claim_can_cite_the_checked_preprint_version(edition: dict[str, Any], tmp_path: Path) -> None:
+    studies, claims = edition["studies"], edition["claims"]
+    studies[0]["aliases"] = ["arxiv:1234.00002"]
+    claims[0].update(source_version_id="arxiv:1234.00002v1", url="https://arxiv.org/html/1234.00002v1")
+    assert validate_edition(edition, studies, claims, tmp_path) == (3, 3, 2, 1)

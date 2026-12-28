@@ -214,7 +214,7 @@ def _capture_provider(provider: str, profile: dict[str, Any], directory: Path, e
                             result = project_page(provider, payload)
                             if (
                                 type(result.total) is not int
-                                or result.total < 0
+                                or result.total < offset + len(result.records)
                                 or len(result.records) > budget["page_size"]
                             ):
                                 raise ValueError("provider result violates requested page bounds")
