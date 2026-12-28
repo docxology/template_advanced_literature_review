@@ -12,6 +12,7 @@ _SCRIPTS = Path(__file__).resolve().parent
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
+from _artifact_scope import parse_scoped_paths
 from _bootstrap import bootstrap_project
 
 PROJECT_ROOT = bootstrap_project()
@@ -33,8 +34,6 @@ from knowledge_graph.kg_runner import run_knowledge_graph_pipeline
 def parse_args() -> argparse.Namespace:
     """Parse args."""
     parser = argparse.ArgumentParser(description="Build knowledge graph and score hypotheses.")
-    parser.add_argument("--corpus", type=str, default=str(DEFAULT_CORPUS_PATH))
-    parser.add_argument("--output-dir", type=str, default=str(DEFAULT_OUTPUT_DIR))
     parser.add_argument(
         "--log-level",
         default="INFO",
@@ -46,7 +45,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--clear-assertions", action="store_true")
     parser.add_argument("--max-papers", type=int, default=None)
     parser.add_argument("--config", type=str, default=None)
-    return parser.parse_args()
+    return parse_scoped_paths(parser, "--corpus", DEFAULT_CORPUS_PATH, DEFAULT_OUTPUT_DIR)
 
 
 def main() -> None:

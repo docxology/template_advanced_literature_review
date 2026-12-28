@@ -74,6 +74,14 @@ project config and the generated publication records are refreshed.
 - PDF manuscript rendering
 - Contract tests for phase filtering, provenance, local HTTP integration, and configuration
 
+## Exoplanet atmosphere evidence map
+
+[Run the bounded observational review](docs/guides/exoplanet-evidence-map.md) to
+collect provider receipts, replay frozen metadata, and build an offline reader
+from study-level screening decisions and reviewed claims. The original
+manuscript and v0.1.0 release describe the synthetic methods demonstration.
+The evidence-map lane has its own profile and fresh outputs.
+
 ## Quick Start
 
 1. **Configure your domain** in `docs/manuscript/config.yaml`:

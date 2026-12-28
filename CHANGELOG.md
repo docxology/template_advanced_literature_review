@@ -6,6 +6,21 @@ All notable changes to `template_advanced_literature_review` are documented here
 
 ## [Unreleased]
 
+### Added
+
+- Bounded exoplanet discovery profile, provider-page receipts, DOI probe
+  diagnostics, and offline replay.
+- Offline evidence reader with linked study and claim tables, searchable study
+  filters, bibliography exports, and a population-bound search-flow figure.
+
+### Fixed
+
+- Count distinct citation targets across dependency phases and report reference
+  coverage explicitly.
+- Account for planned retrieval, retain partial query results, and require a
+  fresh output directory for legacy live phase execution.
+- Scope grouped instrument, hydrogen sulfide, and alkali queries to exoplanets.
+
 ## [0.2.0] - 2026-12-26
 
 ### Added

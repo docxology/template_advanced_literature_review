@@ -15,6 +15,7 @@ _SCRIPTS = Path(__file__).resolve().parent
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
+from _artifact_scope import parse_scoped_paths
 from _bootstrap import bootstrap_project
 
 bootstrap_project()
@@ -30,8 +31,6 @@ from config_loader import provider_config_root
 def parse_args() -> argparse.Namespace:
     """Parse args."""
     parser = argparse.ArgumentParser(description="Generate all figures for the literature meta-analysis.")
-    parser.add_argument("--input-dir", type=str, default=str(DEFAULT_DATA_DIR))
-    parser.add_argument("--output-dir", type=str, default=str(DEFAULT_FIGURES_DIR))
     parser.add_argument("--project-root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument(
         "--log-level",
@@ -39,7 +38,7 @@ def parse_args() -> argparse.Namespace:
         choices=["DEBUG", "INFO", "WARNING", "ERROR"],
     )
     parser.add_argument("--dpi", type=int, default=DEFAULT_DPI)
-    return parser.parse_args()
+    return parse_scoped_paths(parser, "--input-dir", DEFAULT_DATA_DIR, DEFAULT_FIGURES_DIR)
 
 
 def main() -> None:

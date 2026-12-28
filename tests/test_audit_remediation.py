@@ -251,3 +251,20 @@ def test_fixture_replay_and_stage_02_use_phase_filtered_defaults(tmp_path: Path)
     assert analysis.returncode == 0, analysis.stderr
     stats = json.loads((data / "descriptive_stats.json").read_text(encoding="utf-8"))
     assert stats["descriptive_stats"]["total"] == len(combined)
+
+
+@pytest.mark.parametrize(
+    "script_name", ["02_meta_analysis_pipeline.py", "04_generate_figures.py", "09_export_bibliography.py"]
+)
+def test_separate_output_cannot_load_fixture_by_default(script_name: str, tmp_path: Path) -> None:
+    output = tmp_path / "isolated"
+    result = subprocess.run(
+        [sys.executable, "-IB", str(ROOT / "scripts" / script_name), "--output-dir", str(output)],
+        check=False,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert result.returncode == 2
+    assert "is required with a separate --output-dir" in result.stderr
+    assert not output.exists()
