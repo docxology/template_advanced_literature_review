@@ -1,0 +1,9476 @@
+[
+  {
+    "id": "work-2ddb13e71b9dd5",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Allart",
+        "given": "R."
+      },
+      {
+        "family": "Lemée-Joliecoeur",
+        "given": "P.-B."
+      },
+      {
+        "family": "Jaziri",
+        "given": "A. Y."
+      },
+      {
+        "family": "Lafrenière",
+        "given": "D."
+      },
+      {
+        "family": "Artigau",
+        "given": "E."
+      },
+      {
+        "family": "Cook",
+        "given": "N."
+      },
+      {
+        "family": "Darveau-Bernier",
+        "given": "A."
+      },
+      {
+        "family": "Dang",
+        "given": "L."
+      },
+      {
+        "family": "Cadieux",
+        "given": "C."
+      },
+      {
+        "family": "Boucher",
+        "given": "A."
+      },
+      {
+        "family": "Bourrier",
+        "given": "V."
+      },
+      {
+        "family": "Deibert",
+        "given": "E. K."
+      },
+      {
+        "family": "Pelletier",
+        "given": "S."
+      },
+      {
+        "family": "Radica",
+        "given": "M."
+      },
+      {
+        "family": "Benneke",
+        "given": "B."
+      },
+      {
+        "family": "Carmona",
+        "given": "A."
+      },
+      {
+        "family": "Cloutier",
+        "given": "R."
+      },
+      {
+        "family": "Cowan",
+        "given": "N. B."
+      },
+      {
+        "family": "Delfosse",
+        "given": "X."
+      },
+      {
+        "family": "Donati",
+        "given": "J.-F."
+      },
+      {
+        "family": "Doyon",
+        "given": "R."
+      },
+      {
+        "family": "Figueira",
+        "given": "P."
+      },
+      {
+        "family": "Forveille",
+        "given": "T."
+      },
+      {
+        "family": "Fouqué",
+        "given": "P."
+      },
+      {
+        "family": "Gaidos",
+        "given": "E."
+      },
+      {
+        "family": "Gu",
+        "given": "P.-G."
+      },
+      {
+        "family": "Hébrard",
+        "given": "G."
+      },
+      {
+        "family": "Kiefer",
+        "given": "F."
+      },
+      {
+        "family": "Kóspál",
+        "given": "Á."
+      },
+      {
+        "family": "Jayawardhana",
+        "given": "R."
+      },
+      {
+        "family": "Martioli",
+        "given": "E."
+      },
+      {
+        "family": "Dos Santos",
+        "given": "L. A."
+      },
+      {
+        "family": "Shang",
+        "given": "H."
+      },
+      {
+        "family": "Turner",
+        "given": "J. D."
+      },
+      {
+        "family": "Vidotto",
+        "given": "A. A."
+      }
+    ],
+    "title": "Homogeneous search for helium in the atmosphere of 11 gas giant exoplanets with SPIRou",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202245832",
+    "DOI": "10.1051/0004-6361/202245832",
+    "volume": "677",
+    "publisher": "EDP Sciences",
+    "page": "A164"
+  },
+  {
+    "id": "work-2b2b7ae1a097c2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Barman",
+        "given": "Travis S."
+      },
+      {
+        "family": "Konopacky",
+        "given": "Quinn M."
+      },
+      {
+        "family": "Macintosh",
+        "given": "Bruce"
+      },
+      {
+        "family": "Marois",
+        "given": "Christian"
+      }
+    ],
+    "title": "SIMULTANEOUS DETECTION OF WATER, METHANE, AND CARBON MONOXIDE IN THE ATMOSPHERE OF EXOPLANET HR 8799 b",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          5,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1088/0004-637x/804/1/61",
+    "DOI": "10.1088/0004-637x/804/1/61",
+    "volume": "804",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "61"
+  },
+  {
+    "id": "work-4f04f0bdd5e92b",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza Miller-Ricci"
+      },
+      {
+        "family": "Homeier",
+        "given": "Derek"
+      }
+    ],
+    "title": "A ground-based transmission spectrum of the super-Earth exoplanet GJ 1214b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature09596",
+    "DOI": "10.1038/nature09596",
+    "volume": "468",
+    "issue": "7324",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "669-672"
+  },
+  {
+    "id": "work-d88f02534f72dd",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Schlawin",
+        "given": "Everett"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Ohno",
+        "given": "Kazumasa"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Beatty",
+        "given": "Thomas G."
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Wiser",
+        "given": "Lindsey S."
+      },
+      {
+        "family": "Boyer",
+        "given": "Martha L."
+      },
+      {
+        "family": "Rieke",
+        "given": "Marcia J."
+      },
+      {
+        "family": "Stansberry",
+        "given": "John A."
+      }
+    ],
+    "title": "Methane throughout the atmosphere of the warm exoplanet WASP-80b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          23
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-06687-0",
+    "DOI": "10.1038/s41586-023-06687-0",
+    "volume": "623",
+    "issue": "7988",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "709-712"
+  },
+  {
+    "id": "work-44f787648a1d72",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Cubillos",
+        "given": "Patricio E."
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Roman",
+        "given": "Michael T."
+      },
+      {
+        "family": "Barstow",
+        "given": "Joanna K."
+      },
+      {
+        "family": "Blecic",
+        "given": "Jasmina"
+      },
+      {
+        "family": "Carone",
+        "given": "Ludmila"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Hammond",
+        "given": "Mark"
+      },
+      {
+        "family": "Mendonça",
+        "given": "João M."
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Teinturier",
+        "given": "Lucas"
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Batalha",
+        "given": "Natalie M."
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Charnay",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Chubb",
+        "given": "Katy L."
+      },
+      {
+        "family": "Demory",
+        "given": "Brice-Olivier"
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Lee",
+        "given": "Elspeth K. H."
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Morello",
+        "given": "Giuseppe"
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Tan",
+        "given": "Xianyu"
+      },
+      {
+        "family": "Venot",
+        "given": "Olivia"
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Aggarwal",
+        "given": "Keshav"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Baeyens",
+        "given": "Robin"
+      },
+      {
+        "family": "Barrado",
+        "given": "David"
+      },
+      {
+        "family": "Caceres",
+        "given": "Claudio"
+      },
+      {
+        "family": "Carter",
+        "given": "Aarynn L."
+      },
+      {
+        "family": "Casewell",
+        "given": "Sarah L."
+      },
+      {
+        "family": "Challener",
+        "given": "Ryan C."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Decin",
+        "given": "Leen"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Dobbs-Dixon",
+        "given": "Ian"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "Feinstein",
+        "given": "Adina D."
+      },
+      {
+        "family": "Gibson",
+        "given": "Neale P."
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      },
+      {
+        "family": "Helling",
+        "given": "Christiane"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Iro",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Kendrew",
+        "given": "Sarah"
+      },
+      {
+        "family": "Komacek",
+        "given": "Thaddeus D."
+      },
+      {
+        "family": "Krick",
+        "given": "Jessica"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Leconte",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Lendl",
+        "given": "Monika"
+      },
+      {
+        "family": "Lewis",
+        "given": "Neil T."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Malsky",
+        "given": "Isaac"
+      },
+      {
+        "family": "Mancini",
+        "given": "Luigi"
+      },
+      {
+        "family": "Mansfield",
+        "given": "Megan"
+      },
+      {
+        "family": "Mayne",
+        "given": "Nathan J."
+      },
+      {
+        "family": "Evans-Soma",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Molaverdikhani",
+        "given": "Karan"
+      },
+      {
+        "family": "Nikolov",
+        "given": "Nikolay K."
+      },
+      {
+        "family": "Nixon",
+        "given": "Matthew C."
+      },
+      {
+        "family": "Palle",
+        "given": "Enric"
+      },
+      {
+        "family": "Petit dit de la Roche",
+        "given": "Dominique J. M."
+      },
+      {
+        "family": "Piaulet",
+        "given": "Caroline"
+      },
+      {
+        "family": "Powell",
+        "given": "Diana"
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Schneider",
+        "given": "Aaron D."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "Maria E."
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Yurchenko",
+        "given": "Sergei N."
+      },
+      {
+        "family": "Zhang",
+        "given": "Xi"
+      },
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      }
+    ],
+    "title": "Nightside clouds and disequilibrium chemistry on the hot Jupiter WASP-43b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          30
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-024-02230-x",
+    "DOI": "10.1038/s41550-024-02230-x",
+    "volume": "8",
+    "issue": "7",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "879-898"
+  },
+  {
+    "id": "work-baa78c98cb9fc9",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua"
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J.M."
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Fulton",
+        "given": "Benjamin J."
+      },
+      {
+        "family": "Dragomir",
+        "given": "Diana"
+      },
+      {
+        "family": "Howard",
+        "given": "Andrew W."
+      },
+      {
+        "family": "Wong",
+        "given": "Ian"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "McCullough",
+        "given": "Peter R."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Gilliland",
+        "given": "Ronald"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Kammer",
+        "given": "Joshua"
+      }
+    ],
+    "title": "A sub-Neptune exoplanet with a low-metallicity methane-depleted atmosphere and Mie-scattering clouds",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          7,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-019-0800-5",
+    "DOI": "10.1038/s41550-019-0800-5",
+    "volume": "3",
+    "issue": "9",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "813-821"
+  },
+  {
+    "id": "work-2aaa52dc63102b",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Wong",
+        "given": "Ian"
+      },
+      {
+        "family": "Piaulet",
+        "given": "Caroline"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline V."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Dressing",
+        "given": "Courtney"
+      },
+      {
+        "family": "Dragomir",
+        "given": "Diana"
+      },
+      {
+        "family": "Howard",
+        "given": "Andrew W."
+      },
+      {
+        "family": "McCullough",
+        "given": "Peter R."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Fraine",
+        "given": "Jonathan"
+      }
+    ],
+    "title": "Water Vapor and Clouds on the Habitable-zone Sub-Neptune Exoplanet K2-18b",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ab59dc",
+    "DOI": "10.3847/2041-8213/ab59dc",
+    "volume": "887",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L14"
+  },
+  {
+    "id": "work-8e6ec6d86244d5",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Peacock",
+        "given": "Sarah"
+      },
+      {
+        "family": "Perez",
+        "given": "Junellie"
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Mayorga",
+        "given": "L. C."
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      }
+    ],
+    "title": "Additional JWST/NIRSpec Transits of the Rocky M Dwarf Exoplanet GJ 1132 b Reveal a Featureless Spectrum",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/adf198",
+    "DOI": "10.3847/1538-3881/adf198",
+    "volume": "170",
+    "issue": "4",
+    "publisher": "American Astronomical Society",
+    "page": "205"
+  },
+  {
+    "id": "work-8f4f9fec232f95",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Binet",
+        "given": "Martin"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Holmberg",
+        "given": "Måns"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Subhajit"
+      }
+    ],
+    "title": "A Homogeneous Survey of JWST-MIRI Transmission Spectra of 10 Exoplanets",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ae8c2d",
+    "DOI": "10.3847/2041-8213/ae8c2d",
+    "volume": "1008",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L42"
+  },
+  {
+    "id": "work-f67c218c0a726e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Blain",
+        "given": "D."
+      },
+      {
+        "family": "Landman",
+        "given": "R."
+      },
+      {
+        "family": "Mollière",
+        "given": "P."
+      },
+      {
+        "family": "Dittmann",
+        "given": "J."
+      }
+    ],
+    "title": "Four HD 209458 b transits through CRIRES+: Detection of H2O and non-detections of C2H2, CH4, and HCN",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202450767",
+    "DOI": "10.1051/0004-6361/202450767",
+    "volume": "690",
+    "publisher": "EDP Sciences",
+    "page": "A63"
+  },
+  {
+    "id": "work-647ea8fff1148a",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Brandeker",
+        "given": "A."
+      },
+      {
+        "family": "Heng",
+        "given": "K."
+      },
+      {
+        "family": "Lendl",
+        "given": "M."
+      },
+      {
+        "family": "Patel",
+        "given": "J. A."
+      },
+      {
+        "family": "Morris",
+        "given": "B. M."
+      },
+      {
+        "family": "Broeg",
+        "given": "C."
+      },
+      {
+        "family": "Guterman",
+        "given": "P."
+      },
+      {
+        "family": "Beck",
+        "given": "M."
+      },
+      {
+        "family": "Maxted",
+        "given": "P. F. L."
+      },
+      {
+        "family": "Demangeon",
+        "given": "O."
+      },
+      {
+        "family": "Delrez",
+        "given": "L."
+      },
+      {
+        "family": "Demory",
+        "given": "B.-O."
+      },
+      {
+        "family": "Kitzmann",
+        "given": "D."
+      },
+      {
+        "family": "Santos",
+        "given": "N. C."
+      },
+      {
+        "family": "Singh",
+        "given": "V."
+      },
+      {
+        "family": "Alibert",
+        "given": "Y."
+      },
+      {
+        "family": "Alonso",
+        "given": "R."
+      },
+      {
+        "family": "Anglada",
+        "given": "G."
+      },
+      {
+        "family": "Bárczy",
+        "given": "T."
+      },
+      {
+        "family": "Barrado y Navascues",
+        "given": "D."
+      },
+      {
+        "family": "Barros",
+        "given": "S. C. C."
+      },
+      {
+        "family": "Baumjohann",
+        "given": "W."
+      },
+      {
+        "family": "Beck",
+        "given": "T."
+      },
+      {
+        "family": "Benz",
+        "given": "W."
+      },
+      {
+        "family": "Billot",
+        "given": "N."
+      },
+      {
+        "family": "Bonfils",
+        "given": "X."
+      },
+      {
+        "family": "Bruno",
+        "given": "G."
+      },
+      {
+        "family": "Cabrera",
+        "given": "J."
+      },
+      {
+        "family": "Charnoz",
+        "given": "S."
+      },
+      {
+        "family": "Collier Cameron",
+        "given": "A."
+      },
+      {
+        "family": "Corral van Damme",
+        "given": "C."
+      },
+      {
+        "family": "Csizmadia",
+        "given": "Sz."
+      },
+      {
+        "family": "Davies",
+        "given": "M. B."
+      },
+      {
+        "family": "Deleuil",
+        "given": "M."
+      },
+      {
+        "family": "Deline",
+        "given": "A."
+      },
+      {
+        "family": "Ehrenreich",
+        "given": "D."
+      },
+      {
+        "family": "Erikson",
+        "given": "A."
+      },
+      {
+        "family": "Farinato",
+        "given": "J."
+      },
+      {
+        "family": "Fortier",
+        "given": "A."
+      },
+      {
+        "family": "Fossati",
+        "given": "L."
+      },
+      {
+        "family": "Fridlund",
+        "given": "M."
+      },
+      {
+        "family": "Gandolfi",
+        "given": "D."
+      },
+      {
+        "family": "Gillon",
+        "given": "M."
+      },
+      {
+        "family": "Güdel",
+        "given": "M."
+      },
+      {
+        "family": "Hoyer",
+        "given": "S."
+      },
+      {
+        "family": "Isaak",
+        "given": "K. G."
+      },
+      {
+        "family": "Kiss",
+        "given": "L."
+      },
+      {
+        "family": "Laskar",
+        "given": "J."
+      },
+      {
+        "family": "Lecavelier des Etangs",
+        "given": "A."
+      },
+      {
+        "family": "Lovis",
+        "given": "C."
+      },
+      {
+        "family": "Luntzer",
+        "given": "A."
+      },
+      {
+        "family": "Magrin",
+        "given": "D."
+      },
+      {
+        "family": "Nascimbeni",
+        "given": "V."
+      },
+      {
+        "family": "Olofsson",
+        "given": "G."
+      },
+      {
+        "family": "Ottensamer",
+        "given": "R."
+      },
+      {
+        "family": "Pagano",
+        "given": "I."
+      },
+      {
+        "family": "Pallé",
+        "given": "E."
+      },
+      {
+        "family": "Peter",
+        "given": "G."
+      },
+      {
+        "family": "Piotto",
+        "given": "G."
+      },
+      {
+        "family": "Pollacco",
+        "given": "D."
+      },
+      {
+        "family": "Queloz",
+        "given": "D."
+      },
+      {
+        "family": "Ragazzoni",
+        "given": "R."
+      },
+      {
+        "family": "Rando",
+        "given": "N."
+      },
+      {
+        "family": "Rauer",
+        "given": "H."
+      },
+      {
+        "family": "Ribas",
+        "given": "I."
+      },
+      {
+        "family": "Scandariato",
+        "given": "G."
+      },
+      {
+        "family": "Ségransan",
+        "given": "D."
+      },
+      {
+        "family": "Simon",
+        "given": "A. E."
+      },
+      {
+        "family": "Smith",
+        "given": "A. M. S."
+      },
+      {
+        "family": "Sousa",
+        "given": "S. G."
+      },
+      {
+        "family": "Steller",
+        "given": "M."
+      },
+      {
+        "family": "Szabó",
+        "given": "G. M."
+      },
+      {
+        "family": "Thomas",
+        "given": "N."
+      },
+      {
+        "family": "Udry",
+        "given": "S."
+      },
+      {
+        "family": "Van Grootel",
+        "given": "V."
+      },
+      {
+        "family": "Walton",
+        "given": "N."
+      },
+      {
+        "family": "Wolter",
+        "given": "D."
+      }
+    ],
+    "title": "CHEOPS geometric albedo of the hot Jupiter HD 209458 b",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202243082",
+    "DOI": "10.1051/0004-6361/202243082",
+    "volume": "659",
+    "publisher": "EDP Sciences",
+    "page": "L4"
+  },
+  {
+    "id": "work-e3b1b5b2101b7c",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Bézard",
+        "given": "Bruno"
+      },
+      {
+        "family": "Charnay",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Blain",
+        "given": "Doriann"
+      }
+    ],
+    "title": "Methane as a dominant absorber in the habitable-zone sub-Neptune K2-18 b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-022-01678-z",
+    "DOI": "10.1038/s41550-022-01678-z",
+    "volume": "6",
+    "issue": "5",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "537-540"
+  },
+  {
+    "id": "work-b644eb5029a730",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cadieux",
+        "given": "Charles"
+      },
+      {
+        "family": "Doyon",
+        "given": "René"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Turbet",
+        "given": "Martin"
+      },
+      {
+        "family": "Artigau",
+        "given": "Étienne"
+      },
+      {
+        "family": "Lim",
+        "given": "Olivia"
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Fauchez",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Salhi",
+        "given": "Salma"
+      },
+      {
+        "family": "Dang",
+        "given": "Lisa"
+      },
+      {
+        "family": "Albert",
+        "given": "Loïc"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Lafrenière",
+        "given": "David"
+      },
+      {
+        "family": "L’Heureux",
+        "given": "Alexandrine"
+      },
+      {
+        "family": "Piaulet-Ghorayeb",
+        "given": "Caroline"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Cloutier",
+        "given": "Ryan"
+      },
+      {
+        "family": "Charnay",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Cook",
+        "given": "Neil J."
+      },
+      {
+        "family": "Fournier-Tondreau",
+        "given": "Marylou"
+      },
+      {
+        "family": "Plotnykov",
+        "given": "Mykhaylo"
+      },
+      {
+        "family": "Valencia",
+        "given": "Diana"
+      }
+    ],
+    "title": "Transmission Spectroscopy of the Habitable Zone Exoplanet LHS 1140 b with JWST/NIRISS",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ad5afa",
+    "DOI": "10.3847/2041-8213/ad5afa",
+    "volume": "970",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L2"
+  },
+  {
+    "id": "work-6069871b673ba2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Brown",
+        "given": "Timothy M."
+      },
+      {
+        "family": "Noyes",
+        "given": "Robert W."
+      },
+      {
+        "family": "Gilliland",
+        "given": "Ronald L."
+      }
+    ],
+    "title": "Detection of an Extrasolar Planet Atmosphere",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2002,
+          3,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1086/338770",
+    "DOI": "10.1086/338770",
+    "volume": "568",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "377-384"
+  },
+  {
+    "id": "work-060319f3dabdd1",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Christiansen",
+        "given": "Jessie L."
+      },
+      {
+        "family": "McElroy",
+        "given": "Douglas L."
+      },
+      {
+        "family": "Harbut",
+        "given": "Marcy"
+      },
+      {
+        "family": "Ciardi",
+        "given": "David R."
+      },
+      {
+        "family": "Crane",
+        "given": "Megan"
+      },
+      {
+        "family": "Good",
+        "given": "John"
+      },
+      {
+        "family": "Hardegree-Ullman",
+        "given": "Kevin K."
+      },
+      {
+        "family": "Kesseli",
+        "given": "Aurora Y."
+      },
+      {
+        "family": "Lund",
+        "given": "Michael B."
+      },
+      {
+        "family": "Lynn",
+        "given": "Meca"
+      },
+      {
+        "family": "Muthiar",
+        "given": "Ananda"
+      },
+      {
+        "family": "Nilsson",
+        "given": "Ricky"
+      },
+      {
+        "family": "Oluyide",
+        "given": "Toba"
+      },
+      {
+        "family": "Papin",
+        "given": "Michael"
+      },
+      {
+        "family": "Rivera",
+        "given": "Amalia"
+      },
+      {
+        "family": "Swain",
+        "given": "Melanie"
+      },
+      {
+        "family": "Susemiehl",
+        "given": "Nicholas D."
+      },
+      {
+        "family": "Tam",
+        "given": "Raymond"
+      },
+      {
+        "family": "van Eyken",
+        "given": "Julian"
+      },
+      {
+        "family": "Beichman",
+        "given": "Charles"
+      }
+    ],
+    "title": "The NASA Exoplanet Archive and Exoplanet Follow-up Observing Program: Data, Tools, and Usage",
+    "container-title": "The Planetary Science Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/psj/ade3c2",
+    "DOI": "10.3847/psj/ade3c2",
+    "volume": "6",
+    "issue": "8",
+    "publisher": "American Astronomical Society",
+    "page": "186"
+  },
+  {
+    "id": "work-f1610a16f019ac",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Agol",
+        "given": "Eric"
+      }
+    ],
+    "title": "THE STATISTICS OF ALBEDO AND HEAT RECIRCULATION ON HOT EXOPLANETS",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          3,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1088/0004-637x/729/1/54",
+    "DOI": "10.1088/0004-637x/729/1/54",
+    "volume": "729",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "54"
+  },
+  {
+    "id": "work-555efc352ef98f",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Damiano",
+        "given": "Mario"
+      },
+      {
+        "family": "Bello-Arufe",
+        "given": "Aaron"
+      },
+      {
+        "family": "Yang",
+        "given": "Jeehyun"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      }
+    ],
+    "title": "LHS 1140 b Is a Potentially Habitable Water World",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ad5204",
+    "DOI": "10.3847/2041-8213/ad5204",
+    "volume": "968",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L22"
+  },
+  {
+    "id": "work-e39d6e06cee74e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Richardson",
+        "given": "L. Jeremy"
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      }
+    ],
+    "title": "Infrared radiation from an extrasolar planet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature03507",
+    "DOI": "10.1038/nature03507",
+    "volume": "434",
+    "issue": "7034",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "740-743"
+  },
+  {
+    "id": "work-c7a08a0dd2f154",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Komacek",
+        "given": "Thaddeus D."
+      },
+      {
+        "family": "Wallack",
+        "given": "Nicole L."
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      }
+    ],
+    "title": "Emergent Spectral Fluxes of Hot Jupiters: An Abrupt Rise in Dayside Brightness Temperature Under Strong Irradiation",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/acb210",
+    "DOI": "10.3847/1538-3881/acb210",
+    "volume": "165",
+    "issue": "3",
+    "publisher": "American Astronomical Society",
+    "page": "104"
+  },
+  {
+    "id": "work-13becb4617b692",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Diamond-Lowe",
+        "given": "Hannah"
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zachory"
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      }
+    ],
+    "title": "Ground-based Optical Transmission Spectroscopy of the Small, Rocky Exoplanet GJ 1132b",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/aac6dd",
+    "DOI": "10.3847/1538-3881/aac6dd",
+    "volume": "156",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "42"
+  },
+  {
+    "id": "work-ab69b1ee8878a4",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Min",
+        "given": "Michiel"
+      },
+      {
+        "family": "Gillon",
+        "given": "Michaël"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Tremblin",
+        "given": "Pascal"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Bouwman",
+        "given": "Jeroen"
+      },
+      {
+        "family": "Waters",
+        "given": "Rens"
+      },
+      {
+        "family": "Güdel",
+        "given": "Manuel"
+      },
+      {
+        "family": "Henning",
+        "given": "Thomas"
+      },
+      {
+        "family": "Vandenbussche",
+        "given": "Bart"
+      },
+      {
+        "family": "Absil",
+        "given": "Olivier"
+      },
+      {
+        "family": "Barrado",
+        "given": "David"
+      },
+      {
+        "family": "Boccaletti",
+        "given": "Anthony"
+      },
+      {
+        "family": "Coulais",
+        "given": "Alain"
+      },
+      {
+        "family": "Decin",
+        "given": "Leen"
+      },
+      {
+        "family": "Edwards",
+        "given": "Billy"
+      },
+      {
+        "family": "Gastaud",
+        "given": "René"
+      },
+      {
+        "family": "Glasse",
+        "given": "Alistair"
+      },
+      {
+        "family": "Kendrew",
+        "given": "Sarah"
+      },
+      {
+        "family": "Olofsson",
+        "given": "Goran"
+      },
+      {
+        "family": "Patapis",
+        "given": "Polychronis"
+      },
+      {
+        "family": "Pye",
+        "given": "John"
+      },
+      {
+        "family": "Rouan",
+        "given": "Daniel"
+      },
+      {
+        "family": "Whiteford",
+        "given": "Niall"
+      },
+      {
+        "family": "Argyriou",
+        "given": "Ioannis"
+      },
+      {
+        "family": "Cossou",
+        "given": "Christophe"
+      },
+      {
+        "family": "Glauser",
+        "given": "Adrian M."
+      },
+      {
+        "family": "Krause",
+        "given": "Oliver"
+      },
+      {
+        "family": "Lahuis",
+        "given": "Fred"
+      },
+      {
+        "family": "Royer",
+        "given": "Pierre"
+      },
+      {
+        "family": "Scheithauer",
+        "given": "Silvia"
+      },
+      {
+        "family": "Colina",
+        "given": "Luis"
+      },
+      {
+        "family": "van Dishoeck",
+        "given": "Ewine F."
+      },
+      {
+        "family": "Ostlin",
+        "given": "Göran"
+      },
+      {
+        "family": "Ray",
+        "given": "Tom P."
+      },
+      {
+        "family": "Wright",
+        "given": "Gillian"
+      }
+    ],
+    "title": "Combined analysis of the 12.8 and 15 μm JWST/MIRI eclipse observations of TRAPPIST-1 b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-024-02428-z",
+    "DOI": "10.1038/s41550-024-02428-z",
+    "volume": "9",
+    "issue": "3",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "358-369"
+  },
+  {
+    "id": "work-b88b43845ab2b3",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Min",
+        "given": "Michiel"
+      },
+      {
+        "family": "Decin",
+        "given": "Leen"
+      },
+      {
+        "family": "Bouwman",
+        "given": "Jeroen"
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Mollière",
+        "given": "Paul"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Konings",
+        "given": "Thomas"
+      },
+      {
+        "family": "Tremblin",
+        "given": "Pascal"
+      },
+      {
+        "family": "Güdel",
+        "given": "Manuel"
+      },
+      {
+        "family": "Pye",
+        "given": "John"
+      },
+      {
+        "family": "Waters",
+        "given": "Rens"
+      },
+      {
+        "family": "Henning",
+        "given": "Thomas"
+      },
+      {
+        "family": "Vandenbussche",
+        "given": "Bart"
+      },
+      {
+        "family": "Ardevol Martinez",
+        "given": "Francisco"
+      },
+      {
+        "family": "Argyriou",
+        "given": "Ioannis"
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Heinke",
+        "given": "Linus"
+      },
+      {
+        "family": "van Looveren",
+        "given": "Gwenael"
+      },
+      {
+        "family": "Absil",
+        "given": "Olivier"
+      },
+      {
+        "family": "Barrado",
+        "given": "David"
+      },
+      {
+        "family": "Baudoz",
+        "given": "Pierre"
+      },
+      {
+        "family": "Boccaletti",
+        "given": "Anthony"
+      },
+      {
+        "family": "Cossou",
+        "given": "Christophe"
+      },
+      {
+        "family": "Coulais",
+        "given": "Alain"
+      },
+      {
+        "family": "Edwards",
+        "given": "Billy"
+      },
+      {
+        "family": "Gastaud",
+        "given": "René"
+      },
+      {
+        "family": "Glasse",
+        "given": "Alistair"
+      },
+      {
+        "family": "Glauser",
+        "given": "Adrian"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Kendrew",
+        "given": "Sarah"
+      },
+      {
+        "family": "Krause",
+        "given": "Oliver"
+      },
+      {
+        "family": "Lahuis",
+        "given": "Fred"
+      },
+      {
+        "family": "Mueller",
+        "given": "Michael"
+      },
+      {
+        "family": "Olofsson",
+        "given": "Goran"
+      },
+      {
+        "family": "Patapis",
+        "given": "Polychronis"
+      },
+      {
+        "family": "Rouan",
+        "given": "Daniel"
+      },
+      {
+        "family": "Royer",
+        "given": "Pierre"
+      },
+      {
+        "family": "Scheithauer",
+        "given": "Silvia"
+      },
+      {
+        "family": "Waldmann",
+        "given": "Ingo"
+      },
+      {
+        "family": "Whiteford",
+        "given": "Niall"
+      },
+      {
+        "family": "Colina",
+        "given": "Luis"
+      },
+      {
+        "family": "van Dishoeck",
+        "given": "Ewine F."
+      },
+      {
+        "family": "Östlin",
+        "given": "Göran"
+      },
+      {
+        "family": "Ray",
+        "given": "Tom P."
+      },
+      {
+        "family": "Wright",
+        "given": "Gillian"
+      }
+    ],
+    "title": "SO2, silicate clouds, but no CH4 detected in a warm Neptune",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-06849-0",
+    "DOI": "10.1038/s41586-023-06849-0",
+    "volume": "625",
+    "issue": "7993",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "51-54"
+  },
+  {
+    "id": "work-3869d4f9202501",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ehrenreich",
+        "given": "David"
+      },
+      {
+        "family": "Bourrier",
+        "given": "Vincent"
+      },
+      {
+        "family": "Wheatley",
+        "given": "Peter J."
+      },
+      {
+        "family": "des Etangs",
+        "given": "Alain Lecavelier"
+      },
+      {
+        "family": "Hébrard",
+        "given": "Guillaume"
+      },
+      {
+        "family": "Udry",
+        "given": "Stéphane"
+      },
+      {
+        "family": "Bonfils",
+        "given": "Xavier"
+      },
+      {
+        "family": "Delfosse",
+        "given": "Xavier"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Vidal-Madjar",
+        "given": "Alfred"
+      }
+    ],
+    "title": "A giant comet-like cloud of hydrogen escaping the warm Neptune-mass exoplanet GJ 436b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          6
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature14501",
+    "DOI": "10.1038/nature14501",
+    "volume": "522",
+    "issue": "7557",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "459-461"
+  },
+  {
+    "id": "work-4682ad69e1d908",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ehrenreich",
+        "given": "David"
+      },
+      {
+        "family": "Lovis",
+        "given": "Christophe"
+      },
+      {
+        "family": "Allart",
+        "given": "Romain"
+      },
+      {
+        "family": "Zapatero Osorio",
+        "given": "María Rosa"
+      },
+      {
+        "family": "Pepe",
+        "given": "Francesco"
+      },
+      {
+        "family": "Cristiani",
+        "given": "Stefano"
+      },
+      {
+        "family": "Rebolo",
+        "given": "Rafael"
+      },
+      {
+        "family": "Santos",
+        "given": "Nuno C."
+      },
+      {
+        "family": "Borsa",
+        "given": "Francesco"
+      },
+      {
+        "family": "Demangeon",
+        "given": "Olivier"
+      },
+      {
+        "family": "Dumusque",
+        "given": "Xavier"
+      },
+      {
+        "family": "González Hernández",
+        "given": "Jonay I."
+      },
+      {
+        "family": "Casasayas-Barris",
+        "given": "Núria"
+      },
+      {
+        "family": "Ségransan",
+        "given": "Damien"
+      },
+      {
+        "family": "Sousa",
+        "given": "Sérgio"
+      },
+      {
+        "family": "Abreu",
+        "given": "Manuel"
+      },
+      {
+        "family": "Adibekyan",
+        "given": "Vardan"
+      },
+      {
+        "family": "Affolter",
+        "given": "Michael"
+      },
+      {
+        "family": "Allende Prieto",
+        "given": "Carlos"
+      },
+      {
+        "family": "Alibert",
+        "given": "Yann"
+      },
+      {
+        "family": "Aliverti",
+        "given": "Matteo"
+      },
+      {
+        "family": "Alves",
+        "given": "David"
+      },
+      {
+        "family": "Amate",
+        "given": "Manuel"
+      },
+      {
+        "family": "Avila",
+        "given": "Gerardo"
+      },
+      {
+        "family": "Baldini",
+        "given": "Veronica"
+      },
+      {
+        "family": "Bandy",
+        "given": "Timothy"
+      },
+      {
+        "family": "Benz",
+        "given": "Willy"
+      },
+      {
+        "family": "Bianco",
+        "given": "Andrea"
+      },
+      {
+        "family": "Bolmont",
+        "given": "Émeline"
+      },
+      {
+        "family": "Bouchy",
+        "given": "François"
+      },
+      {
+        "family": "Bourrier",
+        "given": "Vincent"
+      },
+      {
+        "family": "Broeg",
+        "given": "Christopher"
+      },
+      {
+        "family": "Cabral",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Calderone",
+        "given": "Giorgio"
+      },
+      {
+        "family": "Pallé",
+        "given": "Enric"
+      },
+      {
+        "family": "Cegla",
+        "given": "H. M."
+      },
+      {
+        "family": "Cirami",
+        "given": "Roberto"
+      },
+      {
+        "family": "Coelho",
+        "given": "João M. P."
+      },
+      {
+        "family": "Conconi",
+        "given": "Paolo"
+      },
+      {
+        "family": "Coretti",
+        "given": "Igor"
+      },
+      {
+        "family": "Cumani",
+        "given": "Claudio"
+      },
+      {
+        "family": "Cupani",
+        "given": "Guido"
+      },
+      {
+        "family": "Dekker",
+        "given": "Hans"
+      },
+      {
+        "family": "Delabre",
+        "given": "Bernard"
+      },
+      {
+        "family": "Deiries",
+        "given": "Sebastian"
+      },
+      {
+        "family": "D’Odorico",
+        "given": "Valentina"
+      },
+      {
+        "family": "Di Marcantonio",
+        "given": "Paolo"
+      },
+      {
+        "family": "Figueira",
+        "given": "Pedro"
+      },
+      {
+        "family": "Fragoso",
+        "given": "Ana"
+      },
+      {
+        "family": "Genolet",
+        "given": "Ludovic"
+      },
+      {
+        "family": "Genoni",
+        "given": "Matteo"
+      },
+      {
+        "family": "Génova Santos",
+        "given": "Ricardo"
+      },
+      {
+        "family": "Hara",
+        "given": "Nathan"
+      },
+      {
+        "family": "Hughes",
+        "given": "Ian"
+      },
+      {
+        "family": "Iwert",
+        "given": "Olaf"
+      },
+      {
+        "family": "Kerber",
+        "given": "Florian"
+      },
+      {
+        "family": "Knudstrup",
+        "given": "Jens"
+      },
+      {
+        "family": "Landoni",
+        "given": "Marco"
+      },
+      {
+        "family": "Lavie",
+        "given": "Baptiste"
+      },
+      {
+        "family": "Lizon",
+        "given": "Jean-Louis"
+      },
+      {
+        "family": "Lendl",
+        "given": "Monika"
+      },
+      {
+        "family": "Lo Curto",
+        "given": "Gaspare"
+      },
+      {
+        "family": "Maire",
+        "given": "Charles"
+      },
+      {
+        "family": "Manescau",
+        "given": "Antonio"
+      },
+      {
+        "family": "Martins",
+        "given": "C. J. A. P."
+      },
+      {
+        "family": "Mégevand",
+        "given": "Denis"
+      },
+      {
+        "family": "Mehner",
+        "given": "Andrea"
+      },
+      {
+        "family": "Micela",
+        "given": "Giusi"
+      },
+      {
+        "family": "Modigliani",
+        "given": "Andrea"
+      },
+      {
+        "family": "Molaro",
+        "given": "Paolo"
+      },
+      {
+        "family": "Monteiro",
+        "given": "Manuel"
+      },
+      {
+        "family": "Monteiro",
+        "given": "Mario"
+      },
+      {
+        "family": "Moschetti",
+        "given": "Manuele"
+      },
+      {
+        "family": "Müller",
+        "given": "Eric"
+      },
+      {
+        "family": "Nunes",
+        "given": "Nelson"
+      },
+      {
+        "family": "Oggioni",
+        "given": "Luca"
+      },
+      {
+        "family": "Oliveira",
+        "given": "António"
+      },
+      {
+        "family": "Pariani",
+        "given": "Giorgio"
+      },
+      {
+        "family": "Pasquini",
+        "given": "Luca"
+      },
+      {
+        "family": "Poretti",
+        "given": "Ennio"
+      },
+      {
+        "family": "Rasilla",
+        "given": "José Luis"
+      },
+      {
+        "family": "Redaelli",
+        "given": "Edoardo"
+      },
+      {
+        "family": "Riva",
+        "given": "Marco"
+      },
+      {
+        "family": "Santana Tschudi",
+        "given": "Samuel"
+      },
+      {
+        "family": "Santin",
+        "given": "Paolo"
+      },
+      {
+        "family": "Santos",
+        "given": "Pedro"
+      },
+      {
+        "family": "Segovia Milla",
+        "given": "Alex"
+      },
+      {
+        "family": "Seidel",
+        "given": "Julia V."
+      },
+      {
+        "family": "Sosnowska",
+        "given": "Danuta"
+      },
+      {
+        "family": "Sozzetti",
+        "given": "Alessandro"
+      },
+      {
+        "family": "Spanò",
+        "given": "Paolo"
+      },
+      {
+        "family": "Suárez Mascareño",
+        "given": "Alejandro"
+      },
+      {
+        "family": "Tabernero",
+        "given": "Hugo"
+      },
+      {
+        "family": "Tenegi",
+        "given": "Fabio"
+      },
+      {
+        "family": "Udry",
+        "given": "Stéphane"
+      },
+      {
+        "family": "Zanutta",
+        "given": "Alessio"
+      },
+      {
+        "family": "Zerbi",
+        "given": "Filippo"
+      }
+    ],
+    "title": "Nightside condensation of iron in an ultrahot giant exoplanet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          30
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-020-2107-1",
+    "DOI": "10.1038/s41586-020-2107-1",
+    "volume": "580",
+    "issue": "7805",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "597-601"
+  },
+  {
+    "id": "work-59b6d42d3050f2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "Allen",
+        "given": "Natalie H."
+      },
+      {
+        "family": "Glidden",
+        "given": "Ana"
+      },
+      {
+        "family": "Lewis",
+        "given": "Nikole K."
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Cañas",
+        "given": "Caleb I."
+      },
+      {
+        "family": "Grant",
+        "given": "David"
+      },
+      {
+        "family": "Gressier",
+        "given": "Amélie"
+      },
+      {
+        "family": "Courreges",
+        "given": "Shelby"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Ranjan",
+        "given": "Sukrit"
+      },
+      {
+        "family": "Colón",
+        "given": "Knicole"
+      },
+      {
+        "family": "Morris",
+        "given": "Brett M."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Long",
+        "given": "Douglas"
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Challener",
+        "given": "Ryan C."
+      },
+      {
+        "family": "Huang",
+        "given": "Jingcheng"
+      },
+      {
+        "family": "Lin",
+        "given": "Zifan"
+      },
+      {
+        "family": "Louie",
+        "given": "Dana R."
+      },
+      {
+        "family": "Mullens",
+        "given": "Elijah"
+      },
+      {
+        "family": "Valentine",
+        "given": "Daniel"
+      },
+      {
+        "family": "Mountain",
+        "given": "C. Matt"
+      },
+      {
+        "family": "Pueyo",
+        "given": "Laurent"
+      },
+      {
+        "family": "Perrin",
+        "given": "Marshall D."
+      },
+      {
+        "family": "Bellini",
+        "given": "Andrea"
+      },
+      {
+        "family": "Kammerer",
+        "given": "Jens"
+      },
+      {
+        "family": "Libralato",
+        "given": "Mattia"
+      },
+      {
+        "family": "Rebollido",
+        "given": "Isabel"
+      },
+      {
+        "family": "Rickman",
+        "given": "Emily"
+      },
+      {
+        "family": "Sohn",
+        "given": "Sangmo Tony"
+      },
+      {
+        "family": "van der Marel",
+        "given": "Roeland P."
+      }
+    ],
+    "title": "JWST-TST DREAMS: NIRSpec/PRISM Transmission Spectroscopy of the Habitable Zone Planet TRAPPIST-1 e",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/adf42e",
+    "DOI": "10.3847/2041-8213/adf42e",
+    "volume": "990",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L52"
+  },
+  {
+    "id": "work-fbbfeb169cd6bb",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Evans",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Pont",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Aigrain",
+        "given": "Suzanne"
+      },
+      {
+        "family": "Barstow",
+        "given": "Joanna K."
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Gibson",
+        "given": "Neale"
+      },
+      {
+        "family": "Heng",
+        "given": "Kevin"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Lecavelier des Etangs",
+        "given": "Alain"
+      }
+    ],
+    "title": "THE DEEP BLUE COLOR OF HD 189733b: ALBEDO MEASUREMENTS WITH\n                    HUBBLE SPACE TELESCOPE\n                    /SPACE TELESCOPE IMAGING SPECTROGRAPH AT VISIBLE WAVELENGTHS",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          7,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1088/2041-8205/772/2/l16",
+    "DOI": "10.1088/2041-8205/772/2/l16",
+    "volume": "772",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L16"
+  },
+  {
+    "id": "work-5c62e959443ccc",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fraine",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Benneke",
+        "given": "Bjorn"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather"
+      },
+      {
+        "family": "Jordán",
+        "given": "Andrés"
+      },
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Wilkins",
+        "given": "Ashlee"
+      },
+      {
+        "family": "Todorov",
+        "given": "Kamen"
+      }
+    ],
+    "title": "Water vapour absorption in the clear atmosphere of a Neptune-sized exoplanet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature13785",
+    "DOI": "10.1038/nature13785",
+    "volume": "513",
+    "issue": "7519",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "526-529"
+  },
+  {
+    "id": "work-596f5bb0ab8f72",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Inglis",
+        "given": "Julie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua"
+      },
+      {
+        "family": "Ih",
+        "given": "Jegug"
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      },
+      {
+        "family": "Schlawin",
+        "given": "Everett"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Henry",
+        "given": "Gregory"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Savel",
+        "given": "Arjun B."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Louie",
+        "given": "Dana R."
+      },
+      {
+        "family": "Line",
+        "given": "Michael"
+      },
+      {
+        "family": "Nixon",
+        "given": "Matt"
+      }
+    ],
+    "title": "Hydrogen sulfide and metal-enriched atmosphere for a Jupiter-mass exoplanet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          22
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-024-07760-y",
+    "DOI": "10.1038/s41586-024-07760-y",
+    "volume": "632",
+    "issue": "8026",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "752-756"
+  },
+  {
+    "id": "work-d2a60f6107706e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gapp",
+        "given": "Cyril"
+      },
+      {
+        "family": "Falco",
+        "given": "Aurélien"
+      },
+      {
+        "family": "Evans-Soma",
+        "given": "Thomas M."
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Dholakia",
+        "given": "Shashank"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Leconte",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      }
+    ],
+    "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-026-02887-6",
+    "DOI": "10.1038/s41550-026-02887-6",
+    "volume": "10",
+    "issue": "9",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1323-1333"
+  },
+  {
+    "id": "work-70d8284bfe33be",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Garcia",
+        "given": "L. J."
+      },
+      {
+        "family": "Moran",
+        "given": "S. E."
+      },
+      {
+        "family": "Rackham",
+        "given": "B. V."
+      },
+      {
+        "family": "Wakeford",
+        "given": "H. R."
+      },
+      {
+        "family": "Gillon",
+        "given": "M."
+      },
+      {
+        "family": "de Wit",
+        "given": "J."
+      },
+      {
+        "family": "Lewis",
+        "given": "N. K."
+      }
+    ],
+    "title": "HST/WFC3 transmission spectroscopy of the cold rocky planet TRAPPIST-1h",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202142603",
+    "DOI": "10.1051/0004-6361/202142603",
+    "volume": "665",
+    "publisher": "EDP Sciences",
+    "page": "A19"
+  },
+  {
+    "id": "work-7bd36baca47b77",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gillon",
+        "given": "Michaël"
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Huang",
+        "given": "Ziyu"
+      },
+      {
+        "family": "Lincowski",
+        "given": "Andrew P."
+      },
+      {
+        "family": "Lyu",
+        "given": "Xintong"
+      },
+      {
+        "family": "Maurel",
+        "given": "Alice"
+      },
+      {
+        "family": "Revol",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Agol",
+        "given": "Eric"
+      },
+      {
+        "family": "Bolmont",
+        "given": "Émeline"
+      },
+      {
+        "family": "Dong",
+        "given": "Chuanfei"
+      },
+      {
+        "family": "Fauchez",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel D. B."
+      },
+      {
+        "family": "Leconte",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Meadows",
+        "given": "Victoria S."
+      },
+      {
+        "family": "Selsis",
+        "given": "Franck"
+      },
+      {
+        "family": "Turbet",
+        "given": "Martin"
+      },
+      {
+        "family": "Charnay",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Delrez",
+        "given": "Laetitia"
+      },
+      {
+        "family": "Demory",
+        "given": "Brice-Olivier"
+      },
+      {
+        "family": "Householder",
+        "given": "Aaron"
+      },
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Berardo",
+        "given": "David"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Edwards",
+        "given": "Billy"
+      },
+      {
+        "family": "de Wit",
+        "given": "Julien"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Iro",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Iyer",
+        "given": "Aishwarya"
+      }
+    ],
+    "title": "No thick atmosphere around TRAPPIST-1 b and c from JWST thermal phase curves",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-026-02806-9",
+    "DOI": "10.1038/s41550-026-02806-9",
+    "volume": "10",
+    "issue": "5",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "674-694"
+  },
+  {
+    "id": "work-fc956f9db12c91",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Glidden",
+        "given": "Ana"
+      },
+      {
+        "family": "Ranjan",
+        "given": "Sukrit"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Allen",
+        "given": "Natalie H."
+      },
+      {
+        "family": "Cañas",
+        "given": "Caleb I."
+      },
+      {
+        "family": "Grant",
+        "given": "David"
+      },
+      {
+        "family": "Gressier",
+        "given": "Amélie"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Lewis",
+        "given": "Nikole K."
+      },
+      {
+        "family": "Long",
+        "given": "Douglas"
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Challener",
+        "given": "Ryan C."
+      },
+      {
+        "family": "Colón",
+        "given": "Knicole"
+      },
+      {
+        "family": "Huang",
+        "given": "Jingcheng"
+      },
+      {
+        "family": "Lin",
+        "given": "Zifan"
+      },
+      {
+        "family": "Louie",
+        "given": "Dana R."
+      },
+      {
+        "family": "Mullens",
+        "given": "Elijah"
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Valentine",
+        "given": "Daniel"
+      },
+      {
+        "family": "Clampin",
+        "given": "Mark"
+      },
+      {
+        "family": "Mountain",
+        "given": "C. Matt"
+      },
+      {
+        "family": "Perrin",
+        "given": "Marshall"
+      },
+      {
+        "family": "van der Marel",
+        "given": "Roeland P."
+      }
+    ],
+    "title": "JWST-TST DREAMS: Secondary Atmosphere Constraints for the Habitable Zone Planet TRAPPIST-1 e",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/adf62e",
+    "DOI": "10.3847/2041-8213/adf62e",
+    "volume": "990",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L53"
+  },
+  {
+    "id": "work-558d29bb07156b",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "González Picos",
+        "given": "D."
+      },
+      {
+        "family": "Snellen",
+        "given": "I. A. G."
+      },
+      {
+        "family": "Landman",
+        "given": "R."
+      },
+      {
+        "family": "de Regt",
+        "given": "S."
+      },
+      {
+        "family": "Grasser",
+        "given": "N."
+      },
+      {
+        "family": "Birkby",
+        "given": "J. L."
+      },
+      {
+        "family": "Stolker",
+        "given": "T."
+      },
+      {
+        "family": "Koutalios",
+        "given": "I."
+      },
+      {
+        "family": "Kenworthy",
+        "given": "M. A."
+      }
+    ],
+    "title": "The carbon isotope ratio of\n                    β\n                    Pic b with high-resolution spectroscopy",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202660276",
+    "DOI": "10.1051/0004-6361/202660276",
+    "volume": "711",
+    "publisher": "EDP Sciences",
+    "page": "A87"
+  },
+  {
+    "id": "work-3c59f1bad55ecd",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      }
+    ],
+    "title": "Thermal emission from the Earth-sized exoplanet TRAPPIST-1 b using JWST",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-05951-7",
+    "DOI": "10.1038/s41586-023-05951-7",
+    "volume": "618",
+    "issue": "7963",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "39-42"
+  },
+  {
+    "id": "work-a4843d550b8a3e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Gressier",
+        "given": "A."
+      },
+      {
+        "family": "Mori",
+        "given": "M."
+      },
+      {
+        "family": "Changeat",
+        "given": "Q."
+      },
+      {
+        "family": "Edwards",
+        "given": "B."
+      },
+      {
+        "family": "Beaulieu",
+        "given": "J. P."
+      },
+      {
+        "family": "Marcq",
+        "given": "E."
+      },
+      {
+        "family": "Charnay",
+        "given": "B."
+      }
+    ],
+    "title": "Near-infrared transmission spectrum of TRAPPIST-1 h usingHubbleWFC3 G141 observations",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202142140",
+    "DOI": "10.1051/0004-6361/202142140",
+    "volume": "658",
+    "publisher": "EDP Sciences",
+    "page": "A133"
+  },
+  {
+    "id": "work-77c9a43754fe9c",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Grillmair",
+        "given": "Carl J."
+      },
+      {
+        "family": "Burrows",
+        "given": "Adam"
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Armus",
+        "given": "Lee"
+      },
+      {
+        "family": "Stauffer",
+        "given": "John"
+      },
+      {
+        "family": "Meadows",
+        "given": "Victoria"
+      },
+      {
+        "family": "van Cleve",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "von Braun",
+        "given": "Kaspar"
+      },
+      {
+        "family": "Levine",
+        "given": "Deborah"
+      }
+    ],
+    "title": "Strong water absorption in the dayside emission spectrum of the planet HD 189733b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature07574",
+    "DOI": "10.1038/nature07574",
+    "volume": "456",
+    "issue": "7223",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "767-769"
+  },
+  {
+    "id": "work-feaa4cf032aebd",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Bello-Arufe",
+        "given": "Aaron"
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Paragas",
+        "given": "Kimberly"
+      },
+      {
+        "family": "Zilinskas",
+        "given": "Mantas"
+      },
+      {
+        "family": "van Buchem",
+        "given": "Christiaan"
+      },
+      {
+        "family": "Bess",
+        "given": "Michael"
+      },
+      {
+        "family": "Patel",
+        "given": "Jayshil"
+      },
+      {
+        "family": "Ito",
+        "given": "Yuichi"
+      },
+      {
+        "family": "Damiano",
+        "given": "Mario"
+      },
+      {
+        "family": "Scheucher",
+        "given": "Markus"
+      },
+      {
+        "family": "Oza",
+        "given": "Apurva V."
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Miguel",
+        "given": "Yamila"
+      },
+      {
+        "family": "Dragomir",
+        "given": "Diana"
+      },
+      {
+        "family": "Brandeker",
+        "given": "Alexis"
+      },
+      {
+        "family": "Demory",
+        "given": "Brice-Olivier"
+      }
+    ],
+    "title": "A secondary atmosphere on the rocky exoplanet 55 Cancri e",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-024-07432-x",
+    "DOI": "10.1038/s41586-024-07432-x",
+    "volume": "630",
+    "issue": "8017",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "609-612"
+  },
+  {
+    "id": "work-3304b94442f772",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Bello-Arufe",
+        "given": "Aaron"
+      },
+      {
+        "family": "Tokadjian",
+        "given": "Armen"
+      },
+      {
+        "family": "Yang",
+        "given": "Jeehyun"
+      },
+      {
+        "family": "Damiano",
+        "given": "Mario"
+      },
+      {
+        "family": "Roy",
+        "given": "Pierre-Alexis"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Constantinou",
+        "given": "Savvas"
+      },
+      {
+        "family": "Pica Ciamarra",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      }
+    ],
+    "title": "A water-rich envelope in the temperate sub-Neptune K2-18 b revealed by JWST",
+    "container-title": "arXiv",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          16
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2507.12622v2",
+    "genre": "Accepted manuscript, arXiv v2"
+  },
+  {
+    "id": "work-ab2c5881bc605e",
+    "type": "article-journal",
+    "author": [
+      {
+        "literal": "JWST Transiting Exoplanet Community Early Release Science Team"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Batalha",
+        "given": "Natalie M."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Beatty",
+        "given": "Thomas G."
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zachory K."
+      },
+      {
+        "family": "Carter",
+        "given": "Aarynn L."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "Feinstein",
+        "given": "Adina D."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Gibson",
+        "given": "Neale P."
+      },
+      {
+        "family": "Goyal",
+        "given": "Jayesh M."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Ohno",
+        "given": "Kazumasa"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Piaulet",
+        "given": "Caroline"
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Schlawin",
+        "given": "Everett"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Allen",
+        "given": "Natalie H."
+      },
+      {
+        "family": "Birkmann",
+        "given": "Stephan M."
+      },
+      {
+        "family": "Brande",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Cubillos",
+        "given": "Patricio E."
+      },
+      {
+        "family": "Damiano",
+        "given": "Mario"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Kendrew",
+        "given": "Sarah"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Leconte",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Lendl",
+        "given": "Monika"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "Miguel",
+        "given": "Yamila"
+      },
+      {
+        "family": "Molaverdikhani",
+        "given": "Karan"
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      },
+      {
+        "family": "Murray",
+        "given": "Catriona Anne"
+      },
+      {
+        "family": "Nehring",
+        "given": "Molly"
+      },
+      {
+        "family": "Nikolov",
+        "given": "Nikolay K."
+      },
+      {
+        "family": "Petit dit de la Roche",
+        "given": "D. J. M."
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Roy",
+        "given": "Pierre-Alexis"
+      },
+      {
+        "family": "Stassun",
+        "given": "Keivan G."
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Waalkes",
+        "given": "William C."
+      },
+      {
+        "family": "Wachiraphan",
+        "given": "Patcharapol"
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Wheatley",
+        "given": "Peter J."
+      },
+      {
+        "family": "Aggarwal",
+        "given": "Keshav"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Banerjee",
+        "given": "Agnibha"
+      },
+      {
+        "family": "Barstow",
+        "given": "Joanna K."
+      },
+      {
+        "family": "Blecic",
+        "given": "Jasmina"
+      },
+      {
+        "family": "Casewell",
+        "given": "S. L."
+      },
+      {
+        "family": "Changeat",
+        "given": "Quentin"
+      },
+      {
+        "family": "Chubb",
+        "given": "K. L."
+      },
+      {
+        "family": "Colón",
+        "given": "Knicole D."
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Daylan",
+        "given": "Tansu"
+      },
+      {
+        "family": "de Val-Borro",
+        "given": "Miguel"
+      },
+      {
+        "family": "Decin",
+        "given": "Leen"
+      },
+      {
+        "family": "Dos Santos",
+        "given": "Leonardo A."
+      },
+      {
+        "family": "Flagg",
+        "given": "Laura"
+      },
+      {
+        "family": "France",
+        "given": "Kevin"
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "García Muñoz",
+        "given": "A."
+      },
+      {
+        "family": "Gizis",
+        "given": "John E."
+      },
+      {
+        "family": "Glidden",
+        "given": "Ana"
+      },
+      {
+        "family": "Grant",
+        "given": "David"
+      },
+      {
+        "family": "Heng",
+        "given": "Kevin"
+      },
+      {
+        "family": "Henning",
+        "given": "Thomas"
+      },
+      {
+        "family": "Hong",
+        "given": "Yu-Cian"
+      },
+      {
+        "family": "Inglis",
+        "given": "Julie"
+      },
+      {
+        "family": "Iro",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Kataria",
+        "given": "Tiffany"
+      },
+      {
+        "family": "Komacek",
+        "given": "Thaddeus D."
+      },
+      {
+        "family": "Krick",
+        "given": "Jessica E."
+      },
+      {
+        "family": "Lee",
+        "given": "Elspeth K. H."
+      },
+      {
+        "family": "Lewis",
+        "given": "Nikole K."
+      },
+      {
+        "family": "Lillo-Box",
+        "given": "Jorge"
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Mancini",
+        "given": "Luigi"
+      },
+      {
+        "family": "Mandell",
+        "given": "Avi M."
+      },
+      {
+        "family": "Mansfield",
+        "given": "Megan"
+      },
+      {
+        "family": "Marley",
+        "given": "Mark S."
+      },
+      {
+        "family": "Mikal-Evans",
+        "given": "Thomas"
+      },
+      {
+        "family": "Morello",
+        "given": "Giuseppe"
+      },
+      {
+        "family": "Nixon",
+        "given": "Matthew C."
+      },
+      {
+        "family": "Ortiz Ceballos",
+        "given": "Kevin"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Powell",
+        "given": "Diana"
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Ramos-Rosado",
+        "given": "Lakeisha"
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Redfield",
+        "given": "Seth"
+      },
+      {
+        "family": "Rogers",
+        "given": "Laura K."
+      },
+      {
+        "family": "Roman",
+        "given": "Michael T."
+      },
+      {
+        "family": "Roudier",
+        "given": "Gael M."
+      },
+      {
+        "family": "Scarsdale",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Shkolnik",
+        "given": "Evgenya L."
+      },
+      {
+        "family": "Southworth",
+        "given": "John"
+      },
+      {
+        "family": "Spake",
+        "given": "Jessica J."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "Maria E."
+      },
+      {
+        "family": "Tan",
+        "given": "Xianyu"
+      },
+      {
+        "family": "Teske",
+        "given": "Johanna K."
+      },
+      {
+        "family": "Tremblin",
+        "given": "Pascal"
+      },
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      },
+      {
+        "family": "Tucker",
+        "given": "Gregory S."
+      },
+      {
+        "family": "Turner",
+        "given": "Jake D."
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Venot",
+        "given": "Olivia"
+      },
+      {
+        "family": "Waldmann",
+        "given": "Ingo P."
+      },
+      {
+        "family": "Wallack",
+        "given": "Nicole L."
+      },
+      {
+        "family": "Zhang",
+        "given": "Xi"
+      },
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      }
+    ],
+    "title": "Identification of carbon dioxide in an exoplanet atmosphere",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          2,
+          23
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-022-05269-w",
+    "DOI": "10.1038/s41586-022-05269-w",
+    "volume": "614",
+    "issue": "7949",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "649-652"
+  },
+  {
+    "id": "work-d9023197f2c2af",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "Maria E."
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Malsky",
+        "given": "Isaac"
+      },
+      {
+        "family": "Roman",
+        "given": "Michael T."
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Xue",
+        "given": "Qiao"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Savel",
+        "given": "Arjun B."
+      },
+      {
+        "family": "Triantafillides",
+        "given": "Anastasia"
+      },
+      {
+        "family": "Nixon",
+        "given": "Matthew C."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Mansfield",
+        "given": "Megan"
+      },
+      {
+        "family": "Kendrew",
+        "given": "Sarah"
+      },
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Stassun",
+        "given": "Keivan G."
+      },
+      {
+        "family": "Henry",
+        "given": "Gregory W."
+      },
+      {
+        "family": "Barman",
+        "given": "Travis"
+      },
+      {
+        "family": "Lupu",
+        "given": "Roxana"
+      },
+      {
+        "family": "Malik",
+        "given": "Matej"
+      },
+      {
+        "family": "Kataria",
+        "given": "Tiffany"
+      },
+      {
+        "family": "Ih",
+        "given": "Jegug"
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "McGill",
+        "given": "Peter"
+      }
+    ],
+    "title": "A reflective, metal-rich atmosphere for GJ 1214b from its JWST phase curve",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-06159-5",
+    "DOI": "10.1038/s41586-023-06159-5",
+    "volume": "620",
+    "issue": "7972",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "67-71"
+  },
+  {
+    "id": "work-b629cb658cbc00",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kesseli",
+        "given": "Aurora Y."
+      },
+      {
+        "family": "Snellen",
+        "given": "I. A. G."
+      }
+    ],
+    "title": "Confirmation of Asymmetric Iron Absorption in WASP-76b with HARPS",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          2,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/abe047",
+    "DOI": "10.3847/2041-8213/abe047",
+    "volume": "908",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L17"
+  },
+  {
+    "id": "work-c95f5263601c55",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Allen",
+        "given": "Lori E."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Agol",
+        "given": "Eric"
+      },
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Showman",
+        "given": "Adam P."
+      },
+      {
+        "family": "Cooper",
+        "given": "Curtis S."
+      },
+      {
+        "family": "Megeath",
+        "given": "S. Thomas"
+      }
+    ],
+    "title": "A map of the day–night contrast of the extrasolar planet HD 189733b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature05782",
+    "DOI": "10.1038/nature05782",
+    "volume": "447",
+    "issue": "7141",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "183-186"
+  },
+  {
+    "id": "work-219130ac0af188",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Homeier",
+        "given": "Derek"
+      }
+    ],
+    "title": "A featureless transmission spectrum for the Neptune-mass exoplanet GJ 436b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          1,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature12887",
+    "DOI": "10.1038/nature12887",
+    "volume": "505",
+    "issue": "7481",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "66-68"
+  },
+  {
+    "id": "work-7b784494cbe0f8",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zachory"
+      },
+      {
+        "family": "Seifahrt",
+        "given": "Andreas"
+      },
+      {
+        "family": "Homeier",
+        "given": "Derek"
+      }
+    ],
+    "title": "Clouds in the atmosphere of the super-Earth exoplanet GJ 1214b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          1,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature12888",
+    "DOI": "10.1038/nature12888",
+    "volume": "505",
+    "issue": "7481",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "69-72"
+  },
+  {
+    "id": "work-1225e2a2e9ccbc",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Showman",
+        "given": "Adam P."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "McCullough",
+        "given": "Peter R."
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Burrows",
+        "given": "Adam"
+      },
+      {
+        "family": "Henry",
+        "given": "Gregory W."
+      },
+      {
+        "family": "Williamson",
+        "given": "Michael"
+      },
+      {
+        "family": "Kataria",
+        "given": "Tiffany"
+      },
+      {
+        "family": "Homeier",
+        "given": "Derek"
+      }
+    ],
+    "title": "A PRECISE WATER ABUNDANCE MEASUREMENT FOR THE HOT JUPITER WASP-43b",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          9,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1088/2041-8205/793/2/l27",
+    "DOI": "10.1088/2041-8205/793/2/l27",
+    "volume": "793",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L27"
+  },
+  {
+    "id": "work-905a0fb549a968",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel D. B."
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Schaefer",
+        "given": "Laura"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Dittmann",
+        "given": "Jason"
+      },
+      {
+        "family": "Vanderburg",
+        "given": "Andrew"
+      },
+      {
+        "family": "Berardo",
+        "given": "David"
+      },
+      {
+        "family": "Guo",
+        "given": "Xueying"
+      },
+      {
+        "family": "Stassun",
+        "given": "Keivan"
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian"
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Latham",
+        "given": "David W."
+      },
+      {
+        "family": "Loeb",
+        "given": "Abraham"
+      },
+      {
+        "family": "Ricker",
+        "given": "George"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Vanderspek",
+        "given": "Roland"
+      }
+    ],
+    "title": "Absence of a thick atmosphere on the terrestrial exoplanet LHS 3844b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-019-1497-4",
+    "DOI": "10.1038/s41586-019-1497-4",
+    "volume": "573",
+    "issue": "7772",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "87-90"
+  },
+  {
+    "id": "work-0bb1bcbfe39b94",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Laughlin",
+        "given": "Gregory"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Langton",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Kasen",
+        "given": "Daniel"
+      },
+      {
+        "family": "Vogt",
+        "given": "Steve"
+      },
+      {
+        "family": "Butler",
+        "given": "Paul"
+      },
+      {
+        "family": "Rivera",
+        "given": "Eugenio"
+      },
+      {
+        "family": "Meschiari",
+        "given": "Stefano"
+      }
+    ],
+    "title": "Rapid heating of the atmosphere of an extrasolar planet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature07649",
+    "DOI": "10.1038/nature07649",
+    "volume": "457",
+    "issue": "7229",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "562-564"
+  },
+  {
+    "id": "work-825ef420979d73",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Libby-Roberts",
+        "given": "Jessica E."
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zachory K."
+      },
+      {
+        "family": "Diamond-Lowe",
+        "given": "Hannah"
+      },
+      {
+        "family": "Gully-Santiago",
+        "given": "Michael A."
+      },
+      {
+        "family": "Irwin",
+        "given": "Jonathan M."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Dittmann",
+        "given": "Jason A."
+      },
+      {
+        "family": "Hofmann",
+        "given": "Ryan"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline V."
+      },
+      {
+        "family": "Newton",
+        "given": "Elisabeth R."
+      }
+    ],
+    "title": "The Featureless HST/WFC3 Transmission Spectrum of the Rocky Exoplanet GJ 1132b: No Evidence for a Cloud-free Primordial Atmosphere and Constraints on Starspot Contamination",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          8,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/ac75de",
+    "DOI": "10.3847/1538-3881/ac75de",
+    "volume": "164",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "59"
+  },
+  {
+    "id": "work-75cbb12d384b98",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lim",
+        "given": "Olivia"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Doyon",
+        "given": "René"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Piaulet",
+        "given": "Caroline"
+      },
+      {
+        "family": "Artigau",
+        "given": "Étienne"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "L’Heureux",
+        "given": "Alexandrine"
+      },
+      {
+        "family": "Albert",
+        "given": "Loïc"
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "de Wit",
+        "given": "Julien"
+      },
+      {
+        "family": "Salhi",
+        "given": "Salma"
+      },
+      {
+        "family": "Roy",
+        "given": "Pierre-Alexis"
+      },
+      {
+        "family": "Flagg",
+        "given": "Laura"
+      },
+      {
+        "family": "Fournier-Tondreau",
+        "given": "Marylou"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Cook",
+        "given": "Neil J."
+      },
+      {
+        "family": "Lafrenière",
+        "given": "David"
+      },
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Kaltenegger",
+        "given": "Lisa"
+      },
+      {
+        "family": "Rowe",
+        "given": "Jason F."
+      },
+      {
+        "family": "Espinoza",
+        "given": "Néstor"
+      },
+      {
+        "family": "Dang",
+        "given": "Lisa"
+      },
+      {
+        "family": "Darveau-Bernier",
+        "given": "Antoine"
+      }
+    ],
+    "title": "Atmospheric Reconnaissance of TRAPPIST-1 b with JWST/NIRISS: Evidence for Strong Stellar Contamination in the Transmission Spectra",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/acf7c4",
+    "DOI": "10.3847/2041-8213/acf7c4",
+    "volume": "955",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L22"
+  },
+  {
+    "id": "work-2ad495d6ca2b33",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lim",
+        "given": "Olivia"
+      },
+      {
+        "family": "Doyon",
+        "given": "René"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Artigau",
+        "given": "Étienne"
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Plotnykov",
+        "given": "Mykhaylo"
+      },
+      {
+        "family": "L’Heureux",
+        "given": "Alexandrine"
+      },
+      {
+        "family": "Piaulet-Ghorayeb",
+        "given": "Caroline"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Lafrenière",
+        "given": "David"
+      },
+      {
+        "family": "Fauchez",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Turbet",
+        "given": "Martin"
+      },
+      {
+        "family": "Valencia",
+        "given": "Diana"
+      },
+      {
+        "family": "Albert",
+        "given": "Loïc"
+      },
+      {
+        "family": "Flagg",
+        "given": "Laura"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Cook",
+        "given": "Neil J."
+      },
+      {
+        "family": "Roy",
+        "given": "Pierre-Alexis"
+      },
+      {
+        "family": "Kaltenegger",
+        "given": "Lisa"
+      },
+      {
+        "family": "Cadieux",
+        "given": "Charles"
+      },
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Gillon",
+        "given": "Michaël"
+      },
+      {
+        "family": "Allart",
+        "given": "Romain"
+      },
+      {
+        "family": "Dang",
+        "given": "Lisa"
+      },
+      {
+        "family": "Johnstone",
+        "given": "Doug"
+      },
+      {
+        "family": "Pelletier",
+        "given": "Stefan"
+      },
+      {
+        "family": "Splinter",
+        "given": "Jared"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      }
+    ],
+    "title": "Atmospheric Reconnaissance of TRAPPIST-1 f with JWST NIRISS SOSS: No Evidence for the Transit Light Source Effect",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/ae990a",
+    "DOI": "10.3847/1538-3881/ae990a",
+    "volume": "172",
+    "issue": "4",
+    "publisher": "American Astronomical Society",
+    "page": "200"
+  },
+  {
+    "id": "work-a20d295a0f60c2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Luque",
+        "given": "R."
+      },
+      {
+        "family": "Piaulet-Ghorayeb",
+        "given": "C."
+      },
+      {
+        "family": "Radica",
+        "given": "M."
+      },
+      {
+        "family": "Xue",
+        "given": "Q."
+      },
+      {
+        "family": "Zhang",
+        "given": "M."
+      },
+      {
+        "family": "Bean",
+        "given": "J. L."
+      },
+      {
+        "family": "Samra",
+        "given": "D."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "M. E."
+      }
+    ],
+    "title": "Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202555580",
+    "DOI": "10.1051/0004-6361/202555580",
+    "volume": "700",
+    "publisher": "EDP Sciences",
+    "page": "A284"
+  },
+  {
+    "id": "work-6a232c175b8ff6",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "Ceballos",
+        "given": "Kevin N. Ortiz"
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Peacock",
+        "given": "Sarah"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Mayorga",
+        "given": "L. C."
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Redai",
+        "given": "Jéa I. Adams"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "Gonzalez-Quiles",
+        "given": "Junellie"
+      },
+      {
+        "family": "Kruse",
+        "given": "Ethan"
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      }
+    ],
+    "title": "A JWST transmission spectrum of the nearby Earth-sized exoplanet LHS 475 b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          31
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-023-02064-z",
+    "DOI": "10.1038/s41550-023-02064-z",
+    "volume": "7",
+    "issue": "11",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1317-1328"
+  },
+  {
+    "id": "work-205670aa021efa",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Subhajit"
+      },
+      {
+        "family": "Constantinou",
+        "given": "Savvas"
+      },
+      {
+        "family": "Holmberg",
+        "given": "Måns"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      }
+    ],
+    "title": "Carbon-bearing Molecules in a Possible Hycean\n\t\t\t\t\tAtmosphere",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/acf577",
+    "DOI": "10.3847/2041-8213/acf577",
+    "volume": "956",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L13"
+  },
+  {
+    "id": "work-3d92e89384aee4",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Constantinou",
+        "given": "Savvas"
+      },
+      {
+        "family": "Holmberg",
+        "given": "Måns"
+      },
+      {
+        "family": "Sarkar",
+        "given": "Subhajit"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      }
+    ],
+    "title": "New Constraints on DMS and DMDS in the Atmosphere of K2-18 b from JWST MIRI",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/adc1c8",
+    "DOI": "10.3847/2041-8213/adc1c8",
+    "volume": "983",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L40"
+  },
+  {
+    "id": "work-3624f9cc6614f4",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Malsky",
+        "given": "Isaac"
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin"
+      },
+      {
+        "family": "Savel",
+        "given": "Arjun B."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "Maria E."
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Roman",
+        "given": "Michael T."
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Kataria",
+        "given": "Tiffany"
+      }
+    ],
+    "title": "Clouds and Hazes in GJ 1214 b’s Metal-rich Atmosphere",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/adb7e8",
+    "DOI": "10.3847/1538-3881/adb7e8",
+    "volume": "169",
+    "issue": "4",
+    "publisher": "American Astronomical Society",
+    "page": "221"
+  },
+  {
+    "id": "work-b95f5f90643f5e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Peacock",
+        "given": "Sarah"
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Highland",
+        "given": "Alicia N."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Mayorga",
+        "given": "L. C."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "Gonzalez-Quiles",
+        "given": "Junellie"
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      }
+    ],
+    "title": "Double Trouble: Two Transits of the Super-Earth GJ 1132 b Observed with JWST NIRSpec G395H",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ad054f",
+    "DOI": "10.3847/2041-8213/ad054f",
+    "volume": "959",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L9"
+  },
+  {
+    "id": "work-e8d8f26da09374",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Miles",
+        "given": "Brittany E."
+      },
+      {
+        "family": "Biller",
+        "given": "Beth A."
+      },
+      {
+        "family": "Patapis",
+        "given": "Polychronis"
+      },
+      {
+        "family": "Worthen",
+        "given": "Kadin"
+      },
+      {
+        "family": "Rickman",
+        "given": "Emily"
+      },
+      {
+        "family": "Hoch",
+        "given": "Kielan K. W."
+      },
+      {
+        "family": "Skemer",
+        "given": "Andrew"
+      },
+      {
+        "family": "Perrin",
+        "given": "Marshall D."
+      },
+      {
+        "family": "Whiteford",
+        "given": "Niall"
+      },
+      {
+        "family": "Chen",
+        "given": "Christine H."
+      },
+      {
+        "family": "Sargent",
+        "given": "B."
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline V."
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Bonnefoy",
+        "given": "Mickael"
+      },
+      {
+        "family": "Petrus",
+        "given": "Simon"
+      },
+      {
+        "family": "Carter",
+        "given": "Aarynn L."
+      },
+      {
+        "family": "Choquet",
+        "given": "Elodie"
+      },
+      {
+        "family": "Hinkley",
+        "given": "Sasha"
+      },
+      {
+        "family": "Ward-Duong",
+        "given": "Kimberly"
+      },
+      {
+        "family": "Leisenring",
+        "given": "Jarron M."
+      },
+      {
+        "family": "Millar-Blanchaer",
+        "given": "Maxwell A."
+      },
+      {
+        "family": "Pueyo",
+        "given": "Laurent"
+      },
+      {
+        "family": "Ray",
+        "given": "Shrishmoy"
+      },
+      {
+        "family": "Sallum",
+        "given": "Steph"
+      },
+      {
+        "family": "Stapelfeldt",
+        "given": "Karl R."
+      },
+      {
+        "family": "Stone",
+        "given": "Jordan M."
+      },
+      {
+        "family": "Wang",
+        "given": "Jason J."
+      },
+      {
+        "family": "Absil",
+        "given": "Olivier"
+      },
+      {
+        "family": "Balmer",
+        "given": "William O."
+      },
+      {
+        "family": "Boccaletti",
+        "given": "Anthony"
+      },
+      {
+        "family": "Bonavita",
+        "given": "Mariangela"
+      },
+      {
+        "family": "Booth",
+        "given": "Mark"
+      },
+      {
+        "family": "Bowler",
+        "given": "Brendan P."
+      },
+      {
+        "family": "Chauvin",
+        "given": "Gael"
+      },
+      {
+        "family": "Christiaens",
+        "given": "Valentin"
+      },
+      {
+        "family": "Currie",
+        "given": "Thayne"
+      },
+      {
+        "family": "Danielski",
+        "given": "Camilla"
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Girard",
+        "given": "Julien H."
+      },
+      {
+        "family": "Grady",
+        "given": "Carol A."
+      },
+      {
+        "family": "Greenbaum",
+        "given": "Alexandra Z."
+      },
+      {
+        "family": "Henning",
+        "given": "Thomas"
+      },
+      {
+        "family": "Hines",
+        "given": "Dean C."
+      },
+      {
+        "family": "Janson",
+        "given": "Markus"
+      },
+      {
+        "family": "Kalas",
+        "given": "Paul"
+      },
+      {
+        "family": "Kammerer",
+        "given": "Jens"
+      },
+      {
+        "family": "Kennedy",
+        "given": "Grant M."
+      },
+      {
+        "family": "Kenworthy",
+        "given": "Matthew A."
+      },
+      {
+        "family": "Kervella",
+        "given": "Pierre"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Lew",
+        "given": "Ben W. P."
+      },
+      {
+        "family": "Liu",
+        "given": "Michael C."
+      },
+      {
+        "family": "Macintosh",
+        "given": "Bruce"
+      },
+      {
+        "family": "Marino",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Marley",
+        "given": "Mark S."
+      },
+      {
+        "family": "Marois",
+        "given": "Christian"
+      },
+      {
+        "family": "Matthews",
+        "given": "Elisabeth C."
+      },
+      {
+        "family": "Matthews",
+        "given": "Brenda C."
+      },
+      {
+        "family": "Mawet",
+        "given": "Dimitri"
+      },
+      {
+        "family": "McElwain",
+        "given": "Michael W."
+      },
+      {
+        "family": "Metchev",
+        "given": "Stanimir"
+      },
+      {
+        "family": "Meyer",
+        "given": "Michael R."
+      },
+      {
+        "family": "Molliere",
+        "given": "Paul"
+      },
+      {
+        "family": "Pantin",
+        "given": "Eric"
+      },
+      {
+        "family": "Quirrenbach",
+        "given": "Andreas"
+      },
+      {
+        "family": "Rebollido",
+        "given": "Isabel"
+      },
+      {
+        "family": "Ren",
+        "given": "Bin B."
+      },
+      {
+        "family": "Schneider",
+        "given": "Glenn"
+      },
+      {
+        "family": "Vasist",
+        "given": "Malavika"
+      },
+      {
+        "family": "Wyatt",
+        "given": "Mark C."
+      },
+      {
+        "family": "Zhou",
+        "given": "Yifan"
+      },
+      {
+        "family": "Briesemeister",
+        "given": "Zackery W."
+      },
+      {
+        "family": "Bryan",
+        "given": "Marta L."
+      },
+      {
+        "family": "Calissendorff",
+        "given": "Per"
+      },
+      {
+        "family": "Cantalloube",
+        "given": "Faustine"
+      },
+      {
+        "family": "Cugno",
+        "given": "Gabriele"
+      },
+      {
+        "family": "De Furio",
+        "given": "Matthew"
+      },
+      {
+        "family": "Dupuy",
+        "given": "Trent J."
+      },
+      {
+        "family": "Factor",
+        "given": "Samuel M."
+      },
+      {
+        "family": "Faherty",
+        "given": "Jacqueline K."
+      },
+      {
+        "family": "Fitzgerald",
+        "given": "Michael P."
+      },
+      {
+        "family": "Franson",
+        "given": "Kyle"
+      },
+      {
+        "family": "Gonzales",
+        "given": "Eileen C."
+      },
+      {
+        "family": "Hood",
+        "given": "Callie E."
+      },
+      {
+        "family": "Howe",
+        "given": "Alex R."
+      },
+      {
+        "family": "Kraus",
+        "given": "Adam L."
+      },
+      {
+        "family": "Kuzuhara",
+        "given": "Masayuki"
+      },
+      {
+        "family": "Lagrange",
+        "given": "Anne-Marie"
+      },
+      {
+        "family": "Lawson",
+        "given": "Kellen"
+      },
+      {
+        "family": "Lazzoni",
+        "given": "Cecilia"
+      },
+      {
+        "family": "Liu",
+        "given": "Pengyu"
+      },
+      {
+        "family": "Llop-Sayson",
+        "given": "Jorge"
+      },
+      {
+        "family": "Lloyd",
+        "given": "James P."
+      },
+      {
+        "family": "Martinez",
+        "given": "Raquel A."
+      },
+      {
+        "family": "Mazoyer",
+        "given": "Johan"
+      },
+      {
+        "family": "Quanz",
+        "given": "Sascha P."
+      },
+      {
+        "family": "Redai",
+        "given": "Jea Adams"
+      },
+      {
+        "family": "Samland",
+        "given": "Matthias"
+      },
+      {
+        "family": "Schlieder",
+        "given": "Joshua E."
+      },
+      {
+        "family": "Tamura",
+        "given": "Motohide"
+      },
+      {
+        "family": "Tan",
+        "given": "Xianyu"
+      },
+      {
+        "family": "Uyama",
+        "given": "Taichi"
+      },
+      {
+        "family": "Vigan",
+        "given": "Arthur"
+      },
+      {
+        "family": "Vos",
+        "given": "Johanna M."
+      },
+      {
+        "family": "Wagner",
+        "given": "Kevin"
+      },
+      {
+        "family": "Wolff",
+        "given": "Schuyler G."
+      },
+      {
+        "family": "Ygouf",
+        "given": "Marie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xi"
+      },
+      {
+        "family": "Zhang",
+        "given": "Keming"
+      },
+      {
+        "family": "Zhang",
+        "given": "Zhoujian"
+      }
+    ],
+    "title": "The JWST Early-release Science Program for Direct Observations of Exoplanetary Systems II: A 1 to 20 μm Spectrum of the Planetary-mass Companion VHS 1256–1257 b",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/acb04a",
+    "DOI": "10.3847/2041-8213/acb04a",
+    "volume": "946",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L6"
+  },
+  {
+    "id": "work-621743d349c6fc",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Peacock",
+        "given": "Sarah"
+      },
+      {
+        "family": "Mayorga",
+        "given": "L. C."
+      },
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "Adams Redai",
+        "given": "Jéa I."
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Fu",
+        "given": "Guangwei"
+      },
+      {
+        "family": "Gonzalez-Quiles",
+        "given": "Junellie"
+      },
+      {
+        "family": "Highland",
+        "given": "Alicia N."
+      },
+      {
+        "family": "Kruse",
+        "given": "Ethan"
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Ortiz Ceballos",
+        "given": "Kevin N."
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      }
+    ],
+    "title": "High Tide or Riptide on the Cosmic Shoreline? A Water-rich Atmosphere or Stellar Contamination for the Warm Super-Earth GJ 486b from JWST Observations",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/accb9c",
+    "DOI": "10.3847/2041-8213/accb9c",
+    "volume": "948",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L11"
+  },
+  {
+    "id": "work-45ff30287136d1",
+    "type": "dataset",
+    "author": [
+      {
+        "literal": "NASA Exoplanet Archive"
+      }
+    ],
+    "title": "Atmospheric Spectroscopy Table",
+    "publisher": "IPAC",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "note": "Archive table snapshot retrieved 2026-12-28 19:07:09 UTC",
+    "DOI": "10.26133/nea36",
+    "URL": "https://doi.org/10.26133/nea36"
+  },
+  {
+    "id": "work-495065fcc84bd8",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Peacock",
+        "given": "Sarah"
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Perez",
+        "given": "Junellie"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Valenti",
+        "given": "Jeff A."
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      }
+    ],
+    "title": "Atmospheric Characterization of TRAPPIST-1 h and Its Active Host Star with JWST/NIRSpec-PRISM",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/aeb943",
+    "DOI": "10.3847/1538-3881/aeb943",
+    "volume": "172",
+    "issue": "6",
+    "publisher": "American Astronomical Society",
+    "page": "347"
+  },
+  {
+    "id": "work-9f0881d15e1b4a",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Petit dit de la Roche",
+        "given": "D. J. M."
+      },
+      {
+        "family": "Hoeijmakers",
+        "given": "H. J."
+      },
+      {
+        "family": "Snellen",
+        "given": "I. A. G."
+      }
+    ],
+    "title": "Molecule mapping of HR8799b using OSIRIS on Keck",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          8
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/201833384",
+    "DOI": "10.1051/0004-6361/201833384",
+    "volume": "616",
+    "publisher": "EDP Sciences",
+    "page": "A146"
+  },
+  {
+    "id": "work-380861cd0b7fd3",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Piaulet-Ghorayeb",
+        "given": "Caroline"
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Turbet",
+        "given": "Martin"
+      },
+      {
+        "family": "Moore",
+        "given": "Keavin"
+      },
+      {
+        "family": "Roy",
+        "given": "Pierre-Alexis"
+      },
+      {
+        "family": "Lim",
+        "given": "Olivia"
+      },
+      {
+        "family": "Doyon",
+        "given": "René"
+      },
+      {
+        "family": "Fauchez",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Albert",
+        "given": "Loïc"
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Coulombe",
+        "given": "Louis-Philippe"
+      },
+      {
+        "family": "Lafrenière",
+        "given": "David"
+      },
+      {
+        "family": "Cowan",
+        "given": "Nicolas B."
+      },
+      {
+        "family": "Belzile",
+        "given": "Danika"
+      },
+      {
+        "family": "Musfirat",
+        "given": "Kamrul"
+      },
+      {
+        "family": "Kaur",
+        "given": "Mehramat"
+      },
+      {
+        "family": "L’Heureux",
+        "given": "Alexandrine"
+      },
+      {
+        "family": "Johnstone",
+        "given": "Doug"
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Allart",
+        "given": "Romain"
+      },
+      {
+        "family": "Dang",
+        "given": "Lisa"
+      },
+      {
+        "family": "Kaltenegger",
+        "given": "Lisa"
+      },
+      {
+        "family": "Pelletier",
+        "given": "Stefan"
+      },
+      {
+        "family": "Rowe",
+        "given": "Jason F."
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Turner",
+        "given": "Jake D."
+      }
+    ],
+    "title": "Strict Limits on Potential Secondary Atmospheres on the Temperate Rocky Exo-Earth TRAPPIST-1 d",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          20
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-4357/adf207",
+    "DOI": "10.3847/1538-4357/adf207",
+    "volume": "989",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "181"
+  },
+  {
+    "id": "work-750d97d21d34d4",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Pica-Ciamarra",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Cooke",
+        "given": "Gregory J."
+      },
+      {
+        "family": "Constantinou",
+        "given": "Savvas"
+      },
+      {
+        "family": "Binet",
+        "given": "Martin"
+      }
+    ],
+    "title": "A Systematic Search for Trace Molecules in the Atmosphere of Exoplanet K2-18 b",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ae5dcc",
+    "DOI": "10.3847/2041-8213/ae5dcc",
+    "volume": "1002",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "L34"
+  },
+  {
+    "id": "work-280b6d10c6cde9",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Pont",
+        "given": "F."
+      },
+      {
+        "family": "Knutson",
+        "given": "H."
+      },
+      {
+        "family": "Gilliland",
+        "given": "R. L."
+      },
+      {
+        "family": "Moutou",
+        "given": "C."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "D."
+      }
+    ],
+    "title": "Detection of atmospheric haze on an extrasolar planet: the 0.55-1.05 μm transmission spectrum of HD 189733b with the Hubble Space Telescope",
+    "container-title": "Monthly Notices of the Royal Astronomical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          2,
+          16
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/j.1365-2966.2008.12852.x",
+    "DOI": "10.1111/j.1365-2966.2008.12852.x",
+    "volume": "385",
+    "issue": "1",
+    "publisher": "Oxford University Press (OUP)",
+    "page": "109-118"
+  },
+  {
+    "id": "work-54b4cd428884b6",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Powell",
+        "given": "Diana"
+      },
+      {
+        "family": "Feinstein",
+        "given": "Adina D."
+      },
+      {
+        "family": "Lee",
+        "given": "Elspeth K. H."
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor"
+      },
+      {
+        "family": "Barstow",
+        "given": "Joanna K."
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Blecic",
+        "given": "Jasmina"
+      },
+      {
+        "family": "Chubb",
+        "given": "Katy L."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Jordan",
+        "given": "Sean"
+      },
+      {
+        "family": "Kitzmann",
+        "given": "Daniel"
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Morello",
+        "given": "Giuseppe"
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne I."
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Yang",
+        "given": "Jeehyun"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xi"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Bello-Arufe",
+        "given": "Aaron"
+      },
+      {
+        "family": "Brande",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Casewell",
+        "given": "S. L."
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Cubillos",
+        "given": "Patricio E."
+      },
+      {
+        "family": "Demory",
+        "given": "Brice-Olivier"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Flagg",
+        "given": "Laura"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Inglis",
+        "given": "Julie"
+      },
+      {
+        "family": "Jones",
+        "given": "Kathryn D."
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Meier Valdés",
+        "given": "Erik A."
+      },
+      {
+        "family": "Miguel",
+        "given": "Yamila"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A. A."
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Redfield",
+        "given": "Seth"
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Aggarwal",
+        "given": "Keshav"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natalie M."
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zach K."
+      },
+      {
+        "family": "Brady",
+        "given": "Ryan P."
+      },
+      {
+        "family": "Caceres",
+        "given": "Claudio"
+      },
+      {
+        "family": "Carter",
+        "given": "Aarynn L."
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      },
+      {
+        "family": "Iro",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Mancini",
+        "given": "Luigi"
+      },
+      {
+        "family": "Molaverdikhani",
+        "given": "Karan"
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Nixon",
+        "given": "Matthew C."
+      },
+      {
+        "family": "Oza",
+        "given": "Apurva V."
+      },
+      {
+        "family": "Palle",
+        "given": "Enric"
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Steinrueck",
+        "given": "Maria E."
+      },
+      {
+        "family": "Venot",
+        "given": "Olivia"
+      },
+      {
+        "family": "Wheatley",
+        "given": "Peter J."
+      },
+      {
+        "family": "Yurchenko",
+        "given": "Sergei N."
+      }
+    ],
+    "title": "Sulfur dioxide in the mid-infrared transmission spectrum of WASP-39b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          29
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-024-07040-9",
+    "DOI": "10.1038/s41586-024-07040-9",
+    "volume": "626",
+    "issue": "8001",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "979-983"
+  },
+  {
+    "id": "work-507c07fe2946dc",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Prinoth",
+        "given": "Bibiana"
+      },
+      {
+        "family": "Hoeijmakers",
+        "given": "H. Jens"
+      },
+      {
+        "family": "Kitzmann",
+        "given": "Daniel"
+      },
+      {
+        "family": "Sandvik",
+        "given": "Elin"
+      },
+      {
+        "family": "Seidel",
+        "given": "Julia V."
+      },
+      {
+        "family": "Lendl",
+        "given": "Monika"
+      },
+      {
+        "family": "Borsato",
+        "given": "Nicholas W."
+      },
+      {
+        "family": "Thorsbro",
+        "given": "Brian"
+      },
+      {
+        "family": "Anderson",
+        "given": "David R."
+      },
+      {
+        "family": "Barrado",
+        "given": "David"
+      },
+      {
+        "family": "Kravchenko",
+        "given": "Kateryna"
+      },
+      {
+        "family": "Allart",
+        "given": "Romain"
+      },
+      {
+        "family": "Bourrier",
+        "given": "Vincent"
+      },
+      {
+        "family": "Cegla",
+        "given": "Heather M."
+      },
+      {
+        "family": "Ehrenreich",
+        "given": "David"
+      },
+      {
+        "family": "Fisher",
+        "given": "Chloe"
+      },
+      {
+        "family": "Lovis",
+        "given": "Christophe"
+      },
+      {
+        "family": "Guzmán-Mesa",
+        "given": "Andrea"
+      },
+      {
+        "family": "Grimm",
+        "given": "Simon"
+      },
+      {
+        "family": "Hooton",
+        "given": "Matthew"
+      },
+      {
+        "family": "Morris",
+        "given": "Brett M."
+      },
+      {
+        "family": "Oreshenko",
+        "given": "Maria"
+      },
+      {
+        "family": "Pino",
+        "given": "Lorenzo"
+      },
+      {
+        "family": "Heng",
+        "given": "Kevin"
+      }
+    ],
+    "title": "Titanium oxide and chemical inhomogeneity in the atmosphere of the exoplanet WASP-189 b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          27
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-021-01581-z",
+    "DOI": "10.1038/s41550-021-01581-z",
+    "volume": "6",
+    "issue": "4",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "449-457"
+  },
+  {
+    "id": "work-e6c4c7f91152d4",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Apai",
+        "given": "Dániel"
+      },
+      {
+        "family": "Giampapa",
+        "given": "Mark S."
+      }
+    ],
+    "title": "The Transit Light Source Effect: False Spectral Features and Incorrect Densities for M-dwarf Transiting Planets",
+    "container-title": "The Astrophysical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          2,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-4357/aaa08c",
+    "DOI": "10.3847/1538-4357/aaa08c",
+    "volume": "853",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "122"
+  },
+  {
+    "id": "work-351babd0890d51",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Rethlefsen",
+        "given": "Melissa L."
+      },
+      {
+        "family": "Kirtley",
+        "given": "Shona"
+      },
+      {
+        "family": "Waffenschmidt",
+        "given": "Siw"
+      },
+      {
+        "family": "Ayala",
+        "given": "Ana Patricia"
+      },
+      {
+        "family": "Moher",
+        "given": "David"
+      },
+      {
+        "family": "Page",
+        "given": "Matthew J."
+      },
+      {
+        "family": "Koffel",
+        "given": "Jonathan B."
+      },
+      {
+        "literal": "PRISMA-S Group"
+      },
+      {
+        "family": "Blunt",
+        "given": "Heather"
+      },
+      {
+        "family": "Brigham",
+        "given": "Tara"
+      },
+      {
+        "family": "Chang",
+        "given": "Steven"
+      },
+      {
+        "family": "Clark",
+        "given": "Justin"
+      },
+      {
+        "family": "Conway",
+        "given": "Aislinn"
+      },
+      {
+        "family": "Couban",
+        "given": "Rachel"
+      },
+      {
+        "family": "de Kock",
+        "given": "Shelley"
+      },
+      {
+        "family": "Farrah",
+        "given": "Kelly"
+      },
+      {
+        "family": "Fehrmann",
+        "given": "Paul"
+      },
+      {
+        "family": "Foster",
+        "given": "Margaret"
+      },
+      {
+        "family": "Fowler",
+        "given": "Susan A."
+      },
+      {
+        "family": "Glanville",
+        "given": "Julie"
+      },
+      {
+        "family": "Harris",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Hoffecker",
+        "given": "Lilian"
+      },
+      {
+        "family": "Isojarvi",
+        "given": "Jaana"
+      },
+      {
+        "family": "Kaunelis",
+        "given": "David"
+      },
+      {
+        "family": "Ket",
+        "given": "Hans"
+      },
+      {
+        "family": "Levay",
+        "given": "Paul"
+      },
+      {
+        "family": "Lyon",
+        "given": "Jennifer"
+      },
+      {
+        "family": "McGowan",
+        "given": "Jessie"
+      },
+      {
+        "family": "Murad",
+        "given": "M. Hassan"
+      },
+      {
+        "family": "Nicholson",
+        "given": "Joey"
+      },
+      {
+        "family": "Pannabecker",
+        "given": "Virginia"
+      },
+      {
+        "family": "Paynter",
+        "given": "Robin"
+      },
+      {
+        "family": "Pinotti",
+        "given": "Rachel"
+      },
+      {
+        "family": "Ross-White",
+        "given": "Amanda"
+      },
+      {
+        "family": "Sampson",
+        "given": "Margaret"
+      },
+      {
+        "family": "Shields",
+        "given": "Tracy"
+      },
+      {
+        "family": "Stevens",
+        "given": "Adrienne"
+      },
+      {
+        "family": "Sutton",
+        "given": "Anthea"
+      },
+      {
+        "family": "Weinfurter",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Wright",
+        "given": "Kath"
+      },
+      {
+        "family": "Young",
+        "given": "Sarah"
+      }
+    ],
+    "title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+    "container-title": "Systematic Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          26
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1186/s13643-020-01542-z",
+    "DOI": "10.1186/s13643-020-01542-z",
+    "volume": "10",
+    "issue": "1",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "39"
+  },
+  {
+    "id": "work-d74328de8255cf",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Richardson",
+        "given": "L. Jeremy"
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Horning",
+        "given": "Karen"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      }
+    ],
+    "title": "A spectrum of an extrasolar planet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature05636",
+    "DOI": "10.1038/nature05636",
+    "volume": "445",
+    "issue": "7130",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "892-895"
+  },
+  {
+    "id": "work-3ab51b70b53ce6",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Rockcliffe",
+        "given": "Keighley E."
+      },
+      {
+        "family": "Newton",
+        "given": "Elisabeth R."
+      },
+      {
+        "family": "Youngblood",
+        "given": "Allison"
+      },
+      {
+        "family": "Duvvuri",
+        "given": "Girish M."
+      },
+      {
+        "family": "Plavchan",
+        "given": "Peter"
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Mann",
+        "given": "Andrew W."
+      },
+      {
+        "family": "Lowrance",
+        "given": "Patrick J."
+      }
+    ],
+    "title": "The Variable Detection of Atmospheric Escape around the Young, Hot Neptune AU Mic b",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/ace536",
+    "DOI": "10.3847/1538-3881/ace536",
+    "volume": "166",
+    "issue": "2",
+    "publisher": "American Astronomical Society",
+    "page": "77"
+  },
+  {
+    "id": "work-39289d3ba75f9e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Ruffio",
+        "given": "Jean-Baptiste"
+      },
+      {
+        "family": "Xuan",
+        "given": "Jerry W."
+      },
+      {
+        "family": "Chachan",
+        "given": "Yayaati"
+      },
+      {
+        "family": "Kesseli",
+        "given": "Aurora"
+      },
+      {
+        "family": "Lee",
+        "given": "Eve J."
+      },
+      {
+        "family": "Beichman",
+        "given": "Charles"
+      },
+      {
+        "family": "Hodapp",
+        "given": "Klaus"
+      },
+      {
+        "family": "Balmer",
+        "given": "William O."
+      },
+      {
+        "family": "Konopacky",
+        "given": "Quinn"
+      },
+      {
+        "family": "Perrin",
+        "given": "Marshall D."
+      },
+      {
+        "family": "Mawet",
+        "given": "Dimitri"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather A."
+      },
+      {
+        "family": "Bryden",
+        "given": "Geoffrey"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Johnstone",
+        "given": "Doug"
+      },
+      {
+        "family": "Leisenring",
+        "given": "Jarron"
+      },
+      {
+        "family": "Meyer",
+        "given": "Michael"
+      },
+      {
+        "family": "Ygouf",
+        "given": "Marie"
+      }
+    ],
+    "title": "Jupiter-like uniform metal enrichment in a system of multiple giant exoplanets",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-026-02783-z",
+    "DOI": "10.1038/s41550-026-02783-z",
+    "volume": "10",
+    "issue": "4",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "511-521"
+  },
+  {
+    "id": "work-69d09f0a28bcc2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Schmidt",
+        "given": "Stephen P."
+      },
+      {
+        "family": "MacDonald",
+        "given": "Ryan J."
+      },
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      },
+      {
+        "family": "Radica",
+        "given": "Michael"
+      },
+      {
+        "family": "Wang",
+        "given": "Le-Chris"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Fisher",
+        "given": "Chloe"
+      },
+      {
+        "family": "Thorngren",
+        "given": "Daniel P."
+      },
+      {
+        "family": "Wogan",
+        "given": "Nicholas"
+      },
+      {
+        "family": "May",
+        "given": "Erin M."
+      },
+      {
+        "family": "Ferrari",
+        "given": "Piero"
+      },
+      {
+        "family": "Bennett",
+        "given": "Katherine A."
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      }
+    ],
+    "title": "A Comprehensive Reanalysis of K2-18 b’s JWST NIRISS+NIRSpec Transmission Spectrum",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/ae019a",
+    "DOI": "10.3847/1538-3881/ae019a",
+    "volume": "170",
+    "issue": "6",
+    "publisher": "American Astronomical Society",
+    "page": "298"
+  },
+  {
+    "id": "work-bf10a176aca258",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Sedaghati",
+        "given": "E."
+      },
+      {
+        "family": "Boffin",
+        "given": "H. M. J."
+      },
+      {
+        "family": "Jeřabková",
+        "given": "T."
+      },
+      {
+        "family": "García Muñoz",
+        "given": "A."
+      },
+      {
+        "family": "Grenfell",
+        "given": "J. L."
+      },
+      {
+        "family": "Smette",
+        "given": "A."
+      },
+      {
+        "family": "Ivanov",
+        "given": "V. D."
+      },
+      {
+        "family": "Csizmadia",
+        "given": "Sz."
+      },
+      {
+        "family": "Cabrera",
+        "given": "J."
+      },
+      {
+        "family": "Kabath",
+        "given": "P."
+      },
+      {
+        "family": "Rocchetto",
+        "given": "M."
+      },
+      {
+        "family": "Rauer",
+        "given": "H."
+      }
+    ],
+    "title": "Potassium detection in the clear atmosphere of a hot-Jupiter",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/201629090",
+    "DOI": "10.1051/0004-6361/201629090",
+    "volume": "596",
+    "publisher": "EDP Sciences",
+    "page": "A47"
+  },
+  {
+    "id": "work-023b3208429f4a",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Snellen",
+        "given": "Ignas A. G."
+      },
+      {
+        "family": "de Kok",
+        "given": "Remco J."
+      },
+      {
+        "family": "de Mooij",
+        "given": "Ernst J. W."
+      },
+      {
+        "family": "Albrecht",
+        "given": "Simon"
+      }
+    ],
+    "title": "The orbital motion, absolute mass and high-altitude winds of exoplanet HD 209458b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          6
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature09111",
+    "DOI": "10.1038/nature09111",
+    "volume": "465",
+    "issue": "7301",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1049-1051"
+  },
+  {
+    "id": "work-e3a5413e2f24fc",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Snellen",
+        "given": "Ignas A. G."
+      },
+      {
+        "family": "Brandl",
+        "given": "Bernhard R."
+      },
+      {
+        "family": "de Kok",
+        "given": "Remco J."
+      },
+      {
+        "family": "Brogi",
+        "given": "Matteo"
+      },
+      {
+        "family": "Birkby",
+        "given": "Jayne"
+      },
+      {
+        "family": "Schwarz",
+        "given": "Henriette"
+      }
+    ],
+    "title": "Fast spin of the young extrasolar planet β Pictoris b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature13253",
+    "DOI": "10.1038/nature13253",
+    "volume": "509",
+    "issue": "7498",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "63-65"
+  },
+  {
+    "id": "work-fbbecc82577ec0",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Spake",
+        "given": "J. J."
+      },
+      {
+        "family": "Sing",
+        "given": "D. K."
+      },
+      {
+        "family": "Evans",
+        "given": "T. M."
+      },
+      {
+        "family": "Oklopčić",
+        "given": "A."
+      },
+      {
+        "family": "Bourrier",
+        "given": "V."
+      },
+      {
+        "family": "Kreidberg",
+        "given": "L."
+      },
+      {
+        "family": "Rackham",
+        "given": "B. V."
+      },
+      {
+        "family": "Irwin",
+        "given": "J."
+      },
+      {
+        "family": "Ehrenreich",
+        "given": "D."
+      },
+      {
+        "family": "Wyttenbach",
+        "given": "A."
+      },
+      {
+        "family": "Wakeford",
+        "given": "H. R."
+      },
+      {
+        "family": "Zhou",
+        "given": "Y."
+      },
+      {
+        "family": "Chubb",
+        "given": "K. L."
+      },
+      {
+        "family": "Nikolov",
+        "given": "N."
+      },
+      {
+        "family": "Goyal",
+        "given": "J. M."
+      },
+      {
+        "family": "Henry",
+        "given": "G. W."
+      },
+      {
+        "family": "Williamson",
+        "given": "M. H."
+      },
+      {
+        "family": "Blumenthal",
+        "given": "S."
+      },
+      {
+        "family": "Anderson",
+        "given": "D. R."
+      },
+      {
+        "family": "Hellier",
+        "given": "C."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "D."
+      },
+      {
+        "family": "Udry",
+        "given": "S."
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "N."
+      }
+    ],
+    "title": "Helium in the eroding atmosphere of an exoplanet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-018-0067-5",
+    "DOI": "10.1038/s41586-018-0067-5",
+    "volume": "557",
+    "issue": "7703",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "68-70"
+  },
+  {
+    "id": "work-456475fcc17869",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      },
+      {
+        "family": "Nymeyer",
+        "given": "Sarah"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Bowman",
+        "given": "William C."
+      },
+      {
+        "family": "Hardy",
+        "given": "Ryan A."
+      },
+      {
+        "family": "Deming",
+        "given": "Drake"
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "Lust",
+        "given": "Nate B."
+      }
+    ],
+    "title": "Possible thermochemical disequilibrium in the atmosphere of the exoplanet GJ 436b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/nature09013",
+    "DOI": "10.1038/nature09013",
+    "volume": "464",
+    "issue": "7292",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1161-1164"
+  },
+  {
+    "id": "work-79e512637fd9a9",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Showman",
+        "given": "Adam P."
+      },
+      {
+        "family": "Kataria",
+        "given": "Tiffany"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "McCullough",
+        "given": "Peter R."
+      },
+      {
+        "family": "Henry",
+        "given": "Gregory W."
+      },
+      {
+        "family": "Charbonneau",
+        "given": "David"
+      },
+      {
+        "family": "Burrows",
+        "given": "Adam"
+      },
+      {
+        "family": "Seager",
+        "given": "Sara"
+      },
+      {
+        "family": "Madhusudhan",
+        "given": "Nikku"
+      },
+      {
+        "family": "Williamson",
+        "given": "Michael H."
+      },
+      {
+        "family": "Homeier",
+        "given": "Derek"
+      }
+    ],
+    "title": "Thermal structure of an exoplanet atmosphere from phase-resolved emission spectroscopy",
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          11,
+          14
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/science.1256758",
+    "DOI": "10.1126/science.1256758",
+    "volume": "346",
+    "issue": "6211",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "page": "838-841"
+  },
+  {
+    "id": "work-2b37d8ecfd85b3",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Lustig-Yaeger",
+        "given": "Jacob"
+      },
+      {
+        "family": "May",
+        "given": "E. M."
+      },
+      {
+        "family": "Kopparapu",
+        "given": "Ravi K."
+      },
+      {
+        "family": "Fauchez",
+        "given": "Thomas J."
+      },
+      {
+        "family": "Haqq-Misra",
+        "given": "Jacob"
+      },
+      {
+        "family": "Limbach",
+        "given": "Mary Anne"
+      },
+      {
+        "family": "Schwieterman",
+        "given": "Edward W."
+      },
+      {
+        "family": "Sotzen",
+        "given": "Kristin S."
+      },
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      }
+    ],
+    "title": "K2-18b Does Not Meet the Standards of Evidence for Life",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/ae0338",
+    "DOI": "10.3847/1538-3881/ae0338",
+    "volume": "170",
+    "issue": "5",
+    "publisher": "American Astronomical Society",
+    "page": "257"
+  },
+  {
+    "id": "work-50fbc72d0d73c1",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Swain",
+        "given": "Mark R."
+      },
+      {
+        "family": "Estrela",
+        "given": "Raissa"
+      },
+      {
+        "family": "Roudier",
+        "given": "Gael M."
+      },
+      {
+        "family": "Sotin",
+        "given": "Christophe"
+      },
+      {
+        "family": "Rimmer",
+        "given": "Paul B."
+      },
+      {
+        "family": "Valio",
+        "given": "Adriana"
+      },
+      {
+        "family": "West",
+        "given": "Robert"
+      },
+      {
+        "family": "Pearson",
+        "given": "Kyle"
+      },
+      {
+        "family": "Huber-Feely",
+        "given": "Noah"
+      },
+      {
+        "family": "Zellem",
+        "given": "Robert T."
+      }
+    ],
+    "title": "Detection of an Atmosphere on a Rocky Exoplanet",
+    "container-title": "The Astronomical Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/1538-3881/abe879",
+    "DOI": "10.3847/1538-3881/abe879",
+    "volume": "161",
+    "issue": "5",
+    "publisher": "American Astronomical Society",
+    "page": "213"
+  },
+  {
+    "id": "work-4d28ea0fd8e9b9",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Tricco",
+        "given": "Andrea C."
+      },
+      {
+        "family": "Lillie",
+        "given": "Erin"
+      },
+      {
+        "family": "Zarin",
+        "given": "Wasifa"
+      },
+      {
+        "family": "O'Brien",
+        "given": "Kelly K."
+      },
+      {
+        "family": "Colquhoun",
+        "given": "Heather"
+      },
+      {
+        "family": "Levac",
+        "given": "Danielle"
+      },
+      {
+        "family": "Moher",
+        "given": "David"
+      },
+      {
+        "family": "Peters",
+        "given": "Micah D.J."
+      },
+      {
+        "family": "Horsley",
+        "given": "Tanya"
+      },
+      {
+        "family": "Weeks",
+        "given": "Laura"
+      },
+      {
+        "family": "Hempel",
+        "given": "Susanne"
+      },
+      {
+        "family": "Akl",
+        "given": "Elie A."
+      },
+      {
+        "family": "Chang",
+        "given": "Christine"
+      },
+      {
+        "family": "McGowan",
+        "given": "Jessie"
+      },
+      {
+        "family": "Stewart",
+        "given": "Lesley"
+      },
+      {
+        "family": "Hartling",
+        "given": "Lisa"
+      },
+      {
+        "family": "Aldcroft",
+        "given": "Adrian"
+      },
+      {
+        "family": "Wilson",
+        "given": "Michael G."
+      },
+      {
+        "family": "Garritty",
+        "given": "Chantelle"
+      },
+      {
+        "family": "Lewin",
+        "given": "Simon"
+      },
+      {
+        "family": "Godfrey",
+        "given": "Christina M."
+      },
+      {
+        "family": "Macdonald",
+        "given": "Marilyn T."
+      },
+      {
+        "family": "Langlois",
+        "given": "Etienne V."
+      },
+      {
+        "family": "Soares-Weiser",
+        "given": "Karla"
+      },
+      {
+        "family": "Moriarty",
+        "given": "Jo"
+      },
+      {
+        "family": "Clifford",
+        "given": "Tammy"
+      },
+      {
+        "family": "Tunçalp",
+        "given": "Özge"
+      },
+      {
+        "family": "Straus",
+        "given": "Sharon E."
+      }
+    ],
+    "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+    "container-title": "Annals of Internal Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.7326/m18-0850",
+    "DOI": "10.7326/m18-0850",
+    "volume": "169",
+    "issue": "7",
+    "publisher": "American College of Physicians",
+    "page": "467-473"
+  },
+  {
+    "id": "work-366fb03d0450ae",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      },
+      {
+        "family": "Lee",
+        "given": "Elspeth K. H."
+      },
+      {
+        "family": "Powell",
+        "given": "Diana"
+      },
+      {
+        "family": "Gao",
+        "given": "Peter"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xi"
+      },
+      {
+        "family": "Moses",
+        "given": "Julianne"
+      },
+      {
+        "family": "Hébrard",
+        "given": "Eric"
+      },
+      {
+        "family": "Venot",
+        "given": "Olivia"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Jordan",
+        "given": "Sean"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Alam",
+        "given": "Munazza K."
+      },
+      {
+        "family": "Alderson",
+        "given": "Lili"
+      },
+      {
+        "family": "Batalha",
+        "given": "Natalie M."
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Benneke",
+        "given": "Björn"
+      },
+      {
+        "family": "Bierson",
+        "given": "Carver J."
+      },
+      {
+        "family": "Brady",
+        "given": "Ryan P."
+      },
+      {
+        "family": "Carone",
+        "given": "Ludmila"
+      },
+      {
+        "family": "Carter",
+        "given": "Aarynn L."
+      },
+      {
+        "family": "Chubb",
+        "given": "Katy L."
+      },
+      {
+        "family": "Inglis",
+        "given": "Julie"
+      },
+      {
+        "family": "Leconte",
+        "given": "Jérémy"
+      },
+      {
+        "family": "Line",
+        "given": "Michael"
+      },
+      {
+        "family": "López-Morales",
+        "given": "Mercedes"
+      },
+      {
+        "family": "Miguel",
+        "given": "Yamila"
+      },
+      {
+        "family": "Molaverdikhani",
+        "given": "Karan"
+      },
+      {
+        "family": "Rustamkulov",
+        "given": "Zafar"
+      },
+      {
+        "family": "Sing",
+        "given": "David K."
+      },
+      {
+        "family": "Stevenson",
+        "given": "Kevin B."
+      },
+      {
+        "family": "Wakeford",
+        "given": "Hannah R."
+      },
+      {
+        "family": "Yang",
+        "given": "Jeehyun"
+      },
+      {
+        "family": "Aggarwal",
+        "given": "Keshav"
+      },
+      {
+        "family": "Baeyens",
+        "given": "Robin"
+      },
+      {
+        "family": "Barat",
+        "given": "Saugata"
+      },
+      {
+        "family": "de Val-Borro",
+        "given": "Miguel"
+      },
+      {
+        "family": "Daylan",
+        "given": "Tansu"
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "France",
+        "given": "Kevin"
+      },
+      {
+        "family": "Goyal",
+        "given": "Jayesh M."
+      },
+      {
+        "family": "Grant",
+        "given": "David"
+      },
+      {
+        "family": "Kirk",
+        "given": "James"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Louca",
+        "given": "Amy"
+      },
+      {
+        "family": "Moran",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Nasedkin",
+        "given": "Evert"
+      },
+      {
+        "family": "Ohno",
+        "given": "Kazumasa"
+      },
+      {
+        "family": "Rackham",
+        "given": "Benjamin V."
+      },
+      {
+        "family": "Redfield",
+        "given": "Seth"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Tremblin",
+        "given": "Pascal"
+      },
+      {
+        "family": "Visscher",
+        "given": "Channon"
+      },
+      {
+        "family": "Wallack",
+        "given": "Nicole L."
+      },
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Youngblood",
+        "given": "Allison"
+      },
+      {
+        "family": "Ahrer",
+        "given": "Eva-Maria"
+      },
+      {
+        "family": "Batalha",
+        "given": "Natasha E."
+      },
+      {
+        "family": "Behr",
+        "given": "Patrick"
+      },
+      {
+        "family": "Berta-Thompson",
+        "given": "Zachory K."
+      },
+      {
+        "family": "Blecic",
+        "given": "Jasmina"
+      },
+      {
+        "family": "Casewell",
+        "given": "S. L."
+      },
+      {
+        "family": "Crossfield",
+        "given": "Ian J. M."
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Cubillos",
+        "given": "Patricio E."
+      },
+      {
+        "family": "Decin",
+        "given": "Leen"
+      },
+      {
+        "family": "Désert",
+        "given": "Jean-Michel"
+      },
+      {
+        "family": "Feinstein",
+        "given": "Adina D."
+      },
+      {
+        "family": "Gibson",
+        "given": "Neale P."
+      },
+      {
+        "family": "Harrington",
+        "given": "Joseph"
+      },
+      {
+        "family": "Heng",
+        "given": "Kevin"
+      },
+      {
+        "family": "Henning",
+        "given": "Thomas"
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Krick",
+        "given": "Jessica"
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Lendl",
+        "given": "Monika"
+      },
+      {
+        "family": "Lothringer",
+        "given": "Joshua D."
+      },
+      {
+        "family": "Mansfield",
+        "given": "Megan"
+      },
+      {
+        "family": "Mayne",
+        "given": "N. J."
+      },
+      {
+        "family": "Mikal-Evans",
+        "given": "Thomas"
+      },
+      {
+        "family": "Palle",
+        "given": "Enric"
+      },
+      {
+        "family": "Schlawin",
+        "given": "Everett"
+      },
+      {
+        "family": "Shorttle",
+        "given": "Oliver"
+      },
+      {
+        "family": "Wheatley",
+        "given": "Peter J."
+      },
+      {
+        "family": "Yurchenko",
+        "given": "Sergei N."
+      }
+    ],
+    "title": "Photochemically produced SO2 in the atmosphere of WASP-39b",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          18
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-05902-2",
+    "DOI": "10.1038/s41586-023-05902-2",
+    "volume": "617",
+    "issue": "7961",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "483-487"
+  },
+  {
+    "id": "work-5fd1fb5c5745c1",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Tsiaras",
+        "given": "Angelos"
+      },
+      {
+        "family": "Waldmann",
+        "given": "Ingo P."
+      },
+      {
+        "family": "Tinetti",
+        "given": "Giovanna"
+      },
+      {
+        "family": "Tennyson",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Yurchenko",
+        "given": "Sergey N."
+      }
+    ],
+    "title": "Water vapour in the atmosphere of the habitable-zone eight-Earth-mass planet K2-18 b",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-019-0878-9",
+    "DOI": "10.1038/s41550-019-0878-9",
+    "volume": "3",
+    "issue": "12",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1086-1091"
+  },
+  {
+    "id": "work-9552711472ca6a",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "von Stauffenberg",
+        "given": "A."
+      },
+      {
+        "family": "Sauter",
+        "given": "J."
+      },
+      {
+        "family": "Mollière",
+        "given": "P."
+      },
+      {
+        "family": "Ravet",
+        "given": "M."
+      },
+      {
+        "family": "Trevascus",
+        "given": "D."
+      },
+      {
+        "family": "Brandner",
+        "given": "W."
+      },
+      {
+        "family": "Berdeu",
+        "given": "A."
+      },
+      {
+        "family": "Bonnefoy",
+        "given": "M."
+      },
+      {
+        "family": "Bourdarot",
+        "given": "G."
+      },
+      {
+        "family": "Le Bouquin",
+        "given": "J.-B."
+      },
+      {
+        "family": "Chauvin",
+        "given": "G."
+      },
+      {
+        "family": "Eisenhauer",
+        "given": "F."
+      },
+      {
+        "family": "Houllé",
+        "given": "M."
+      },
+      {
+        "family": "Kreidberg",
+        "given": "L."
+      },
+      {
+        "family": "Matthews",
+        "given": "E."
+      },
+      {
+        "family": "Millour",
+        "given": "F."
+      },
+      {
+        "family": "Scigliuto",
+        "given": "J."
+      },
+      {
+        "family": "Wang",
+        "given": "J."
+      },
+      {
+        "family": "Xuan",
+        "given": "J. W."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "literal": "GRAVITY + Collaboration"
+      }
+    ],
+    "title": "13\n                    CO and potential variability in\n                    β\n                    Pictoris b with GRAVITY+",
+    "container-title": "Astronomy &amp; Astrophysics",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1051/0004-6361/202660275",
+    "DOI": "10.1051/0004-6361/202660275",
+    "volume": "711",
+    "publisher": "EDP Sciences",
+    "page": "L2"
+  },
+  {
+    "id": "work-614a14f245593e",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Weiner Mansfield",
+        "given": "Megan"
+      },
+      {
+        "family": "Xue",
+        "given": "Qiao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Mahajan",
+        "given": "Alexandra S."
+      },
+      {
+        "family": "Ih",
+        "given": "Jegug"
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Coy",
+        "given": "Brandon Park"
+      },
+      {
+        "family": "Eastman",
+        "given": "Jason D."
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Kite",
+        "given": "Edwin S."
+      }
+    ],
+    "title": "No Thick Atmosphere on the Terrestrial Exoplanet Gl 486b",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ad8161",
+    "DOI": "10.3847/2041-8213/ad8161",
+    "volume": "975",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L22"
+  },
+  {
+    "id": "work-0a66781cc9e700",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Welbanks",
+        "given": "Luis"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J."
+      },
+      {
+        "family": "Beatty",
+        "given": "Thomas G."
+      },
+      {
+        "family": "Line",
+        "given": "Michael R."
+      },
+      {
+        "family": "Ohno",
+        "given": "Kazumasa"
+      },
+      {
+        "family": "Fortney",
+        "given": "Jonathan J."
+      },
+      {
+        "family": "Schlawin",
+        "given": "Everett"
+      },
+      {
+        "family": "Greene",
+        "given": "Thomas P."
+      },
+      {
+        "family": "Rauscher",
+        "given": "Emily"
+      },
+      {
+        "family": "McGill",
+        "given": "Peter"
+      },
+      {
+        "family": "Murphy",
+        "given": "Matthew"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Tang",
+        "given": "Yao"
+      },
+      {
+        "family": "Edelman",
+        "given": "Isaac"
+      },
+      {
+        "family": "Mukherjee",
+        "given": "Sagnick"
+      },
+      {
+        "family": "Wiser",
+        "given": "Lindsey S."
+      },
+      {
+        "family": "Lagage",
+        "given": "Pierre-Olivier"
+      },
+      {
+        "family": "Dyrek",
+        "given": "Achrène"
+      },
+      {
+        "family": "Triantafillides",
+        "given": "Anastasia"
+      }
+    ],
+    "title": "A high internal heat flux and large core in a warm Neptune exoplanet",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          27
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-024-07514-w",
+    "DOI": "10.1038/s41586-024-07514-w",
+    "volume": "630",
+    "issue": "8018",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "836-840"
+  },
+  {
+    "id": "work-24da8920922efb",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Xue",
+        "given": "Qiao"
+      },
+      {
+        "family": "Bean",
+        "given": "Jacob L."
+      },
+      {
+        "family": "Zhang",
+        "given": "Michael"
+      },
+      {
+        "family": "Mahajan",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Ih",
+        "given": "Jegug"
+      },
+      {
+        "family": "Eastman",
+        "given": "Jason D."
+      },
+      {
+        "family": "Lunine",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Mansfield",
+        "given": "Megan Weiner"
+      },
+      {
+        "family": "Coy",
+        "given": "Brandon Park"
+      },
+      {
+        "family": "Kempton",
+        "given": "Eliza M.-R."
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel"
+      },
+      {
+        "family": "Kite",
+        "given": "Edwin"
+      }
+    ],
+    "title": "JWST Thermal Emission of the Terrestrial Exoplanet GJ 1132b",
+    "container-title": "The Astrophysical Journal Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3847/2041-8213/ad72e9",
+    "DOI": "10.3847/2041-8213/ad72e9",
+    "volume": "973",
+    "issue": "1",
+    "publisher": "American Astronomical Society",
+    "page": "L8"
+  },
+  {
+    "id": "work-caca1296dfee39",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Jingxuan"
+      },
+      {
+        "family": "Hammond",
+        "given": "Mark"
+      },
+      {
+        "family": "Piette",
+        "given": "Anjali A A"
+      },
+      {
+        "family": "Blecic",
+        "given": "Jasmina"
+      },
+      {
+        "family": "Bell",
+        "given": "Taylor J"
+      },
+      {
+        "family": "Irwin",
+        "given": "Patrick G J"
+      },
+      {
+        "family": "Parmentier",
+        "given": "Vivien"
+      },
+      {
+        "family": "Tsai",
+        "given": "Shang-Min"
+      },
+      {
+        "family": "Barstow",
+        "given": "Joanna K"
+      },
+      {
+        "family": "Crouzet",
+        "given": "Nicolas"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Mendonça",
+        "given": "João M"
+      },
+      {
+        "family": "Taylor",
+        "given": "Jake"
+      },
+      {
+        "family": "Baeyens",
+        "given": "Robin"
+      },
+      {
+        "family": "Ohno",
+        "given": "Kazumasa"
+      },
+      {
+        "family": "Teinturier",
+        "given": "Lucas"
+      },
+      {
+        "family": "Nixon",
+        "given": "Matthew C"
+      }
+    ],
+    "title": "Simultaneous retrieval of orbital phase resolved JWST/MIRI emission spectra of the hot Jupiter WASP-43b: evidence of water, ammonia, and carbon monoxide",
+    "container-title": "Monthly Notices of the Royal Astronomical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          26
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/mnras/stae1427",
+    "DOI": "10.1093/mnras/stae1427",
+    "volume": "532",
+    "issue": "1",
+    "publisher": "Oxford University Press (OUP)",
+    "page": "460-475"
+  },
+  {
+    "id": "work-74835343a93cf7",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Zhoujian"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline V."
+      },
+      {
+        "family": "Gully-Santiago",
+        "given": "Michael"
+      },
+      {
+        "family": "MacLeod",
+        "given": "Morgan"
+      },
+      {
+        "family": "Oklopčić",
+        "given": "Antonija"
+      },
+      {
+        "family": "Luna",
+        "given": "Jessica"
+      },
+      {
+        "family": "Tran",
+        "given": "Quang H."
+      },
+      {
+        "family": "Ninan",
+        "given": "Joe P."
+      },
+      {
+        "family": "Mahadevan",
+        "given": "Suvrath"
+      },
+      {
+        "family": "Krolikowski",
+        "given": "Daniel M."
+      },
+      {
+        "family": "Cochran",
+        "given": "William D."
+      },
+      {
+        "family": "Bowler",
+        "given": "Brendan P."
+      },
+      {
+        "family": "Endl",
+        "given": "Michael"
+      },
+      {
+        "family": "Stefánsson",
+        "given": "Gudmundur"
+      },
+      {
+        "family": "Tofflemire",
+        "given": "Benjamin M."
+      },
+      {
+        "family": "Vanderburg",
+        "given": "Andrew"
+      },
+      {
+        "family": "Zeimann",
+        "given": "Gregory R."
+      }
+    ],
+    "title": "Giant tidal tails of helium escaping the hot Jupiter HAT-P-32 b",
+    "container-title": "Science Advances",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/sciadv.adf8736",
+    "DOI": "10.1126/sciadv.adf8736",
+    "volume": "9",
+    "issue": "23",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "page": "eadf8736"
+  },
+  {
+    "id": "work-ed6f18eddceaa3",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "G."
+      },
+      {
+        "family": "Bayliss",
+        "given": "D. D. R."
+      }
+    ],
+    "title": "Detection of sodium absorption in WASP-17b with Magellan",
+    "container-title": "Monthly Notices of the Royal Astronomical Society",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          11,
+          1
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/j.1365-2966.2012.21817.x",
+    "DOI": "10.1111/j.1365-2966.2012.21817.x",
+    "volume": "426",
+    "issue": "3",
+    "publisher": "Oxford University Press (OUP)",
+    "page": "2483-2488"
+  },
+  {
+    "id": "work-b9be8914c9b9e2",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Ducrot",
+        "given": "Elsa"
+      },
+      {
+        "family": "Gillon",
+        "given": "Michaël"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline"
+      },
+      {
+        "family": "Schaefer",
+        "given": "Laura"
+      },
+      {
+        "family": "Tamburo",
+        "given": "Patrick"
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel D. B."
+      },
+      {
+        "family": "Lyu",
+        "given": "Xintong"
+      },
+      {
+        "family": "Acuña",
+        "given": "Lorena"
+      },
+      {
+        "family": "Agol",
+        "given": "Eric"
+      },
+      {
+        "family": "Iyer",
+        "given": "Aishwarya R."
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Lincowski",
+        "given": "Andrew P."
+      },
+      {
+        "family": "Meadows",
+        "given": "Victoria S."
+      },
+      {
+        "family": "Selsis",
+        "given": "Franck"
+      },
+      {
+        "family": "Bolmont",
+        "given": "Emeline"
+      },
+      {
+        "family": "Mandell",
+        "given": "Avi M."
+      },
+      {
+        "family": "Suissa",
+        "given": "Gabrielle"
+      }
+    ],
+    "title": "No thick carbon dioxide atmosphere on the rocky exoplanet TRAPPIST-1 c",
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          24
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-023-06232-z",
+    "DOI": "10.1038/s41586-023-06232-z",
+    "volume": "620",
+    "issue": "7975",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "746-749"
+  },
+  {
+    "id": "work-91a65fa50b30ef",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Zieba",
+        "given": "Sebastian"
+      },
+      {
+        "family": "Kreidberg",
+        "given": "Laura"
+      },
+      {
+        "family": "Coy",
+        "given": "Brandon P."
+      },
+      {
+        "family": "Bello-Arufe",
+        "given": "Aaron"
+      },
+      {
+        "family": "Paragas",
+        "given": "Kimberly"
+      },
+      {
+        "family": "Lyu",
+        "given": "Xintong"
+      },
+      {
+        "family": "Hu",
+        "given": "Renyu"
+      },
+      {
+        "family": "Iyer",
+        "given": "Aishwarya"
+      },
+      {
+        "family": "Kite",
+        "given": "Edwin S."
+      },
+      {
+        "family": "Koll",
+        "given": "Daniel D. B."
+      },
+      {
+        "family": "Wohlfarth",
+        "given": "Kay"
+      },
+      {
+        "family": "Whittaker",
+        "given": "Emerson"
+      },
+      {
+        "family": "Knutson",
+        "given": "Heather"
+      },
+      {
+        "family": "Wordsworth",
+        "given": "Robin"
+      },
+      {
+        "family": "Morley",
+        "given": "Caroline"
+      },
+      {
+        "family": "Schaefer",
+        "given": "Laura"
+      }
+    ],
+    "title": "The dark and featureless surface of rocky exoplanet LHS 3844 b from JWST mid-infrared spectroscopy",
+    "container-title": "Nature Astronomy",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41550-026-02860-3",
+    "DOI": "10.1038/s41550-026-02860-3",
+    "volume": "10",
+    "issue": "8",
+    "publisher": "Springer Science and Business Media LLC",
+    "page": "1129-1144"
+  }
+]

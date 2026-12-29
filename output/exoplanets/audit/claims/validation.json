@@ -1,0 +1,33 @@
+{
+  "coverage": {
+    "source_records": 467,
+    "expanded": 467,
+    "added": 1478,
+    "categories": {
+      "source summary": 467,
+      "interpretation": 291,
+      "measurement": 365,
+      "method": 71,
+      "constraint": 373,
+      "systematic": 254,
+      "null": 124
+    },
+    "groups": 55,
+    "linked_records": 109,
+    "summary_only": []
+  },
+  "all_additional_ids_and_links_verified": true,
+  "paper_sha256": "d095d39ad011e6e2b0fca6c0e9ce30299c597ddabe7cdd5d28bfb47d4652457e",
+  "claims_sha256": "89cc6f5ea1c4f7621f0d49ebc38a1020f40a8036d6e78cf0fccb8efbaf0fba5a",
+  "source_bindings_sha256": "b357ecfcc180c2d1b95de72efc5f38847e1fb3871c75c37e21995d78e0532fc3",
+  "total_citation_ids": 562,
+  "pdf_hashes": 462,
+  "prior_hash_matches": 283,
+  "appendices": {
+    "A": 38,
+    "B": 58,
+    "C": 108,
+    "D": 109
+  },
+  "scope": "Traceability checks do not establish exhaustive extraction or independent scientific confirmation."
+}

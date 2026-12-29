@@ -4,6 +4,9 @@ Project-local rulebook for `template_advanced_literature_review`, a retargetable
 
 ## Start Here
 
+- [Read and verify the empirical exoplanet review](guides/exoplanet-claims.md).
+  Its observation records remain separate from the demonstration fixture.
+
 | Need | Read |
 | --- | --- |
 | Modify source or scripts | `agent_instructions.md`, then `architecture.md` |

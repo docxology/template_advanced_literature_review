@@ -1,0 +1,55 @@
+Version|S0142 S1166|Same work|Publication versions share the underlying analysis.
+Version|S0249 S2500|Spitzer phase curves|The 29-planet survey appears twice. Retain one survey.
+Version|S0378 S2589|55 Cancri e|Same non-grey atmospheric circulation study.
+Version|S1862 S3035|WASP-69 b|Two records for the same helium model.
+Same data|S0003 S1715|OGLE-TR-113 b|One tentative eclipse measurement.
+Shared subset|S0005 S0006 S0009 S1092|HD 209458 b|STIS transmission data underpin distinct line, slope and opacity fits. Wavelength coverage differs.
+Shared subset|S0038 S0050|HD 209458 b|Two nodded CRIRES series from 4 August and 5 September 2011 were reweighted. The original analysis included 12 September.
+Same data|S1454 S1457|HD 189733 b|Spitzer IRAC 3.6 and 5.8 µm transit of 31 October 2006.
+Shared subset|S0004 S1454 S1457|HD 189733 b|The water study also used an 8 µm observation.
+Likely overlap|S0354 S1215|GJ 1214 b|Seven candidate matches in CRIRES+ logs. Six date offsets and one frame-count difference preclude treating every match as certain.
+Shared subset|S2645 S2648 S2649|LHS 1140 b|Three matching NIRISS epochs. S2645 reverses the July and August 2025 target assignments.
+Same data|S2506 S2643|LTT 1445 A b|Three MIRI eclipses reinterpreted with climate models.
+Shared subset|S0382 S1183 S1205 S2672|TOI-270 d|Near-infrared data reused. S0382 adds the MIRI transit on 26 July 2024.
+Derived analysis|S0030 S1535|Retrieval survey|Population analysis reuses earlier retrieval results.
+Shared subset|S2576 S2587 S2611 S2700|WASP-39 b|NIRSpec PRISM transit contributes to wider multi-instrument fits.
+Likely overlap|S2198 S2252|HD 189733 b|Both analyses draw on HST light curves from 2007. Individual exposures need confirmation.
+Likely overlap|S2197 S2199|HD 209458 b|Both reports use 13 Spitzer eclipses at 3.6 µm. No exposure-by-exposure match assumed.
+Shared subset|S3025 S3062|TRAPPIST-1 b|Visit 2 in the NIRISS study also enters the spot analysis. The spot study includes planet c.
+Same data|S2648 S2649|LHS 1140 b|DD 6543 December 2023 pair and GO 7073 observations 21 and 22. The second visit began 25 December before the transit on 26 December.
+Shared subset|S0053 S0124 S1121 S1574 S1598 S2420|HD 189733 b|HARPS transit of 28 August 2007. Compare night labels with UT dates. S1121 also retains 7 September 2006 and omits 19 July 2007.
+Shared subset|S0086 S0124 S1139 S1146|WASP-121 b|HARPS nights of 31 December 2017 and 14 January 2018.
+Same data|S1139 S1146|WASP-121 b|All three HARPS transits including 9 January 2018. See S1146 Table 1.
+Shared subset|S0047 S0122 S0169|WASP-43 b|Three IRAC phase curves including the anomalous first 3.6 µm observation. See S0122 Fig. 10.
+Shared subset|S1104 S1108|HD 189733 b|STIS Lyman alpha visits on 6 April 2010 and 7 September 2011.
+Same data|S1644 S1719|HD 189733 b|Keck NIRSPEC on 15 and 22 June 2008. The reductions and significance tests differ.
+Shared subset|S1607 S1659|HD 189733 b|VLT CRIRES dayside data on 1 August 2011.
+Same date|S0049 S0173|HAT-P-18 b|WHT ACAM and GTC OSIRIS on 28 April 2016. Different detectors can probe the same transit.
+Shared subset|S0023 S0138|HR 8799 c|OSIRIS spectra from S0023 enter S0138 section 2.
+Shared subset|S1164 S1198|WASP-121 b|ESPRESSO egress on 30 November 2018, four telescopes and 29 exposures of 300 seconds. Observation tables take priority over inconsistent mode captions.
+Same data|S1190 S1206|WASP-76 b|Four ESPRESSO emission sequences on 2 and 9 September 2021 and 14 and 18 October 2022. The additional TNG data in S1206 are separate.
+Shared subset|S2426 S2428|55 Cancri e|The Spitzer 2013 subset contributes to both eclipse analyses.
+Distinct visits|S1725 S1731|HD 189733 b|HST 11740 includes separate STIS and WFC3 observations. A common proposal is insufficient for merging exposures.
+Same data|S1568 S2436|HD 189733 b|Same 8 µm phase and eclipse series in S2436 p. 10.
+Shared subset|S2411 S2439|HD 189733 b|S2439 p. 11 analyzes two thirds of the earlier data for the rotation fit.
+Shared subset|S0215 S0086 S0124 S1139 S1146|WASP-121 b|S0215 incorporates the additional 9 January 2018 night alongside the two other HARPS nights.
+Same data|S0159 S0230|WASP-76 b|CARMENES transit on 4 October 2018. S0230 also uses space-based spectra.
+Shared subset|S0124 S0257|WASP-49 b|The redshifted second sodium epoch contributes to the larger HARPS sample.
+Shared subset|S0160 S0165 S0194 S3059|WASP-39 b|G395H ERS 1366 transit on 30–31 July 2022. Compare the SO₂ attribution with models of the same spectral region.
+Shared subset|S0047 S2481|WASP-43 b|IRAC 4.5 µm phase data from 27 August 2014. S2481 adds two later visits.
+Shared subset|S1645 S1725|HD 189733 b|The HST compilation includes the STIS G430L dataset.
+Shared subset|S1645 S1731|HD 189733 b|The HST compilation includes WFC3 G141 data.
+Shared subset|S1645 S1733|HD 189733 b|The HST compilation includes STIS G750M.
+Same data|S0159 S2490|HD 189733 b|Same CARMENES water transit on 7 September 2017. The papers report different statistical measures.
+Shared subset|S2497 S2502 S2590|WASP-121 b|GO 1729 NIRSpec G395H phase sequence. Transit and thermal phases provide different pieces of the time series.
+Shared subset|S1456 S1467|HD 209458 b|HST STIS programs 7508 and 9064. The sets of fitted bands differ.
+Shared subset|S1463 S1092 S1234|HD 209458 b|Sodium data from the Sing et al. STIS reanalysis inform both atmospheric models.
+Derived analysis|S1459 S1465|HD 189733 b|Published Spitzer flux measurements inform the modeling.
+Distinct visits|S1465 S1478|HD 189733 b|2005 versus 2006 IRAC and 2007 MIPS observations.
+Shared subset|S1502 S1568 S2436|HD 189733 b|The 8 µm compilation includes the earlier phase series and additional eclipse observations.
+Distinct visits|S0302 S2514|GJ 357 b|NIRISS and NIRSpec transmission spectra test different wavelength regions.
+Shared subset|S0371 S0380 S2519|WASP-121 b|GTO 1201 NIRISS phase series also analyzed alongside other instruments.
+Shared subset|S0376 S0392 S2529|VHS 1256 b|ERS 1386 direct spectrum, with different wavelength selections.
+Shared subset|S0337 S0382|TOI-270 d|Earlier near-infrared spectra enter the extended mid-infrared comparison.
+Derived analysis|S0386 S2648 S2649|LHS 1140 b|The 23 September 2024 WINERED feature supplies a template or reference strength for the NIRISS tests.
+Shared subset|S0380 S2502 S2590|WASP-121 b|NIRSpec GO 1729 observations of 14–15 October 2022 contribute to the broader phase analysis.

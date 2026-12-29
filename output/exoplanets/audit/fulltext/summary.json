@@ -1,0 +1,25 @@
+{
+  "observational": {
+    "verified": 463,
+    "context": 34,
+    "unresolved": 4,
+    "duplicate": 2
+  },
+  "unresolved": {
+    "context": 13,
+    "duplicate": 2,
+    "verified": 4,
+    "exclude": 7,
+    "unresolved": 1
+  },
+  "all": {
+    "verified": 467,
+    "context": 47,
+    "duplicate": 4,
+    "unresolved": 5,
+    "exclude": 7
+  },
+  "pdf_checksums": 286,
+  "matches": 4,
+  "preview": false
+}
