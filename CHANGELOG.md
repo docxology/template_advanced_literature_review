@@ -8,6 +8,10 @@ All notable changes to `template_advanced_literature_review` are documented here
 
 ### Added
 
+- Published an [observational review and companion evidence tables](docs/guides/exoplanet-claims.md)
+  with source-level and claim-level views, shared observation comparisons,
+  a combined bibliography, offline rendering inputs and integrity checks.
+
 - Bounded exoplanet discovery profile, provider-page receipts, DOI probe
   diagnostics, and offline replay.
 - Offline evidence reader with linked study and claim tables, searchable study

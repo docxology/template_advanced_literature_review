@@ -2,6 +2,7 @@
 
 | Document | Purpose |
 | --- | --- |
+| [Exoplanet claim review](guides/exoplanet-claims.md) | Paper, source locators, shared observations and replay |
 | [README.md](README.md) | Documentation front door |
 | [repository-standard.md](repository-standard.md) | Public-repository standard |
 | [documentation-index.md](documentation-index.md) | This index |

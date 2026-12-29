@@ -1,0 +1,17 @@
+{
+  "source_records": 467,
+  "expanded": 467,
+  "added": 1478,
+  "categories": {
+    "source summary": 467,
+    "interpretation": 291,
+    "measurement": 365,
+    "method": 71,
+    "constraint": 373,
+    "systematic": 254,
+    "null": 124
+  },
+  "groups": 55,
+  "linked_records": 109,
+  "summary_only": []
+}

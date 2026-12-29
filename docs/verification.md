@@ -18,3 +18,10 @@ python -m pytest -q
 Tests pass and the repository satisfies the required checks of
 `docs/repository-standard.md`. Record exact command output when changing
 results, figures, or manuscript claims.
+
+## Observational companion
+
+Run `python -m pytest tests/test_exoplanet_edition.py -q --no-cov` for
+the publication-specific consistency checks. Run the full suite with coverage
+for acceptance. The [review guide](guides/exoplanet-claims.md) explains what
+these checks can verify and where scientific judgment is required.

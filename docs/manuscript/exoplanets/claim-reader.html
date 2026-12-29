@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Claims and observations · Exoplanet spectra</title>
+<style>
+body{margin:auto;max-width:76rem;padding:1rem 4%;font:17px/1.5 system-ui;color:#162e42;background:#f3f6f5}a{color:#005d67;text-underline-offset:3px}h1{font:clamp(2rem,5vw,3.6rem)/1.1 Georgia;margin-bottom:.3em}h2{font:1.4rem Georgia;margin:.5rem 0}article{background:white;border-top:4px solid #12646f;padding:1.25rem;overflow-wrap:anywhere}header,footer{font-size:.86rem;letter-spacing:.02em;margin:.55rem 0}header{font-weight:650;color:#17626e}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(30rem,100%),1fr));gap:1rem}.limit{border-left:3px solid #b95929;padding-left:.75rem;color:#70422b}input,select,button{font:inherit;color:inherit;max-width:100%;padding:.5rem;border:1px solid #97afaf;border-radius:.3rem;background:white}form{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}label{display:grid;max-width:100%}#count{display:block;padding:.8rem 0;font-weight:bold}button{background:#145963;color:white;cursor:pointer}nav{display:flex;gap:1rem;flex-wrap:wrap;font-size:.95rem}article:target{outline:3px solid #b95929}
+</style><body>
+<nav><a href="../rendered/index.html">Manuscript</a><a href="fulltext.html">Source decisions</a><a href="claims.csv">Claims CSV</a><a href="connections.csv">Shared observations</a><a href="coverage.csv">Coverage</a><a href="../rendered/all-references.bib">Bibliography</a></nav>
+<h1>Claims and observations</h1>
+<p>@added@ additional entries across @expanded@ of 467 records. Each record also has a source summary ending in -00. Summaries can overlap the entries below them. Counts describe reporting, not independent detections.</p>
+<form><label>Search<input id="q" type="search" placeholder="GJ 1214, sodium, S0050…"></label><label>Evidence<select id="kind"><option value="">All entries</option>@types@</select></label><label>Compare linked sources<select id="group"><option value="">All sources</option>@options@</select></label><button type="reset">Reset</button></form>
+<section>@notes@</section><output aria-live="polite" id="count"></output><main>@cards@</main>
+<script>
+const el=id=>document.getElementById(id),form=document.querySelector('form');
+const norm=s=>s.normalize('NFKD').toLowerCase().replace(/[\s‐−-]/g,'');
+const cards=Array.from(document.querySelectorAll('article'),a=>[a,norm(a.textContent)]);
+function draw(){
+ let n=0,seen=new Set(),g=el('group').value,k=el('kind').value,terms=el('q').value.trim().split(/\s+/).map(norm);
+ for(let [a,t] of cards){
+ const d=a.dataset;
+ a.hidden=!!((g&&!d.groups.split(' ').includes(g))||(k&&d.kind!==k)||terms.some(w=>/^s\d{4}$/.test(w)?d.record.toLowerCase()!==w:!t.includes(w)));
+ if(!a.hidden){seen.add(d.record);n++}
+ }
+ for(let p of document.querySelectorAll('section p'))p.hidden=p.id!==g;
+ el('count').textContent=n+' entries · '+seen.size+' sources';
+}
+function route(){let h=location.hash.slice(1);el("q").value="";el("kind").value="";el("group").value="";if(/^G\d+$/.test(h))el('group').value=h;else if(/^S\d{4}/.test(h))el('q').value=h.slice(0,5);draw();if(h)window.scrollTo(0,0)}
+form.oninput=draw;form.onreset=()=>{history.replaceState(null,'',location.pathname);requestAnimationFrame(draw)};window.onhashchange=route;route()
+</script></body></html>

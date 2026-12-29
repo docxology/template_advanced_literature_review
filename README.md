@@ -6,6 +6,14 @@ reproducibility template, not a completed empirical domain review.
 
 ![Multi-phase literature-review corpus summary generated from the committed synthetic fixture run](output/figures/field_summary.png)
 
+## Observational review
+
+[What exoplanet spectra can establish](docs/guides/exoplanet-claims.md)
+is a separately sourced empirical study. Open the
+[paper](output/exoplanets/rendered/paper.pdf) or download the checkout and
+open the [claim reader](output/exoplanets/reader/claims.html) locally.
+Its review counts and conclusions do not come from the demonstration corpus.
+
 ## Overview
 
 The exemplar demonstrates a **three-phase search strategy** that combines:

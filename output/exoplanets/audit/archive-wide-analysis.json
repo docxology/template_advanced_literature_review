@@ -1,0 +1,59 @@
+{
+  "archive_only_bibcodes": 475,
+  "arxiv_coded_bibcodes": 3,
+  "bibcodes": 517,
+  "bibcodes_by_geometry": {
+    "Direct Imaging": 38,
+    "Eclipse": 165,
+    "Transmission": 345
+  },
+  "bibcodes_by_reference_year": {
+    "2005": 1,
+    "2006": 1,
+    "2007": 2,
+    "2008": 4,
+    "2009": 6,
+    "2010": 13,
+    "2011": 17,
+    "2012": 15,
+    "2013": 30,
+    "2014": 31,
+    "2015": 28,
+    "2016": 25,
+    "2017": 25,
+    "2018": 26,
+    "2019": 14,
+    "2020": 39,
+    "2021": 25,
+    "2022": 25,
+    "2023": 45,
+    "2024": 52,
+    "2025": 64,
+    "2026": 29
+  },
+  "facility_labels": 93,
+  "files": 1898,
+  "files_by_geometry": {
+    "Direct Imaging": 87,
+    "Eclipse": 802,
+    "Transmission": 1009
+  },
+  "files_missing_instrument": 8,
+  "inputs_sha256": {
+    "archive-count.csv": "77c4b7e29fbfb8ddb315a3bb4dde6b7842b57eece6e3ce0856cf06763573103f",
+    "archive-projection.csv": "1f9bda96e851f5025c2ecb55cf2c69bce4c99e136910acf10430189817034155",
+    "archive-reference-index.csv": "4f3b1215fc3847e6860729c1dc3e3063d9f64fb566aff93bc5481eaa4d3d87aa",
+    "reviewed-archive-crosswalk.csv": "4b68f478129bc43abe38f8fff270645fefcf953b34ef6e57ab3bdc59e07e36b1"
+  },
+  "instrument_labels": 132,
+  "multi_geometry_bibcodes": 31,
+  "multi_target_bibcodes": 53,
+  "resolver_spelling_aliases": {
+    "2008NATUR.452..329S": "2008Natur.452..329S"
+  },
+  "reviewed_archive_bibcode_matches": 42,
+  "scope": "Archive metadata labels and file products. A bibcode is not necessarily a unique work or an independent observation.",
+  "service_doi": "10.26133/NEA36",
+  "source": "Frozen NASA Exoplanet Archive Atmospheric Spectroscopy Table",
+  "target_labels": 293
+}

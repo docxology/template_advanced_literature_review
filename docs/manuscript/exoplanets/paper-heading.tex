@@ -1,0 +1,16 @@
+\definecolor{PaperTeal}{HTML}{0D6072}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \par\noindent\textcolor{PaperTeal}{\rule{\linewidth}{1.2pt}}\par
+  \vspace{9pt}
+  \begingroup
+    \raggedright
+    {\fontsize{24}{28}\selectfont\bfseries \@title\par}
+    \vspace{4pt}
+    {\small\sffamily \@date\par}
+  \endgroup
+  \vspace{10pt}
+}
+\makeatother
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}

@@ -1,0 +1,111 @@
+system,study,doi_or_arxiv,dataset_group,recorded_use
+TRAPPIST-1 b and c,Greene et al. 2023,10.1038/s41586-023-05951-7,trappist1b-miri-f1500w-gto1177,1
+TRAPPIST-1 b and c,Greene et al. 2023,10.1038/s41586-023-05951-7,trappist1b-miri-f1280w-gto1279,0
+TRAPPIST-1 b and c,Greene et al. 2023,10.1038/s41586-023-05951-7,trappist1b-niriss-soss-go2589,0
+TRAPPIST-1 b and c,Greene et al. 2023,10.1038/s41586-023-05951-7,trappist1c-miri-f1500w-go2304,0
+TRAPPIST-1 b and c,Greene et al. 2023,10.1038/s41586-023-05951-7,trappist1bc-miri-f1500w-go3077,0
+TRAPPIST-1 b and c,Zieba et al. 2023,10.1038/s41586-023-06232-z,trappist1b-miri-f1500w-gto1177,0
+TRAPPIST-1 b and c,Zieba et al. 2023,10.1038/s41586-023-06232-z,trappist1b-miri-f1280w-gto1279,0
+TRAPPIST-1 b and c,Zieba et al. 2023,10.1038/s41586-023-06232-z,trappist1b-niriss-soss-go2589,0
+TRAPPIST-1 b and c,Zieba et al. 2023,10.1038/s41586-023-06232-z,trappist1c-miri-f1500w-go2304,1
+TRAPPIST-1 b and c,Zieba et al. 2023,10.1038/s41586-023-06232-z,trappist1bc-miri-f1500w-go3077,0
+TRAPPIST-1 b and c,Lim et al. 2023,10.3847/2041-8213/acf7c4,trappist1b-miri-f1500w-gto1177,0
+TRAPPIST-1 b and c,Lim et al. 2023,10.3847/2041-8213/acf7c4,trappist1b-miri-f1280w-gto1279,0
+TRAPPIST-1 b and c,Lim et al. 2023,10.3847/2041-8213/acf7c4,trappist1b-niriss-soss-go2589,1
+TRAPPIST-1 b and c,Lim et al. 2023,10.3847/2041-8213/acf7c4,trappist1c-miri-f1500w-go2304,0
+TRAPPIST-1 b and c,Lim et al. 2023,10.3847/2041-8213/acf7c4,trappist1bc-miri-f1500w-go3077,0
+TRAPPIST-1 b and c,Ducrot et al. 2025,10.1038/s41550-024-02428-z,trappist1b-miri-f1500w-gto1177,1
+TRAPPIST-1 b and c,Ducrot et al. 2025,10.1038/s41550-024-02428-z,trappist1b-miri-f1280w-gto1279,1
+TRAPPIST-1 b and c,Ducrot et al. 2025,10.1038/s41550-024-02428-z,trappist1b-niriss-soss-go2589,0
+TRAPPIST-1 b and c,Ducrot et al. 2025,10.1038/s41550-024-02428-z,trappist1c-miri-f1500w-go2304,0
+TRAPPIST-1 b and c,Ducrot et al. 2025,10.1038/s41550-024-02428-z,trappist1bc-miri-f1500w-go3077,0
+TRAPPIST-1 b and c,Gillon et al. 2026,10.1038/s41550-026-02806-9,trappist1b-miri-f1500w-gto1177,1
+TRAPPIST-1 b and c,Gillon et al. 2026,10.1038/s41550-026-02806-9,trappist1b-miri-f1280w-gto1279,1
+TRAPPIST-1 b and c,Gillon et al. 2026,10.1038/s41550-026-02806-9,trappist1b-niriss-soss-go2589,0
+TRAPPIST-1 b and c,Gillon et al. 2026,10.1038/s41550-026-02806-9,trappist1c-miri-f1500w-go2304,1
+TRAPPIST-1 b and c,Gillon et al. 2026,10.1038/s41550-026-02806-9,trappist1bc-miri-f1500w-go3077,1
+K2-18 b,Tsiaras et al. 2019,10.1038/s41550-019-0878-9,k218b-hst-wfc3-go13665-go14682,1
+K2-18 b,Tsiaras et al. 2019,10.1038/s41550-019-0878-9,k218b-niriss-soss-go2722-2023-06-01,0
+K2-18 b,Tsiaras et al. 2019,10.1038/s41550-019-0878-9,k218b-nirspec-g395h-go2722-2023-01-20,0
+K2-18 b,Tsiaras et al. 2019,10.1038/s41550-019-0878-9,k218b-miri-lrs-go2722-2024-04-25,0
+K2-18 b,Tsiaras et al. 2019,10.1038/s41550-019-0878-9,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Benneke et al. 2019,10.3847/2041-8213/ab59dc,k218b-hst-wfc3-go13665-go14682,1
+K2-18 b,Benneke et al. 2019,10.3847/2041-8213/ab59dc,k218b-niriss-soss-go2722-2023-06-01,0
+K2-18 b,Benneke et al. 2019,10.3847/2041-8213/ab59dc,k218b-nirspec-g395h-go2722-2023-01-20,0
+K2-18 b,Benneke et al. 2019,10.3847/2041-8213/ab59dc,k218b-miri-lrs-go2722-2024-04-25,0
+K2-18 b,Benneke et al. 2019,10.3847/2041-8213/ab59dc,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Bézard et al. 2022,10.1038/s41550-022-01678-z,k218b-hst-wfc3-go13665-go14682,1
+K2-18 b,Bézard et al. 2022,10.1038/s41550-022-01678-z,k218b-niriss-soss-go2722-2023-06-01,0
+K2-18 b,Bézard et al. 2022,10.1038/s41550-022-01678-z,k218b-nirspec-g395h-go2722-2023-01-20,0
+K2-18 b,Bézard et al. 2022,10.1038/s41550-022-01678-z,k218b-miri-lrs-go2722-2024-04-25,0
+K2-18 b,Bézard et al. 2022,10.1038/s41550-022-01678-z,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Madhusudhan et al. 2023,10.3847/2041-8213/acf577,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Madhusudhan et al. 2023,10.3847/2041-8213/acf577,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Madhusudhan et al. 2023,10.3847/2041-8213/acf577,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Madhusudhan et al. 2023,10.3847/2041-8213/acf577,k218b-miri-lrs-go2722-2024-04-25,0
+K2-18 b,Madhusudhan et al. 2023,10.3847/2041-8213/acf577,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Madhusudhan et al. 2025,10.3847/2041-8213/adc1c8,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Madhusudhan et al. 2025,10.3847/2041-8213/adc1c8,k218b-niriss-soss-go2722-2023-06-01,0
+K2-18 b,Madhusudhan et al. 2025,10.3847/2041-8213/adc1c8,k218b-nirspec-g395h-go2722-2023-01-20,0
+K2-18 b,Madhusudhan et al. 2025,10.3847/2041-8213/adc1c8,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Madhusudhan et al. 2025,10.3847/2041-8213/adc1c8,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Schmidt et al. 2025,10.3847/1538-3881/ae019a,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Schmidt et al. 2025,10.3847/1538-3881/ae019a,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Schmidt et al. 2025,10.3847/1538-3881/ae019a,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Schmidt et al. 2025,10.3847/1538-3881/ae019a,k218b-miri-lrs-go2722-2024-04-25,0
+K2-18 b,Schmidt et al. 2025,10.3847/1538-3881/ae019a,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Luque et al. 2025,10.1051/0004-6361/202555580,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Luque et al. 2025,10.1051/0004-6361/202555580,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Luque et al. 2025,10.1051/0004-6361/202555580,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Luque et al. 2025,10.1051/0004-6361/202555580,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Luque et al. 2025,10.1051/0004-6361/202555580,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Stevenson et al. 2025,10.3847/1538-3881/ae0338,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Stevenson et al. 2025,10.3847/1538-3881/ae0338,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Stevenson et al. 2025,10.3847/1538-3881/ae0338,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Stevenson et al. 2025,10.3847/1538-3881/ae0338,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Stevenson et al. 2025,10.3847/1538-3881/ae0338,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Pica Ciamarra et al. 2026,10.3847/2041-8213/ae5dcc,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Pica Ciamarra et al. 2026,10.3847/2041-8213/ae5dcc,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Pica Ciamarra et al. 2026,10.3847/2041-8213/ae5dcc,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Pica Ciamarra et al. 2026,10.3847/2041-8213/ae5dcc,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Pica Ciamarra et al. 2026,10.3847/2041-8213/ae5dcc,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Binet et al. 2026,10.3847/2041-8213/ae8c2d,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Binet et al. 2026,10.3847/2041-8213/ae8c2d,k218b-niriss-soss-go2722-2023-06-01,0
+K2-18 b,Binet et al. 2026,10.3847/2041-8213/ae8c2d,k218b-nirspec-g395h-go2722-2023-01-20,0
+K2-18 b,Binet et al. 2026,10.3847/2041-8213/ae8c2d,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Binet et al. 2026,10.3847/2041-8213/ae8c2d,k218b-nirspec-g235h-g395h-go2372-2024-2025,0
+K2-18 b,Hu et al. v2 2026,arxiv:2507.12622,k218b-hst-wfc3-go13665-go14682,0
+K2-18 b,Hu et al. v2 2026,arxiv:2507.12622,k218b-niriss-soss-go2722-2023-06-01,1
+K2-18 b,Hu et al. v2 2026,arxiv:2507.12622,k218b-nirspec-g395h-go2722-2023-01-20,1
+K2-18 b,Hu et al. v2 2026,arxiv:2507.12622,k218b-miri-lrs-go2722-2024-04-25,1
+K2-18 b,Hu et al. v2 2026,arxiv:2507.12622,k218b-nirspec-g235h-g395h-go2372-2024-2025,1
+GJ 1132 b,Diamond-Lowe et al. 2018,10.3847/1538-3881/aac6dd,gj1132b-ldss3c-optical-five-transits,1
+GJ 1132 b,Diamond-Lowe et al. 2018,10.3847/1538-3881/aac6dd,gj1132b-hst-wfc3-transits,0
+GJ 1132 b,Diamond-Lowe et al. 2018,10.3847/1538-3881/aac6dd,gj1132b-nirspec-g395h-two-visits,0
+GJ 1132 b,Diamond-Lowe et al. 2018,10.3847/1538-3881/aac6dd,gj1132b-miri-lrs-dayside,0
+GJ 1132 b,Diamond-Lowe et al. 2018,10.3847/1538-3881/aac6dd,gj1132b-nirspec-g395m-bennett,0
+GJ 1132 b,Swain et al. 2021,10.3847/1538-3881/abe879,gj1132b-ldss3c-optical-five-transits,0
+GJ 1132 b,Swain et al. 2021,10.3847/1538-3881/abe879,gj1132b-hst-wfc3-transits,1
+GJ 1132 b,Swain et al. 2021,10.3847/1538-3881/abe879,gj1132b-nirspec-g395h-two-visits,0
+GJ 1132 b,Swain et al. 2021,10.3847/1538-3881/abe879,gj1132b-miri-lrs-dayside,0
+GJ 1132 b,Swain et al. 2021,10.3847/1538-3881/abe879,gj1132b-nirspec-g395m-bennett,0
+GJ 1132 b,Libby-Roberts et al. 2022,10.3847/1538-3881/ac75de,gj1132b-ldss3c-optical-five-transits,0
+GJ 1132 b,Libby-Roberts et al. 2022,10.3847/1538-3881/ac75de,gj1132b-hst-wfc3-transits,1
+GJ 1132 b,Libby-Roberts et al. 2022,10.3847/1538-3881/ac75de,gj1132b-nirspec-g395h-two-visits,0
+GJ 1132 b,Libby-Roberts et al. 2022,10.3847/1538-3881/ac75de,gj1132b-miri-lrs-dayside,0
+GJ 1132 b,Libby-Roberts et al. 2022,10.3847/1538-3881/ac75de,gj1132b-nirspec-g395m-bennett,0
+GJ 1132 b,May et al. 2023,10.3847/2041-8213/ad054f,gj1132b-ldss3c-optical-five-transits,0
+GJ 1132 b,May et al. 2023,10.3847/2041-8213/ad054f,gj1132b-hst-wfc3-transits,0
+GJ 1132 b,May et al. 2023,10.3847/2041-8213/ad054f,gj1132b-nirspec-g395h-two-visits,1
+GJ 1132 b,May et al. 2023,10.3847/2041-8213/ad054f,gj1132b-miri-lrs-dayside,0
+GJ 1132 b,May et al. 2023,10.3847/2041-8213/ad054f,gj1132b-nirspec-g395m-bennett,0
+GJ 1132 b,Xue et al. 2024,10.3847/2041-8213/ad72e9,gj1132b-ldss3c-optical-five-transits,0
+GJ 1132 b,Xue et al. 2024,10.3847/2041-8213/ad72e9,gj1132b-hst-wfc3-transits,0
+GJ 1132 b,Xue et al. 2024,10.3847/2041-8213/ad72e9,gj1132b-nirspec-g395h-two-visits,0
+GJ 1132 b,Xue et al. 2024,10.3847/2041-8213/ad72e9,gj1132b-miri-lrs-dayside,1
+GJ 1132 b,Xue et al. 2024,10.3847/2041-8213/ad72e9,gj1132b-nirspec-g395m-bennett,0
+GJ 1132 b,Bennett et al. 2025,10.3847/1538-3881/adf198,gj1132b-ldss3c-optical-five-transits,0
+GJ 1132 b,Bennett et al. 2025,10.3847/1538-3881/adf198,gj1132b-hst-wfc3-transits,0
+GJ 1132 b,Bennett et al. 2025,10.3847/1538-3881/adf198,gj1132b-nirspec-g395h-two-visits,1
+GJ 1132 b,Bennett et al. 2025,10.3847/1538-3881/adf198,gj1132b-miri-lrs-dayside,0
+GJ 1132 b,Bennett et al. 2025,10.3847/1538-3881/adf198,gj1132b-nirspec-g395m-bennett,1

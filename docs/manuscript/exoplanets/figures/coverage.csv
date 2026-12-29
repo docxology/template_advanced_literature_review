@@ -1,0 +1,11 @@
+panel,category,value,unit
+catalogue,Transmission,1009,spectrum-file rows
+catalogue,Eclipse,802,spectrum-file rows
+catalogue,Direct Imaging,87,spectrum-file rows
+catalogue,Transmission,345,distinct bibcodes
+catalogue,Eclipse,165,distinct bibcodes
+catalogue,Direct Imaging,38,distinct bibcodes
+screening,Candidate identities,3140,provisional identities
+screening,Second pass,927,incoming records
+screening,Observational leads,503,incoming records
+screening,Included and cited,85,primary works

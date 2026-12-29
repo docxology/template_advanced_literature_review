@@ -4,6 +4,10 @@ This opt-in lane connects a bounded search to a reviewed, source-linked
 observational reader. The default project pipeline continues to replay its
 committed synthetic fixture. The two workflows use separate inputs and outputs.
 
+The [published companion review](exoplanet-claims.md) adds a separate
+claim register to the source and study readers. Use its coverage and
+observation tables to distinguish overlapping analyses.
+
 ## Discover and replay
 
 Prepare the [standalone environment](../../STANDALONE.md#standalone-environment)

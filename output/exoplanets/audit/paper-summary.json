@@ -1,0 +1,219 @@
+{
+  "additional_supplementary": 18,
+  "all_work_ids": 3140,
+  "archive_crosswalk": {
+    "ambiguous": 0,
+    "arxiv_exact_matches": 2,
+    "bibliographic_field_matches": 40,
+    "reviewed_studies": 85,
+    "scope": "Conservative link of reviewed study citations to archived metadata; absence of a match is not proof the archive has no related data.",
+    "unmatched_or_not_enough_evidence": 43
+  },
+  "assessed_pending": 0,
+  "candidate_ids": 3122,
+  "cited_observational_works": 85,
+  "claims": 87,
+  "dataset_groups": 78,
+  "dispositions": {
+    "advance": 718,
+    "alias": 13,
+    "context": 614,
+    "excluded": 1501,
+    "included": 85,
+    "unclear": 209
+  },
+  "included_from_discovery": 70,
+  "observational_works": 85,
+  "retrieval": {
+    "across_runs_exact_doi_union": 2825,
+    "across_runs_exact_id_union": 3137,
+    "diagnostic_probes": {
+      "combined_exact_doi_hit_count": 14,
+      "expanded_exact_doi_hit_count": 10,
+      "new_probe_ids": [
+        "P03"
+      ],
+      "prior_exact_doi_hit_count": 13,
+      "total": 18,
+      "unretrieved_probe_ids": [
+        "P01",
+        "P05",
+        "P06",
+        "P07"
+      ]
+    },
+    "frozen_plan_sha256": "2da4de354f58483af216f46bcdee4d1bae1777c3c13152dce2156640ff3d33d2",
+    "new_runs_exact_doi_union": 2165,
+    "new_runs_exact_id_union": 2360,
+    "new_unique_dois_beyond_prior_capture": 1949,
+    "observations": 2948,
+    "prior_runs_exact_doi_union": 876,
+    "prior_runs_exact_id_union": 1001,
+    "run_summary": {
+      "ads-index": {
+        "diagnostic_dois_hit": 0,
+        "ends_utc": "2026-12-28T19:06:51+00:00",
+        "live_manifest_sha256": "7ec9f5c3f4527677f4fc16fb87b79cc53869390cfe1c4b9ccdb800ee7d868b52",
+        "observations": 0,
+        "provisional_candidate_ids": 0,
+        "query_provider_pairs": 16,
+        "starts_utc": "2026-12-28T19:06:51+00:00",
+        "terminal_status": {
+          "skipped": 16
+        }
+      },
+      "arxiv-recent": {
+        "diagnostic_dois_hit": 4,
+        "ends_utc": "2026-12-28T19:07:39+00:00",
+        "live_manifest_sha256": "ebf9652626f67be83c5f185215da99259c3e3763851487c69a24a690203adf44",
+        "observations": 300,
+        "provisional_candidate_ids": 269,
+        "query_provider_pairs": 12,
+        "starts_utc": "2026-12-28T19:06:51+00:00",
+        "terminal_status": {
+          "capped": 11,
+          "complete": 1
+        }
+      },
+      "crossref-early": {
+        "diagnostic_dois_hit": 0,
+        "ends_utc": "2026-12-28T19:13:15+00:00",
+        "live_manifest_sha256": "73a8da014093c8394e0b243b14e8e9ece81354d62bfb8b2d15d54e26d54f1c5d",
+        "observations": 598,
+        "provisional_candidate_ids": 524,
+        "query_provider_pairs": 8,
+        "starts_utc": "2026-12-28T19:11:10+00:00",
+        "terminal_status": {
+          "capped": 8
+        }
+      },
+      "crossref-middle": {
+        "diagnostic_dois_hit": 1,
+        "ends_utc": "2026-12-28T19:15:38+00:00",
+        "live_manifest_sha256": "987db4db2a2c3b6982c8f839e9e4d4a7f52889ef196a5ec2f0551b7831ceeebc",
+        "observations": 600,
+        "provisional_candidate_ids": 490,
+        "query_provider_pairs": 8,
+        "starts_utc": "2026-12-28T19:13:20+00:00",
+        "terminal_status": {
+          "capped": 8
+        }
+      },
+      "crossref-recent": {
+        "diagnostic_dois_hit": 1,
+        "ends_utc": "2026-12-28T19:11:07+00:00",
+        "live_manifest_sha256": "e58e1b6726f0c55dedc2ae33c20162445ef07cc10affa9d4cb57fdedbc66581c",
+        "observations": 1200,
+        "provisional_candidate_ids": 888,
+        "query_provider_pairs": 16,
+        "starts_utc": "2026-12-28T19:06:51+00:00",
+        "terminal_status": {
+          "capped": 16
+        }
+      },
+      "openalex-recent": {
+        "diagnostic_dois_hit": 6,
+        "ends_utc": "2026-12-28T19:07:15+00:00",
+        "live_manifest_sha256": "af78c8556eaebcba16bba4e358a801549e8254ab41ceeb59651ca29bc030bf3f",
+        "observations": 250,
+        "provisional_candidate_ids": 217,
+        "query_provider_pairs": 10,
+        "starts_utc": "2026-12-28T19:06:51+00:00",
+        "terminal_status": {
+          "capped": 10
+        }
+      }
+    },
+    "scope": "The registered DOI union excludes records without DOI. Provider identities and DOI yields include irrelevant results, alternate manifestations, and unscreened records. Distinct IDs and probe matches are discovery diagnostics. Neither gives observational prevalence or literature recall.",
+    "terminal_query_status_totals": {
+      "capped": 53,
+      "complete": 1,
+      "skipped": 16
+    }
+  },
+  "reviews": {
+    "expanded": 32,
+    "giant": 13,
+    "neptune": 8,
+    "prior edition": 22,
+    "rocky": 12
+  },
+  "round_abstracts": 2177,
+  "round_counts": {
+    "advance": 718,
+    "alias": 13,
+    "context": 604,
+    "exclude": 1486,
+    "included": 34,
+    "unclear": 209
+  },
+  "round_registry": 3064,
+  "scope": {
+    "archive_count_verified": 1898,
+    "archive_reference_doi": "10.3847/PSJ/ade3c2",
+    "arxiv_bibcodes": 3,
+    "column_dictionary": "https://exoplanetarchive.ipac.caltech.edu/docs/atmospheres/atmospheres_columns.html",
+    "count_observed_at_utc": "2026-12-28T19:06:55.899533+00:00",
+    "distinct_facility_labels": 93,
+    "distinct_instrument_labels": 132,
+    "distinct_reference_bibcodes": 517,
+    "distinct_target_names": 293,
+    "earliest_bibcode_year": "2005",
+    "latest_bibcode_year": "2026",
+    "projected_rows": 1898,
+    "provider": "NASA Exoplanet Archive Atmospheric Spectroscopy Table",
+    "retrieved_at_utc": "2026-12-28T19:07:09.251806+00:00",
+    "scope": "File-level metadata snapshot for the archive table. Separate count and projection agreed; the two service requests were not transactional. Related publications, revisions, or observations may share identifiers or data. Bibcode-year strata report publication labels and do not establish observation dates or publication completeness.",
+    "snapshot_files": {
+      "archive-count.csv": {
+        "bytes": 7,
+        "sha256": "77c4b7e29fbfb8ddb315a3bb4dde6b7842b57eece6e3ce0856cf06763573103f"
+      },
+      "archive-projection.csv": {
+        "bytes": 385846,
+        "sha256": "1f9bda96e851f5025c2ecb55cf2c69bce4c99e136910acf10430189817034155"
+      },
+      "frozen-plan.json": {
+        "bytes": 1573,
+        "sha256": "2da4de354f58483af216f46bcdee4d1bae1777c3c13152dce2156640ff3d33d2"
+      }
+    },
+    "spectrum_types": {
+      "Direct Imaging": {
+        "bibcodes": 38,
+        "file_rows": 87,
+        "targets": 28
+      },
+      "Eclipse": {
+        "bibcodes": 165,
+        "file_rows": 802,
+        "targets": 143
+      },
+      "Transmission": {
+        "bibcodes": 345,
+        "file_rows": 1009,
+        "targets": 208
+      }
+    },
+    "unique_file_paths": 1898
+  },
+  "screened": 3140,
+  "second_counts": {
+    "context": 227,
+    "observational": 503,
+    "out of scope": 47,
+    "possible version": 123,
+    "unresolved": 27
+  },
+  "streams": {
+    "ads-index": 0,
+    "arxiv-recent": 269,
+    "crossref-early": 524,
+    "crossref-middle": 490,
+    "crossref-recent": 888,
+    "first-crossref-amendment": 288,
+    "initial-discovery": 735,
+    "openalex-recent": 217
+  },
+  "targets": 37
+}

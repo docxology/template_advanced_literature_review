@@ -1,0 +1,468 @@
+record,added,source_groups,title,source
+S0003,1,G05,Transit and secondary eclipse photometry in the near-infrared,https://arxiv.org/pdf/0705.0215v1
+S0004,2,G09,Water vapour in the atmosphere of a transiting extrasolar planet,https://arxiv.org/pdf/0707.3064v1
+S0005,3,G06,Determining Atmospheric Conditions at the Terminator of the Hot Jupiter HD 209458b,https://arxiv.org/pdf/0803.1054v2
+S0006,3,G06,Rayleigh scattering by H2 in the extrasolar planet HD 209458b,https://arxiv.org/pdf/0805.0595v1
+S0009,3,G06,Atmospheric composition and structure of HD209458b,https://arxiv.org/pdf/0808.3987v1
+S0012,3,,NUV radii of the extrasolar planet HD 209458b,https://arxiv.org/pdf/0810.5273v1
+S0014,5,,Spitzer IRAC Secondary Eclipse Photometry of the Transiting Extrasolar Planet HAT-P-1b,https://arxiv.org/pdf/0911.2218v2
+S0017,4,,Transmission spectroscopy of the sodium ‘D’ doublet in WASP-17b with the VLT★,https://arxiv.org/pdf/1011.4385v4
+S0018,4,,A ground-based Ks-band detection of the thermal emission from the transiting exoplanet WASP-4b,https://arxiv.org/pdf/1104.0041v1
+S0021,4,,INFRARED TRANSMISSION SPECTROSCOPY OF THE EXOPLANETS HD 209458b AND XO-1b USING THE WIDE FIELD CAMERA-3 ON THE HUBBLE SPACE TELESCOPE,https://arxiv.org/pdf/1302.1141v2
+S0023,4,G28,Detection of Carbon Monoxide and Water Absorption Lines in an Exoplanet Atmosphere,https://arxiv.org/pdf/1303.3280v1
+S0028,3,,"Warm ice giant GJ 3470b: I. A flat transmission spectrum indicates a hazy, low-methane, and/or metal-rich atmosphere",https://arxiv.org/pdf/1308.6580v1
+S0030,4,G14,A SYSTEMATIC RETRIEVAL ANALYSIS OF SECONDARY ECLIPSE SPECTRA. III. DIAGNOSING CHEMICAL DISEQUILIBRIUM IN PLANETARY ATMOSPHERES,https://arxiv.org/pdf/1309.6679v1
+S0038,2,G07,Evidence against a strong thermal inversion in HD 209458 b from high-dispersion spectroscopy,https://arxiv.org/pdf/1502.04713v1
+S0039,2,,WASP-80b has a dayside within the T-dwarf range,https://arxiv.org/pdf/1503.08152v1
+S0040,3,,A uniform analysis of HD 209458b Spitzer/IRAC light curves with Gaussian process models,https://arxiv.org/pdf/1504.05942v1
+S0047,5,G23 G39,Spitzer Phase Curve Constraints for WASP-43b at 3.6 and 4.5 microns,https://arxiv.org/pdf/1608.00056v2
+S0049,4,G27,Rayleigh scattering in the transmission spectrum of HAT-P-18b,https://arxiv.org/pdf/1611.06916v2
+S0050,5,G07,A framework to combine low- and high-resolution spectroscopy for the atmospheres of transiting exoplanets,https://arxiv.org/pdf/1612.07008v2
+S0053,3,G20,Search for water vapor in the high-resolution transmission spectrum of HD 189733b in the visible,https://arxiv.org/pdf/1706.00027v1
+S0058,3,,Exoplanet Atmosphere Retrieval from Multifractal Analysis of Secondary Eclipse Spectra,https://arxiv.org/pdf/1710.09870v4
+S0067,3,,The HST PanCET Program: Hints of Na i and Evidence of a Cloudy Atmosphere for the Inflated Hot Jupiter WASP-52b,https://arxiv.org/pdf/1811.00935v1
+S0068,6,,High-Resolution Transit Spectroscopy of Warm Saturns,https://arxiv.org/pdf/1812.02748v1
+S0076,4,,TESS observations of the WASP-121 b phase curve,https://arxiv.org/pdf/1909.03000v2
+S0077,3,,The potassium absorption on HD189733b and HD209458b,https://arxiv.org/pdf/1909.04884v2
+S0086,4,G21 G35,Neutral Cr and V in the atmosphere of ultra hot jupiter WASP-121 b,https://arxiv.org/pdf/2006.05995v1
+S0094,2,,The GAPS Programme at TNG. XXIX. No detection of reflected light from 51 Peg b using optical high-resolution spectroscopy,https://arxiv.org/pdf/2012.10435v3
+S0097,3,,Ground-Based Transmission Spectroscopy with VLT FORS2: Evidence for faculae and clouds in the optical spectrum of the warm Saturn WASP-110b,https://arxiv.org/pdf/2105.06522
+S0100,3,,Stellar surface inhomogeneities as a potential source of the atmospheric signal detected in the K2-18 b transmission spectrum,https://arxiv.org/pdf/2109.14608v1
+S0105,4,,Why is it So Hot in Here? Exploring Population Trends in Spitzer Thermal Emission Observations of Hot Jupiters using Planet-Specific Self-Consistent Atmospheric Models,https://arxiv.org/pdf/2201.02086v1
+S0106,3,,LRG-BEASTS: sodium absorption and Rayleigh scattering in the atmosphere of WASP-94A b using NTT/EFOSC2,https://arxiv.org/pdf/2201.02212v1
+S0113,3,,Doppler-Shifted Alkali D Absorption as Indirect Evidence for Exomoons,https://arxiv.org/pdf/2202.13815v1
+S0115,5,,A Comprehensive Analysis of WASP-17b's Transmission Spectrum from Space-Based Observations,https://arxiv.org/pdf/2203.02434v1
+S0116,4,,Exoplanet atmospheres at high resolution through a modest-size telescope. Fe II in MASCARA-2b and KELT-9b with FIES on the Nordic Optical Telescope,https://arxiv.org/pdf/2203.04969v2
+S0120,4,,More Evidence for Variable Helium Absorption from HD 189733b,https://arxiv.org/pdf/2204.02985v2
+S0122,2,G23,Cloudy and Cloud-free Thermal Phase Curves with PICASO: Applications to WASP-43b,https://arxiv.org/pdf/2204.03545v2
+S0124,21,G20 G21 G35 G37,A survey of sodium absorption in ten giant exoplanets with high-resolution transmission spectroscopy,https://arxiv.org/pdf/2205.01623v2
+S0127,2,,A Temperature Trend for Clouds and Hazes in Exoplanets Atmospheres,https://arxiv.org/pdf/2206.09934v2
+S0130,3,,"X-SHYNE: X-shooter spectra of young exoplanet analogs. I. A medium-resolution 0.65-2.5μm one-shot spectrum of VHS,1256-1257 b",https://arxiv.org/pdf/2207.06622v1
+S0136,3,,Hot Exoplanet Atmospheres Resolved with Transit Spectroscopy (HEARTS): VII. Detection of sodium on the long-transiting inflated sub-Saturn KELT-11 b,https://arxiv.org/pdf/2209.00597
+S0137,3,,Detection of Paschen β absorption in the atmosphere of KELT-9 b: A new window into the atmospheres of ultra-hot Jupiters,https://arxiv.org/pdf/2209.01854v2
+S0138,3,G28,Retrieving C and O Abundance of HR 8799 c by Combining High- and Low-Resolution Data,https://arxiv.org/pdf/2209.15484v3
+S0141,3,,A transmission spectrum of the sub-Earth planet L98-59 b in 1.1-1.7 μm,https://arxiv.org/pdf/2210.10008v1
+S0142,5,G01,The Mantis Network IV: A titanium cold-trap on the ultra-hot Jupiter WASP-121 b,https://arxiv.org/pdf/2210.12847v4
+S0159,7,G36 G43,Robustness Measures for Molecular Detections using High-Resolution Transmission Spectroscopy of Exoplanets,https://arxiv.org/pdf/2303.01496v1
+S0160,2,G38,Origin and extent of the opacity challenge for atmospheric retrievals of WASP-39 b,https://arxiv.org/pdf/2303.03383v2
+S0161,2,,Tentative detection of titanium oxide in the atmosphere of WASP-69 b with a 4m ground-based telescope,https://arxiv.org/pdf/2303.13202v1
+S0162,3,,Thermal emission from the hot Jupiter WASP-103 b in J and Ks bands,https://arxiv.org/pdf/2303.13732v2
+S0165,3,G38,Detection of carbon monoxide's 4.6 micron fundamental band structure in WASP-39b's atmosphere with JWST NIRSpec G395H,https://arxiv.org/pdf/2304.11994v1
+S0169,3,G23,Testing 2D temperature models in Bayesian retrievals of atmospheric properties from hot Jupiter phase curves,https://arxiv.org/pdf/2305.10249v2
+S0173,11,G27,Featureless transmission spectra of 12 giant exoplanets observed by GTC/OSIRIS,https://arxiv.org/pdf/2305.19441v1
+S0184,3,,ExoGemS Detection of a Metal Hydride in an Exoplanet Atmosphere,https://arxiv.org/pdf/2307.06242v1
+S0185,4,,Atmospheric composition of WASP-85Ab with ESPRESSO/VLT observations,https://arxiv.org/pdf/2307.09577v1
+S0188,3,,CUTE reveals escaping metals in the upper atmosphere of the ultra-hot Jupiter WASP-189b,https://arxiv.org/pdf/2308.05726v1
+S0189,4,,Potential Atmospheric Compositions of TRAPPIST-1 c constrained by JWST/MIRI Observations at 15 μm,https://arxiv.org/pdf/2308.05899v1
+S0194,3,G38,Detection of Carbon Monoxide in the Atmosphere of WASP-39b Applying Standard Cross-Correlation Techniques to JWST NIRSpec G395H Data,https://arxiv.org/pdf/2309.00036v1
+S0197,3,,Spectral Retrieval with JWST Photometric data: a Case Study for HIP 65426 b,https://arxiv.org/pdf/2310.00089v1
+S0199,3,,Characterizing the Near-infrared Spectra of Flares from TRAPPIST-1 During JWST Transit Spectroscopy Observations,https://arxiv.org/pdf/2310.03792v1
+S0209,5,,Coupling haze and cloud microphysics in WASP-39b's atmosphere based on JWST observations,https://arxiv.org/pdf/2311.07365v1
+S0215,3,G35,Searching for NLTE effects in the high-resolution transmission spectrum of WASP-121 b with Cloudy for Exoplanets,https://arxiv.org/pdf/2402.19352v1
+S0224,4,,ATMOSPHERIX: III- Estimating the C/O ratio and molecular dynamics at the limbs of WASP-76 b with SPIRou,https://arxiv.org/pdf/2403.19434v1
+S0225,4,,The phase curve of the ultra-hot Jupiter WASP-167b as seen by TESS,https://arxiv.org/pdf/2403.19468
+S0229,5,,A Population Analysis of 20 Exoplanets Observed from Optical to Near-infrared Wavelengths with the Hubble Space Telescope: Evidence for Widespread Stellar Contamination,https://arxiv.org/pdf/2404.15505v3
+S0230,3,G36,Revealing H₂O dissociation in WASP-76 b through combined high- and low-resolution transmission spectroscopy,https://arxiv.org/pdf/2405.01933v1
+S0233,4,,JWST-TST High Contrast: JWST/NIRCam observations of the young giant planet β Pic b,https://arxiv.org/pdf/2405.18422v2
+S0234,2,,Exoplanet Aeronomy: A Case Study of WASP-69b's Variable Thermosphere,https://arxiv.org/pdf/2405.19177v1
+S0235,3,,HST SHEL: Enabling Comparative Exoplanetology with HST/STIS,https://arxiv.org/html/2405.20361v1
+S0237,2,,Debris Disks can Contaminate Mid-Infrared Exoplanet Spectra: Evidence for a Circumstellar Debris Disk around Exoplanet Host WASP-39,https://arxiv.org/pdf/2406.02305v1
+S0243,4,,"PEPSI Investigation, Retrieval, and Atlas of Numerous Giant Atmospheres (PIRANGA). I. The Ubiquity of Fe I Emission and Inversions in Ultra Hot Jupiter Atmospheres",https://arxiv.org/pdf/2407.09643v2
+S0246,4,,SPECtrophotometer for TRansmission spectroscopy of exoplanets (SPECTR),https://arxiv.org/pdf/2407.21268v1
+S0249,3,G02,A Comprehensive Analysis Spitzer 4.5 μm Phase Curve of Hot Jupiters,https://arxiv.org/pdf/2408.13308v1
+S0255,4,,JWST/NIRISS and HST: Exploring the improved ability to characterise exoplanet atmospheres in the JWST era,https://arxiv.org/pdf/2409.17042v1
+S0257,3,G37,Redshifted Sodium Transient near Exoplanet Transit,https://arxiv.org/pdf/2409.19844v1
+S0260,4,,JWST-TST DREAMS: A Super-Solar Metallicity in WASP-17 b Dayside Atmosphere from NIRISS SOSS Eclipse Spectroscopy,https://arxiv.org/pdf/2410.08149v1
+S0262,3,,Possible Carbon Dioxide Above the Thick Aerosols of GJ 1214 b,https://arxiv.org/pdf/2410.10183v1
+S0263,4,,"Disequilibrium Chemistry, Diabatic Thermal Structure, and Clouds in the Atmosphere of COCONUTS-2b",https://arxiv.org/pdf/2410.10939v2
+S0264,4,,The HUSTLE Program: The UV to Near-Infrared HST WFC3/UVIS G280 Transmission Spectrum of WASP-127b,https://arxiv.org/pdf/2410.17368v1
+S0265,5,,The Roasting Marshmallows Program with IGRINS on Gemini South II -- WASP-121 b has super-stellar C/O and refractory-to-volatile ratios,https://arxiv.org/pdf/2410.19017v1
+S0266,4,,"Implementation of Aerosol Mie Scattering in POSEIDON with Application to the hot Jupiter HD 189733 b's Transmission, Emission, and Reflected Light Spectrum",https://arxiv.org/html/2410.19253v1
+S0269,3,,The GAPS programme at TNG: LXVI. A homogeneous search for Na I and its possible variability in ten gas giant exoplanets,https://arxiv.org/pdf/2412.04330v2
+S0270,3,,Population-level Hypothesis Testing with Rocky Planet Emission Data: A Tentative Trend in the Brightness Temperatures of M-Earths,https://arxiv.org/pdf/2412.06573v3
+S0272,2,,Stellar Contamination Correction Using Back-to-Back Transits of TRAPPIST-1 b and c,https://arxiv.org/pdf/2412.16541v1
+S0273,4,,"TOI-421 b: A Hot Sub-Neptune with a Haze-Free, Low Mean Molecular Weight Atmosphere",https://arxiv.org/pdf/2501.01498v1
+S0274,2,,Tracing the Winds: A Uniform Interpretation of Helium Escape in Exoplanets from Archival Spectroscopic Observations,https://arxiv.org/pdf/2501.03998v2
+S0280,4,,GEMS JWST: Transmission spectroscopy of TOI-5205b reveals significant stellar contamination and a metal-poor atmosphere,https://arxiv.org/pdf/2502.06966v3
+S0282,4,,Exploring the atmosphere of GJ 1132 b with CRIRES+,https://arxiv.org/pdf/2502.19932v1
+S0283,3,,Thermal Phase Curves in Hot Gas Giant Exoplanets Exhibit a Complex Dependence on Planetary Properties,https://arxiv.org/pdf/2503.00208v1
+S0284,3,,Ground-Based Reconnaissance Observations of 21 Exoplanet Atmospheres with the Exoplanet Transmission Spectroscopy Imager,https://arxiv.org/pdf/2503.03930v1
+S0289,3,,Helium escape signatures are generally strongest during younger ages but this age dependence is lost in the diversity of observed exoplanets,https://arxiv.org/pdf/2504.02578v2
+S0300,3,,Far-ultraviolet flares and variability of the young M dwarf AU Mic: a non-detection of planet c in transit at Lyman-alpha,https://arxiv.org/html/2505.17197v1
+S0302,3,G50,"JWST NIRISS Transmission Spectroscopy of the Super-Earth GJ 357b, a Favourable Target for Atmospheric Retention",https://arxiv.org/html/2505.24462v1
+S0304,3,,Hubble's Multi-Year Search for Exospheres in the TRAPPIST-1 System Reveals Frequent Microflares,https://arxiv.org/html/2506.12140v1
+S0306,5,,Uniform Reanalysis of JWST MIRI 15 μm Exoplanet Eclipse Observations Using Frame-normalized Principal Component Analysis,https://arxiv.org/html/2507.02052v2
+S0310,3,,Hydride ion continuum hides absorption signatures in the NIRPS near-infrared transmission spectrum of the ultra-hot gas giant WASP-189b,https://arxiv.org/html/2507.21229v1
+S0311,3,,Quantifying thermal water dissociation in the dayside photosphere of WASP-121 b using NIRPS,https://arxiv.org/html/2508.06626v1
+S0314,3,,Modeling tails of escaping gas in exoplanet atmospheres with Harmonica,https://arxiv.org/html/2508.14846v1
+S0321,4,,"Volcanic Satellites Tidally Venting Na, K, SO2 in Optical & Infrared Light",https://arxiv.org/html/2509.08349v1
+S0331,3,,The Atmospheric Composition of Sub-Neptune K2-18 b and Implications for its Formation,https://arxiv.org/html/2510.18098v1
+S0333,4,,Horizontal and vertical exoplanet thermal structure from a JWST spectroscopic eclipse map,https://arxiv.org/html/2510.24708v1
+S0337,4,G53,The atmospheric composition of TOI-270 d,https://arxiv.org/html/2511.13830v1
+S0338,4,,The KPF SURFS-UP Survey I: Transmission Spectroscopy of WASP-76 b,https://arxiv.org/html/2511.14175v2
+S0341,4,,TESS phase curve of ultra-hot Jupiter WASP-189 b,https://arxiv.org/html/2512.05175v1
+S0351,3,,The effect of JWST/NIRSpec data reduction on the retrieval of WASP-39b atmospheric properties,https://arxiv.org/html/2602.06722v2
+S0354,3,G10,Atmospheric constraints on GJ 1214 b from CRIRES+ and prospects for characterisation with ANDES,https://arxiv.org/html/2602.14343v1
+S0355,4,,Possible stratospheric emission in the warm Neptune GJ 436 b from high-resolution spectroscopy,https://arxiv.org/html/2602.17777v1
+S0357,4,,Ground-based Atmospheric Characterization of Super-Earth L 98-59 d at High Spectral Resolution,https://arxiv.org/html/2603.02209v2
+S0358,4,,Connecting JWST Silicate Cloud Observations to Exoplanet Cloud Microphysics with Nimbus,https://arxiv.org/html/2603.13167v1
+S0364,5,,Information content of JWST transmission spectroscopy of the exoplanet HAT-P-12b from the optical to the mid-infrared,https://arxiv.org/html/2604.01219v1
+S0366,3,,The Transit Timing and Transmission Spectrum of Hot Jupiter WASP-43 b from a decade of Multi-band Transit Follow-up Observations,https://arxiv.org/html/2604.05907v1
+S0371,4,G51,The Days Drag On on WASP-121 b: Interpreting its NIRISS Spectroscopic Phase Curve with General Circulation Models,https://arxiv.org/html/2605.01589v1
+S0374,4,,A Hycean Interpretation of K2-18b Supported by Photochemical Atmospheric Compositional,https://arxiv.org/html/2605.17803v1
+S0376,3,G52,Next-generation Exo-REM atmospheric models: application to VHS 1256 b to emulate patchy clouds,https://arxiv.org/html/2605.29070v1
+S0378,3,G03,Reinterpreting the JWST Observations of 55 Cancri e with a Non-Grey General Circulation Model,https://arxiv.org/html/2606.12116v1
+S0380,5,G51 G55,The panchromatic JWST dayside spectrum of WASP-121 b reveals a refractory-rich formation,https://arxiv.org/html/2606.21855v1
+S0382,4,G13 G53,The Mid-Infrared Transmission Spectrum of the Temperate Sub-Neptune TOI-270 d,https://arxiv.org/html/2607.00950v1
+S0386,7,G54,Helium escaping from the atmosphere of a nearby rocky exoplanet orbiting in a habitable zone,https://arxiv.org/html/2607.14326v1
+S0387,6,,Atmospheric retrieval evidence for water isotopologue HDO on exoplanet WASP-39b,https://arxiv.org/html/2607.19579v1
+S0392,5,G52,"The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems VIII: patchy forsterite and enstatite clouds in the atmosphere of VHS 1256 b, retrieval lessons learned and outlook to the future",https://arxiv.org/html/2608.06583v1
+S0400,3,,JWST color sequence of transiting exoplanets and directly imaged substellar objects,https://arxiv.org/html/2608.25993v1
+S0404,4,,The asymmetric limbs of HD 209458 b observed with JWST NIRCam F322W2/F444W,https://arxiv.org/html/2609.16834v1
+S0406,2,,Revealing the Shiny Nature of Lava Worlds: Small Planet Phase Curves with TESS,https://arxiv.org/html/2609.26874v1
+S0409,2,,Detecting atmospheres in the presence of stellar contamination: an empirically calibrated framework applied to four JWST/NIRSpec PRISM transits of TRAPPIST-1c,https://arxiv.org/html/2609.37722v1
+S0416,2,,The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems IX: A Multi-Wavelength Framework for Source Characterization in JWST Coronagraphic Imaging of the HIP 65426 System,https://arxiv.org/html/2611.07034v1
+S0417,3,,Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content,https://arxiv.org/html/2611.18835v1
+S0420,5,,A comparative analysis of the presence of haze in sub-Neptunes observed with JWST,https://arxiv.org/html/2611.32950v1
+S0423,2,,The Spitzer Hot Jupiter Phase Curve Population in the Context of a Large GCM Grid,https://arxiv.org/html/2612.18427v1
+S0430,2,,Infrared Observations during the Secondary Eclipse of HD 209458b. I. 3.6 Micron Occultation Spectroscopy Using the Very Large Telescope,https://arxiv.org/html/astro-ph/0210612v1
+S0776,3,,A Joint Retrieval on the High- and Low-resolution Transmission Spectra of the Hot Jupiter WASP-62b,https://pmo.cas.cn/xscbw/twxb/xbll/2026_67/2026_67_5/202610/P020261010778273939774.pdf
+S0947,2,,Searching for the secondary eclipse of CoRoT-Exo-2b and its transit timing variations,https://arxiv.org/pdf/0807.4828
+S0950,2,,NICMOS spectroscopy of HD 189733b,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/50BE0E9AE67E0B04C90BAD075CEA7CE7/S1743921311020096a.pdf/div-class-title-nicmos-spectroscopy-of-hd-189733b-div.pdf
+S0954,2,,Exoplanet Transit Spectroscopy of Hot Jupiters Using HST/WFC3,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/393EFB63EA2843827D2CEAECF365DD29/S1743921313008533a.pdf/div-class-title-exoplanet-transit-spectroscopy-of-hot-jupiters-using-hst-wfc3-div.pdf
+S1010,2,,The signature of hot hydrogen in the atmosphere of the extrasolar planet HD 209458b.,https://ndownloader.figshare.com/files/56948924
+S1017,2,,A ground-based near-infrared emission spectrum of the exoplanet HD 189733b.,https://arxiv.org/pdf/1002.2453
+S1026,3,,A complex structure of escaping helium spanning more than half the orbit of the ultra-hot Jupiter WASP-121 b,https://arxiv.org/pdf/2510.09809
+S1035,2,,A benchmark JWST near-infrared spectrum for the exoplanet WASP-39 b,https://arxiv.org/pdf/2407.13893
+S1043,3,,Early Release Science of the exoplanet WASP-39b with JWST NIRCam,https://arxiv.org/pdf/2211.10489
+S1044,2,,Early Release Science of the exoplanet WASP-39b with JWST NIRSpec G395H,https://arxiv.org/pdf/2211.10488
+S1045,2,,Early Release Science of the exoplanet WASP-39b with JWST NIRISS,https://arxiv.org/pdf/2211.10493
+S1046,3,,Early Release Science of the exoplanet WASP-39b with JWST NIRSpec PRISM,https://arxiv.org/pdf/2211.10487
+S1047,2,,A broadband thermal emission spectrum of the ultra-hot Jupiter WASP-18b,https://arxiv.org/pdf/2301.08192
+S1083,2,,The secondary eclipse of the transiting exoplanet CoRoT-2b,https://arxiv.org/pdf/0906.2814
+S1086,2,,Transit spectrophotometry of the exoplanet HD 189733b: II. NewSpitzerobservations at 3.6 μm,https://insu.hal.science/insu-03646079v1/file/aa13093-09.pdf
+S1088,2,,Bright optical day-side emission from extrasolar planet CoRoT-2b,https://arxiv.org/pdf/0909.4080
+S1092,3,G06 G46,"The upper atmosphere of the exoplanet HD 209458 b revealed by the sodium D lines: Temperature-pressure profile, ionization layer, and thermosphere",https://arxiv.org/pdf/1012.5938
+S1093,2,,High-resolution spectroscopic search for the thermal emission of the extrasolar planet HD 217107 b,https://arxiv.org/pdf/1103.3039
+S1094,2,,The GROUSE project: II. Detection of theKs-band secondary eclipse of exoplanet HAT-P-1b,https://arxiv.org/pdf/1103.0035
+S1102,4,,Ground-based detection of calcium and possibly scandium and hydrogen in the atmosphere of HD 209458b,https://arxiv.org/pdf/1306.5475
+S1103,2,,Towards consistent mapping of distant worlds: secondary-eclipse scanning of the exoplanet HD 189733b,https://arxiv.org/pdf/1202.3829
+S1104,3,G24,Temporal variations in the evaporating atmosphere of the exoplanet HD 189733b,https://arxiv.org/pdf/1206.6274
+S1105,3,,Hubble Space Telescope detection of oxygen in the atmosphere of exoplanet HD 189733b,https://arxiv.org/pdf/1303.4232
+S1106,4,,Detection of carbon monoxide in the high-resolution day-side spectrum of the exoplanet HD 189733b,https://arxiv.org/pdf/1304.4014
+S1108,5,G24,3D model of hydrogen atmospheric escape from HD 209458b and HD 189733b: radiative blow-out and stellar wind interactions,https://arxiv.org/pdf/1308.0561
+S1110,3,,Magnesium in the atmosphere of the planet HD 209458 b: observations of the thermosphere-exosphere transition region,https://arxiv.org/pdf/1310.8104
+S1111,2,,The GTC exoplanet transit spectroscopy survey: I. OSIRIS transmission spectroscopy of the short period planet WASP-43b,https://arxiv.org/pdf/1401.3692
+S1112,3,,Carbon monoxide and water vapor in the atmosphere of the non-transiting exoplanet HD 179949 b,https://scholarlypublications.universiteitleiden.nl/download/1887/52005/1?col=81522199370002711
+S1113,2,,Regaining the FORS: optical ground-based transmission spectroscopy of the exoplanet WASP-19b with VLT+FORS2,https://pureadmin.qub.ac.uk/ws/files/141169714/Regaining_the_FORS_optical_ground_based_transmission_spectroscopy_of_the_exoplanet_WASP_19b_with_VLT_FORS2.pdf
+S1114,2,,The GTC exoplanet transit spectroscopy survey: II. An overly large Rayleigh-like feature for exoplanet TrES-3b,https://arxiv.org/pdf/1510.04988
+S1115,2,,Interpreting the photometry and spectroscopy of directly imaged planets: a new atmospheric model applied toβPictoris b and SPHERE observations,https://arxiv.org/pdf/1504.04876
+S1117,2,,The GTC exoplanet transit spectroscopy survey: IV. Confirmation of the flat transmission spectrum of HAT-P-32b,https://arxiv.org/pdf/1604.06041
+S1118,2,,FORS2 observes a multi-epoch transmission spectrum of the hot Saturn-mass exoplanet WASP-49b,https://arxiv.org/pdf/1512.06698
+S1121,4,G20,Effect of the stellar absorption line centre-to-limb variation on exoplanet transmission spectrum observations,https://arxiv.org/pdf/1703.07585
+S1122,3,,The GTC exoplanet transit spectroscopy survey: V. A spectrally-resolved Rayleigh scattering slope in GJ 3470b,https://arxiv.org/pdf/1703.01817
+S1123,3,,The GTC exoplanet transit spectroscopy survey: VI. Detection of sodium in WASP-52b’s cloudy atmosphere,https://arxiv.org/pdf/1703.06716
+S1124,2,,The GTC exoplanet transit spectroscopy survey: VII. An optical transmission spectrum of WASP-48b,https://arxiv.org/pdf/1707.03345
+S1125,2,,The GTC exoplanet transit spectroscopy survey: VIII. Flat transmission spectrum for the warm gas giant WASP-80b,https://ora.ox.ac.uk/objects/uuid:305dc387-239b-44d1-bdb2-6cca5f4cb380/files/m350a44bde82a0733626aa9454c74a774
+S1127,2,,Exoplanet atmospheres with GIANO: I. Water in the transmission spectrum of HD 189 733 b,https://scholarlypublications.universiteitleiden.nl/download/1887/70306/1?col=81522199370002711
+S1131,3,,An optical transmission spectrum of the ultra-hot Jupiter WASP-33 b: First indication of aluminum oxide in an exoplanet,https://arxiv.org/pdf/1811.02573.pdf
+S1132,2,,The GTC exoplanet transit spectroscopy survey: X. Stellar spots versus Rayleigh scattering: the case of HAT-P-11b,https://arxiv.org/pdf/1812.10154
+S1136,2,,Search for gas from the disintegrating rocky exoplanet K2-22b,https://scholarlypublications.universiteitleiden.nl/download/1887/83520/1?col=81522199370002711
+S1138,2,,Water vapor detection in the transmission spectra of HD 209458 b with the CARMENES NIR channel,https://scholarlypublications.universiteitleiden.nl/download/1887/84548/1?col=81522199370002711
+S1139,2,G21 G22 G35,Hot Exoplanet Atmospheres Resolved with Transit Spectroscopy (HEARTS): III. Atmospheric structure of the misaligned ultra-hot Jupiter WASP-121b,https://scholarlypublications.universiteitleiden.nl/download/1887/3133734/1?col=81522199370002711
+S1140,2,,Wind of change: retrieving exoplanet atmospheric winds from high-resolution spectroscopy,https://scholarlypublications.universiteitleiden.nl/download/1887/3133732/1?col=81522199370002711
+S1141,3,,HST/STIS transmission spectrum of the ultra-hot Jupiter WASP-76 b confirms the presence of sodium in its atmosphere,https://arxiv.org/pdf/2003.06424
+S1142,2,,Modelling the He I triplet absorption at 10 830 Å in the atmosphere of HD 209458 b,https://scholarlypublications.universiteitleiden.nl/download/1887/3133938/1?col=81522199370002711
+S1143,4,,Aluminium oxide in the atmosphere of hot Jupiter WASP-43b,https://arxiv.org/pdf/2004.13679
+S1145,3,,The GTC exoplanet transit spectroscopy survey: XI. Possible detection of Rayleigh scattering in the atmosphere of the Saturn-mass planet WASP-69b,https://arxiv.org/pdf/2007.02741
+S1146,5,G21 G22 G35,Hot Exoplanet Atmospheres Resolved with Transit Spectroscopy (HEARTS): IV. A spectral inventory of atoms and molecules in the high-resolution transmission spectrum of WASP-121 b,https://arxiv.org/html/2006.11308v1
+S1147,2,,MIRACLES: atmospheric characterization of directly imaged planets and substellar companions at 4–5 μm,https://scholarlypublications.universiteitleiden.nl/download/1887/3133698/1?col=81522199370002711
+S1152,3,,Implementation of disequilibrium chemistry to spectral retrieval code ARCiS and application to 16 exoplanet transmission spectra: Indication of disequilibrium chemistry for HD 209458b and WASP-39b,https://arxiv.org/html/2110.13443v1
+S1156,2,,Detection of iron emission lines and a temperature inversion on the dayside of the ultra-hot Jupiter KELT-20b,https://scholarlypublications.universiteitleiden.nl/download/1887/3515371/1?col=81522199370002711
+S1158,4,,Exoplanet Atmosphere Retrievals in 3D Using Phase Curve Data with ARCiS: Application to WASP-43b,https://arxiv.org/pdf/2206.09738
+S1163,2,,"Phase curve and geometric albedo of WASP-43b measured with CHEOPS, TESS, and HST WFC3/UVIS",https://scholarlypublications.universiteitleiden.nl/download/1887/3561300/1?col=81522199370002711
+S1164,4,G29,Detection of barium in the atmospheres of the ultra-hot gas giants WASP-76b and WASP-121b: Together with new detections of Co and Sr+ on WASP-121b,https://arxiv.org/pdf/2210.06892
+S1166,2,G01,The Mantis Network: IV. A titanium cold trap on the ultra-hot Jupiter WASP-121 b,https://arxiv.org/html/2210.12847v1
+S1174,2,,Spitzer thermal phase curve of WASP-121 b,https://research.chalmers.se/publication/537246/file/537246_Fulltext.pdf
+S1176,2,,Constraining the formation of WASP-39b using JWST transit spectroscopy,https://research.chalmers.se/publication/541739/file/541739_Fulltext.pdf
+S1177,4,,Retrieval of the dayside atmosphere of WASP-43b with CRIRES +,https://arxiv.org/pdf/2307.11627
+S1178,3,,Time-resolved transmission spectroscopy of the ultra-hot Jupiter WASP-189 b,https://arxiv.org/html/2308.04523v1
+S1180,3,,Small but mighty: High-resolution spectroscopy of ultra-hot Jupiter atmospheres with compact telescopes,https://arxiv.org/pdf/2308.05149
+S1182,2,,Imaging detection of the inner dust belt and the four exoplanets in the HR 8799 system with JWST’s MIRI coronagraph,https://scholarlypublications.universiteitleiden.nl/download/1887/4179518/1?col=81522199370002711
+S1183,5,G13,Possible Hycean conditions in the sub-Neptune TOI-270 d,https://arxiv.org/pdf/2403.03244
+S1184,2,,Asymmetry in the atmosphere of the ultra-hot Jupiter WASP-76 b,https://scholarlypublications.universiteitleiden.nl/download/1887/4179852/1?col=81522199370002711
+S1186,4,,Information content of JWST spectra of WASP-39b,https://arxiv.org/html/2405.02656v1
+S1189,3,,Four-of-a-kind? Comprehensive atmospheric characterisation of the HR 8799 planets with VLTI/GRAVITY,https://scholarlypublications.universiteitleiden.nl/download/1887/4209384/1?col=81522199370002711
+S1190,2,G30,ESPRESSO reveals blueshifted neutral iron emission lines on the dayside of WASP-76 b,https://arxiv.org/pdf/2409.13519
+S1191,2,,The role of cloud particle properties in the WASP-39b transmission spectrum based on JWST/NIRSpec observations,https://arxiv.org/html/2501.17728v1
+S1193,2,,"Detection of CO 2, CO, and H 2 O in the atmosphere of the warm sub-Saturn HAT-P-12 b",https://scholarlypublications.universiteitleiden.nl/download/1887/4291202/1?col=81522199370002711
+S1194,2,,Dark skies of the slightly eccentric WASP-18 b from its optical-to-infrared dayside emission,https://scholarlypublications.universiteitleiden.nl/download/1887/4291260/1?col=81522199370002711
+S1197,2,,"Retrieved atmospheric properties of the sub-stellar object VHS 1256 b with HST, VLT, and JWST spectra",https://arxiv.org/html/2409.08254v1
+S1198,3,G29,Titanium chemistry of WASP-121 b with ESPRESSO in 4-UT mode,https://arxiv.org/pdf/2502.12262
+S1205,2,G13,Competing chemical signatures in the atmosphere of TOI-270 d: Inference of sulfur and carbon chemistry,https://arxiv.org/html/2504.13039v2
+S1206,6,G30,"The GAPS Programme at TNG: LXIX. The dayside of WASP-76 b revealed by GIANO-B, HARPS-N, and ESPRESSO: Evidence of 3D atmospheric effects",https://arxiv.org/pdf/2507.19299
+S1208,4,,"Atmospheric composition and circulation of the ultra-hot Jupiter WASP-121b with joint NIRPS, HARPS and CRIRES+ transit spectroscopy",https://arxiv.org/html/2509.00151v1
+S1212,3,,Investigating aerosols as a way to reconcile K2-18 b JWST MIRI and NIRISS/NIRSpec observations,https://arxiv.org/pdf/2509.13932
+S1214,3,,Thermal emission spectra of the ultra-hot Jupiter WASP-33 b,https://arxiv.org/pdf/2601.21072
+S1215,4,G10,Cloudy with a chance of metals: Indications of CO 2 in the atmosphere of GJ 1214 b from high-resolution K-band spectroscopy,https://arxiv.org/html/2604.15292v1
+S1216,2,,"The atmosphere of K2-18 b: The role of hazes, clouds, and photoelectrons",https://kclpure.kcl.ac.uk/ws/files/391895482/TheAtmosphere_Lavvas_GoldVoR.pdf
+S1218,3,,The breaking of cold traps and onset of titanium in ultra-hot Jupiter atmospheres: WASP-189b in context,https://arxiv.org/pdf/2606.15934
+S1219,15,,Searching for molecular signatures in 14 transiting exoplanets with SPIRou,https://arxiv.org/html/2603.17574v1
+S1220,5,,Native-resolution retrievals of VHS 1256-1257 b spanning the JWST/NIRSpec wavelength range: Chemical composition of a partially cloudy atmosphere,https://arxiv.org/pdf/2607.00952
+S1227,2,,Searching for helium in the exosphere of HD 209458b,https://hal.science/hal-03801445v1/file/aa3416.pdf
+S1232,3,,Rayleigh scattering in the transit spectrum of HD 189733b,https://arxiv.org/pdf/0802.3228
+S1233,2,,Ground-based detection of sodium in the transmission spectrum of exoplanet HD 209458b,https://arxiv.org/pdf/0805.0789
+S1234,2,G46,TiO and VO broad band absorption features in the optical spectrum of the atmosphere of the hot-Jupiter HD 209458b,https://arxiv.org/pdf/0809.1865
+S1235,3,,Ground-based sf K-band detection of thermal emission from the exoplanet TrES-3b,https://arxiv.org/pdf/0901.1878
+S1236,3,,Ground-based secondary eclipse detection of the very-hot Jupiter OGLE-TR-56b,https://arxiv.org/pdf/0901.1876
+S1404,3,,A precise metallicity and carbon-to-oxygen ratio for a warm giant exoplanet from its panchromatic JWST emission spectrum,https://arxiv.org/pdf/2506.01800
+S1426,2,,An Upper Limit on the Reflected Light from the Planet Orbiting the Star τ Bootis,https://iopscience.iop.org/article/10.1086/312234/pdf
+S1433,2,,A Search for CO Absorption in the Transmission Spectrum of HD 209458b,https://arxiv.org/pdf/astro-ph/0205246
+S1439,3,,Detection of Oxygen and Carbon in the Hydrodynamically Escaping Atmosphere of the Extrasolar Planet HD 209458b,https://arxiv.org/pdf/astro-ph/0401457
+S1440,3,,A New Search for Carbon Monoxide Absorption in the Transmission Spectrum of the Extrasolar Planet HD 209458b,https://arxiv.org/pdf/astro-ph/0412436
+S1441,4,,Detection of Thermal Emission from an Extrasolar Planet,https://arxiv.org/pdf/astro-ph/0503457
+S1444,3,,Strong Infrared Emission from the Extrasolar Planet HD 189733b,https://arxiv.org/pdf/astro-ph/0602443
+S1450,2,,A Spitzer Spectrum of the Exoplanet HD 189733b,https://arxiv.org/pdf/astro-ph/0702494
+S1452,2,,Identification of Absorption Features in an Extrasolar Planet Atmosphere,https://arxiv.org/pdf/0704.1114
+S1453,3,,A Ground‐based Search for Thermal Emission from the Exoplanet TrES‐1,https://arxiv.org/pdf/0705.4288
+S1454,3,G08 G09,A Spitzer Search for Water in the Transiting Exoplanet HD 189733b,https://arxiv.org/pdf/0709.0576
+S1455,2,,The Mid‐Infrared Spectrum of the Transiting Exoplanet HD 209458b,https://arxiv.org/pdf/astro-ph/0702593
+S1456,3,G45,Exoplanet HD 209458b: Inflated Hydrogen Atmosphere but No Sign of Evaporation,https://arxiv.org/pdf/0711.1432
+S1457,2,G08 G09,Primary Transit of the Planet HD 189733b at 3.6 and 5.8 μm,https://arxiv.org/pdf/0711.2142
+S1458,2,,Sodium Absorption from the Exoplanetary Atmosphere of HD 189733b Detected in the Optical Transmission Spectrum,https://arxiv.org/pdf/0712.0761
+S1459,3,G47,On the Presence of Water and Global Circulation in the Transiting Planet HD 189733b,https://arxiv.org/pdf/0802.0854
+S1463,3,G46,Hubble Space Telescope STIS Optical Transit Transmission Spectra of the Hot Jupiter HD 209458b,https://arxiv.org/pdf/0802.3864
+S1464,4,,Thermal Emission of Exoplanet XO‐1b,https://arxiv.org/pdf/0805.2418
+S1465,6,G47 G48,The Broadband Infrared Emission Spectrum of the Exoplanet HD 189733b,https://arxiv.org/pdf/0802.0845
+S1467,2,G45,"Spectral, Spatial, and Time Properties of the Hydrogen Nebula around Exoplanet HD 209458b",https://arxiv.org/pdf/0807.3796
+S1474,4,,A Comprehensive Study of Kepler Phase Curves and Secondary Eclipses: Temperatures and Albedos of Confirmed Kepler Giant Planets,https://arxiv.org/pdf/1404.4348
+S1475,3,,THE TRANSIT LIGHT CURVE PROJECT. VIII. SIX OCCULTATIONS OF THE EXOPLANET TrES-3,https://arxiv.org/pdf/0804.2479
+S1476,4,,"NEAR-INFRARED THERMAL EMISSION FROM WASP-12b: DETECTIONS OF THE SECONDARY ECLIPSE INKs,H, ANDJ",https://arxiv.org/pdf/1009.0071
+S1478,7,G48,MULTIWAVELENGTH CONSTRAINTS ON THE DAY-NIGHT CIRCULATION PATTERNS OF HD 189733b,https://arxiv.org/pdf/0802.1705
+S1479,5,,MOLECULAR SIGNATURES IN THE NEAR-INFRARED DAYSIDE SPECTRUM OF HD 189733b,https://arxiv.org/pdf/0812.1844
+S1480,6,,DETECTION OF A TEMPERATURE INVERSION IN THE BROADBAND INFRARED EMISSION SPECTRUM OF TrES-4,https://arxiv.org/pdf/0810.0021
+S1482,4,,HST /NICMOS DETECTION OF HR 8799 b IN 1998,https://arxiv.org/pdf/0902.3247
+S1483,3,,NEAR-INFRARED TRANSIT PHOTOMETRY OF THE EXOPLANET HD 149026b,https://arxiv.org/pdf/0902.1542
+S1484,3,,"NONDETECTION OF POLARIZED, SCATTERED LIGHT FROM THE HD 189733b HOT JUPITER",https://arxiv.org/pdf/0902.0624
+S1485,3,,A HIRES/KECK SPECTROSCOPIC INVESTIGATION OF THE MEASUREMENT OF SODIUM IN THE ATMOSPHERE OF HD 209458b,https://iopscience.iop.org/article/10.1088/0004-637X/696/2/1355/pdf
+S1486,4,,SEARCH FOR CARBON MONOXIDE IN THE ATMOSPHERE OF THE TRANSITING EXOPLANET HD 189733b,https://arxiv.org/pdf/0903.3405
+S1488,3,,ON THE METHOD TO INFER AN ATMOSPHERE ON A TIDALLY LOCKED SUPER EARTH EXOPLANET AND UPPER LIMITS TO GJ 876d,https://arxiv.org/pdf/0910.1505
+S1489,3,,"WATER, METHANE, AND CARBON DIOXIDE PRESENT IN THE DAYSIDE SPECTRUM OF THE EXOPLANET HD 209458b",https://arxiv.org/pdf/0908.4010
+S1490,4,,PRE-DISCOVERY 2007 IMAGE OF THE HR 8799 PLANETARY SYSTEM,https://arxiv.org/pdf/0910.0915
+S1491,4,,A TEMPERATURE AND ABUNDANCE RETRIEVAL METHOD FOR EXOPLANET ATMOSPHERES,https://arxiv.org/pdf/0910.1347
+S1494,4,,ON THE EXISTENCE OF ENERGETIC ATOMS IN THE UPPER ATMOSPHERE OF EXOPLANET HD209458b,https://arxiv.org/pdf/0912.1409
+S1495,6,,"STUDYING THE ATMOSPHERE OF THE EXOPLANET HAT-P-7b VIA SECONDARY ECLIPSE MEASUREMENTS WITH EPOXI, SPITZER, AND KEPLER",https://arxiv.org/pdf/0912.2132
+S1498,4,,NEAR-INFRARED THERMAL EMISSION FROM THE HOT JUPITER TrES-2b: GROUND-BASED DETECTION OF THE SECONDARY ECLIPSE,https://arxiv.org/pdf/1005.3027
+S1499,4,,NEAR-INFRARED THERMAL EMISSION FROM TrES-3b: AKs-BAND DETECTION AND ANH-BAND UPPER LIMIT ON THE DEPTH OF THE SECONDARY ECLIPSE,https://arxiv.org/pdf/1006.0737
+S1502,5,G49,THE CLIMATE OF HD 189733b FROM FOURTEEN TRANSITS AND ECLIPSES MEASURED BY SPITZER,https://arxiv.org/pdf/1007.4378
+S1503,4,,NEAR-INFRARED SPECTROSCOPY OF THE EXTRASOLAR PLANET HR 8799 b,https://arxiv.org/pdf/1008.4582
+S1505,6,,"A COMBINED SUBARU/VLT/MMT 1-5 μm STUDY OF PLANETS ORBITING HR 8799: IMPLICATIONS FOR ATMOSPHERIC PROPERTIES, MASSES, AND FORMATION",https://arxiv.org/pdf/1101.1973
+S1507,4,,BROADBAND TRANSMISSION SPECTROSCOPY OF THE SUPER-EARTH GJ 1214b SUGGESTS A LOW MEAN MOLECULAR WEIGHT ATMOSPHERE,https://arxiv.org/pdf/1104.0011
+S1509,4,,THE OPTICAL AND NEAR-INFRARED TRANSMISSION SPECTRUM OF THE SUPER-EARTH GJ 1214b: FURTHER EVIDENCE FOR A METAL-RICH ATMOSPHERE,https://arxiv.org/pdf/1109.0582
+S1510,4,,GROUND-BASED NEAR-INFRARED EMISSION SPECTROSCOPY OF HD 189733B,https://arxiv.org/pdf/1104.0570
+S1512,4,,"Spitzer/MIPS 24 μm OBSERVATIONS OF HD 209458b: THREE ECLIPSES, TWO AND A HALF TRANSITS, AND A PHASE CURVE CORRUPTED BY INSTRUMENTAL SENSITIVITY VARIATIONS",https://arxiv.org/pdf/1202.1562
+S1514,5,,3.6 AND 4.5 μm PHASE CURVES AND EVIDENCE FOR NON-EQUILIBRIUM CHEMISTRY IN THE ATMOSPHERE OF EXTRASOLAR PLANET HD 189733b,https://arxiv.org/pdf/1206.6887
+S1519,5,,TRANSMISSION SPECTROSCOPY OF EXOPLANET XO-2b OBSERVED WITH HUBBLE SPACE TELESCOPE NICMOS,https://arxiv.org/pdf/1210.5275
+S1525,5,,RECONNAISSANCE OF THE HR 8799 EXOSOLAR SYSTEM. I. NEAR-INFRARED SPECTROSCOPY,https://arxiv.org/pdf/1303.2627
+S1527,5,,TRANSIT OBSERVATIONS OF THE HOT JUPITER HD 189733b AT X-RAY WAVELENGTHS,https://arxiv.org/pdf/1306.2311
+S1528,5,,SECONDARY ECLIPSE PHOTOMETRY OF THE EXOPLANET WASP-5b WITH WARM SPITZER,https://arxiv.org/pdf/1303.3886
+S1529,13,,"A COMBINED VERY LARGE TELESCOPE AND GEMINI STUDY OF THE ATMOSPHERE OF THE DIRECTLY IMAGED PLANET, β PICTORIS b",https://arxiv.org/pdf/1306.0610
+S1531,6,,ATMOSPHERIC RETRIEVAL ANALYSIS OF THE DIRECTLY IMAGED EXOPLANET HR 8799b,https://arxiv.org/pdf/1307.1404
+S1532,5,,"EXOPLANET TRANSIT SPECTROSCOPY USING WFC3: WASP-12 b, WASP-17 b, AND WASP-19 b",https://arxiv.org/pdf/1310.2949
+S1535,3,G14,A SYSTEMATIC RETRIEVAL ANALYSIS OF SECONDARY ECLIPSE SPECTRA. II. A UNIFORM ANALYSIS OF NINE PLANETS AND THEIR C TO O RATIOS,https://arxiv.org/pdf/1309.6663
+S1538,4,,"A FIRST-LOOK ATMOSPHERIC MODELING STUDY OF THE YOUNG DIRECTLY IMAGED PLANET-MASS COMPANION, ROXS 42Bb",https://arxiv.org/pdf/1404.0131
+S1541,4,,DEEP THERMAL INFRARED IMAGING OF HR 8799 bcde: NEW ATMOSPHERIC CONSTRAINTS AND LIMITS ON A FIFTH PLANET,https://arxiv.org/pdf/1409.5134
+S1544,3,,RE-VISIT OF HST FUV OBSERVATIONS OF THE HOT-JUPITER SYSTEM HD 209458: NO Si iii DETECTION AND THE NEED FOR COS TRANSIT OBSERVATIONS,https://arxiv.org/pdf/1503.01621
+S1553,4,,Phase-resolving the Absorption Signatures of Water and Carbon Monoxide in the Atmosphere of the Ultra-hot Jupiter WASP-121b with GEMINI-S/IGRINS,https://arxiv.org/pdf/2406.09641
+S1556,7,,Inhomogeneous Cloud Coverage and Altitude-dependent Heat Transport on the Hot-Jupiter NGTS-10 Ab from its Optical-to-infrared Phase Curve,https://arxiv.org/pdf/2609.16115
+S1562,2,,SPATIALLY RESOLVED SPECTROSCOPY OF THE EXOPLANET HR 8799 c,https://arxiv.org/pdf/1001.2017
+S1563,3,,PROBING THE TERMINATOR REGION ATMOSPHERE OF THE HOT-JUPITER XO-1b WITH TRANSMISSION SPECTROSCOPY,https://arxiv.org/pdf/1002.2434
+S1568,3,G33 G49,A TWO-DIMENSIONAL INFRARED MAP OF THE EXTRASOLAR PLANET HD 189733b,https://arxiv.org/pdf/1202.1883
+S1574,3,G20,SPATIALLY RESOLVED EASTWARD WINDS AND ROTATION OF HD 189733b,https://arxiv.org/pdf/1511.03689
+S1588,2,,"Detection of Na, K, and H2O in the hazy atmosphere of WASP-6b",https://arxiv.org/pdf/1911.12628
+S1590,2,,Alkaline exospheres of exoplanet systems: evaporative transmission spectra,https://arxiv.org/pdf/2005.02536
+S1591,2,,"Detection of Fe i in the atmosphere of the ultra-hot Jupiter WASP-121b, and a new likelihood-based approach for Doppler-resolved spectroscopy",https://arxiv.org/pdf/2001.06430
+S1592,2,,A library of self-consistent simulated exoplanet atmospheres,https://arxiv.org/pdf/2008.01856
+S1593,2,,2.5D retrieval of atmospheric properties from exoplanet phase curves: application to WASP-43b observations,https://arxiv.org/pdf/1909.03233
+S1598,5,G20,Assessing telluric correction methods for Na detections with high-resolution exoplanet transmission spectroscopy,https://arxiv.org/pdf/2101.05283
+S1599,2,,The pyrat bay framework for exoplanet atmospheric modelling: a population study of Hubble /WFC3 transmission spectra,https://arxiv.org/pdf/2105.05598
+S1600,3,,Transmission spectroscopy with VLT FORS2: a featureless spectrum for the low-density transiting exoplanet WASP-88b,https://arxiv.org/pdf/2106.14808
+S1606,2,,Helium absorption in exoplanet atmospheres is connected to stellar coronal abundances,https://arxiv.org/pdf/2202.08838
+S1607,3,G26,Applications of a Gaussian process framework for modelling of high-resolution exoplanet spectra,https://arxiv.org/pdf/2203.09428
+S1610,8,,Constraints on TESS albedos for five hot Jupiters,https://arxiv.org/pdf/2204.03327
+S1611,2,,Carbon monoxide emission lines reveal an inverted atmosphere in the ultra hot Jupiter WASP-33 b consistent with an eastward hot spot,https://arxiv.org/pdf/2203.13234
+S1613,5,,Exoplanet spectroscopy with JWST NIRISS: diagnostics and case studies,https://arxiv.org/pdf/2306.04676
+S1620,4,,"Retrieval study of cool, directly imaged exoplanet 51 Eri b",https://arxiv.org/pdf/2302.07939
+S1623,3,,Exoplanet transit spectroscopy with JWST NIRSpec: diagnostics and homogeneous case study of WASP-39 b,https://arxiv.org/pdf/2405.06737
+S1626,7,,VIRA: an exoplanet atmospheric retrieval framework for JWST transmission spectroscopy,https://arxiv.org/pdf/2403.04825
+S1627,2,,A reanalysis of the LHS 1140 b atmosphere observed with the Hubble Space Telescope,https://arxiv.org/pdf/2403.20285
+S1630,4,,Revisiting the atmosphere of HD-149026 b: the role of stellar abundances and choice of opacities in exoplanet atmosphere modelling,https://arxiv.org/pdf/2509.25785
+S1634,4,,The CRIMSON survey I: super-stellar SiO in the directly imaged companion TWA 5 B from high-resolution M -band spectroscopy,https://arxiv.org/pdf/2606.03824
+S1637,5,,"Atmospheric retrieval of combined JWST, HST , and ground-based observations reveals a featureless transmission spectrum for GJ 1132 b",https://arxiv.org/pdf/2608.24803
+S1642,3,,Hubble Space Telescope hot Jupiter transmission spectral survey: a detection of Na and strong optical absorption in HAT-P-1b,https://arxiv.org/pdf/1310.0083
+S1643,3,,A search for methane in the atmosphere of GJ 1214b via GTC narrow-band transmission spectrophotometry★,https://arxiv.org/pdf/1312.1360
+S1644,4,G25,Detection of CO absorption in the atmosphere of the hot Jupiter HD 189733b,https://arxiv.org/pdf/1303.3131
+S1645,5,G40 G41 G42,The prevalence of dust on the exoplanet HD 189733b from Hubble and Spitzer observations,https://arxiv.org/pdf/1210.4163
+S1648,4,,The thermal emission of the exoplanet WASP-3b,https://authors.library.caltech.edu/records/wq57r-t7g57/files/MNRAS-2014-Rostron-3666-78.pdf
+S1654,5,,Retrieval of exoplanet emission spectra with HyDRA,https://arxiv.org/pdf/1710.06433
+S1655,2,,LRG-BEASTS III: ground-based transmission spectrum of the gas giant orbiting the cool dwarf WASP-80,https://arxiv.org/pdf/1710.10083
+S1656,3,,A precise optical transmission spectrum of the inflated exoplanet WASP-52b,https://arxiv.org/pdf/1703.09285
+S1658,8,,Retrieval analysis of 38 WFC3 transmission spectra and resolution of the normalization degeneracy,https://arxiv.org/pdf/1809.06894
+S1659,3,G26,On the robustness of analysis techniques for molecular detections using high-resolution exoplanet spectroscopy,https://arxiv.org/pdf/1811.05978
+S1682,2,,Subaru HDS Transmission Spectroscopy of the Transiting Extrasolar Planet HD 209458b,https://arxiv.org/pdf/astro-ph/0504540
+S1684,5,,Investigation of the upper atmosphere in ultra-hot Jupiter WASP-76 b with high-resolution spectroscopy,https://arxiv.org/pdf/2112.02546
+S1715,4,G05,K-band transit and secondary eclipse photometry of exoplanet OGLE-TR-113b,https://arxiv.org/pdf/astro-ph/0611877
+S1716,3,,3.8- m photometry during the secondary eclipse of the extrasolar planet HD 209458b,https://arxiv.org/pdf/0704.1306
+S1719,4,G25,A search for molecules in the atmosphere of HD 189733b,https://arxiv.org/pdf/0909.2510
+S1721,4,,Water in the atmosphere of HD 209458b from 3.6-8 μm IRAC photometric observations in primary transit,https://arxiv.org/pdf/0909.0185
+S1725,3,G32 G40,Hubble Space Telescope transmission spectroscopy of the exoplanet HD 189733b: high-altitude atmospheric haze in the optical and near-ultraviolet with STIS,https://arxiv.org/pdf/1103.0026
+S1729,3,,Probing potassium in the atmosphere of HD 80606b with tunable filter transit spectrophotometry from the Gran Telescopio Canarias,https://arxiv.org/pdf/1008.4800
+S1730,3,,Optimal estimation retrievals of the atmospheric structure and composition of HD 189733b from secondary eclipse spectroscopy: Exoplanet retrieval from transit spectroscopy,https://arxiv.org/pdf/1110.2934
+S1731,3,G32 G41,Probing the haze in the atmosphere of HD 189733b with Hubble Space Telescope/WFC3 transmission spectroscopy,https://arxiv.org/pdf/1201.6573
+S1733,4,G42,Temperature-pressure profile of the hot Jupiter HD 189733b from HST sodium observations: detection of upper atmospheric heating,https://arxiv.org/pdf/1202.4721
+S1735,3,,GTC OSIRIS transiting exoplanet atmospheric survey: detection of sodium in XO-2b from differential long-slit spectroscopy,https://arxiv.org/pdf/1208.4982
+S1786,2,,Addressing wavelength-correlated systematics in exoplanet transmission spectroscopy: a 2D Gaussian process approach,https://arxiv.org/pdf/2510.20423
+S1830,3,,Constraining Exoplanet Mass from Transmission Spectroscopy,https://arxiv.org/pdf/1401.6181
+S1839,6,,Direct imaging and astrometric detection of a gas giant planet orbiting an accelerating star,https://arxiv.org/pdf/2212.00034
+S1862,3,G04,Modeling of Transit Absorptions of Warm Neptune WASP-69b in the Metastable Helium Line,https://journals.eco-vector.com/0004-6299/article/download/700971/217437
+S2008,5,,Possible deviation in the timing of the secondary eclipse of exoplanet WASP-76 b,https://astro.insma.urfu.ru/sites/default/files/school/y2026/Preprint_ZASCH_53_24_01_2026.pdf
+S2025,3,,Comparing Heat Circulation Efficiency Metrics Using JWST Phase Curves for Ultra-Hot Jupiter WASP-121 b,https://libraetd.lib.virginia.edu/public_view/oid-d7lrkc8cvkqu26t508s0/download?file=1_Press_Eleanor_2026_BS.pdf
+S2049,3,,A Scale-Height Estimate of the Mean Molecular Weight of K2-18 b from JWST NIRISS SOSS and NIRSpec G395H Transmission Spectra,https://www.researchsquare.com/article/rs-11603865/latest.pdf
+S2197,3,G17,Effect of Spitzer/IRAC Systematic Noises on Secondary Eclipses of the Exoplanet HD 209458 b,https://www.sao.ru/Doc-k8/Science/Public/Bulletin/Vol81/N2/ASPB81_02_347F.pdf
+S2198,2,G16,Determination of the exoplanet HD 189733 b atmospheric structure based on the multicolor photometric transit observations obtained with the HST and at the Caucasian Mountain Observatory,https://sao.editorum.ru/en/storage/download/184620
+S2199,3,G17,Investigation of the infrared profiles of exoplanet HD 209458 b secondary eclipses,https://sao.editorum.ru/en/storage/download/184621
+S2202,2,,Interpretation of the Balmer-alpha line absorption in the exoplanet WASP-69 b,https://sao.editorum.ru/en/storage/download/184627
+S2252,2,G16,Determining the structure of the atmosphere exoplanet HD 189733 b based on multicolor photometric transit observations,https://journals.rcsi.science/0004-6299/article/download/274393/253385
+S2411,4,G34,ROTATION AND WINDS OF EXOPLANET HD 189733 b MEASURED WITH HIGH-DISPERSION TRANSMISSION SPECTROSCOPY,https://iopscience.iop.org/article/10.3847/0004-637X/817/2/106/pdf
+S2412,2,,"HIGH-CADENCE, HIGH-CONTRAST IMAGING FOR EXOPLANET MAPPING: OBSERVATIONS OF THE HR 8799 PLANETS WITH VLT/SPHERE SATELLITE-SPOT-CORRECTED RELATIVE PHOTOMETRY",https://iopscience.iop.org/article/10.3847/0004-637X/820/1/40/pdf
+S2416,2,,A CHARACTERISTIC TRANSMISSION SPECTRUM DOMINATED BY H2O APPLIES TO THE MAJORITY OF HST/WFC3 EXOPLANET OBSERVATIONS,https://iopscience.iop.org/article/10.3847/0004-637X/823/2/109/pdf
+S2417,2,,HST HOT-JUPITER TRANSMISSION SPECTRAL SURVEY: CLEAR SKIES FOR COOL SATURN WASP-39b,https://iopscience.iop.org/article/10.3847/0004-637X/827/1/19/pdf
+S2418,3,,THE IMPACT OF NON-UNIFORM THERMAL STRUCTURE ON THE INTERPRETATION OF EXOPLANET EMISSION SPECTRA,https://iopscience.iop.org/article/10.3847/0004-637X/829/1/52/pdf
+S2419,2,,A NEW APPROACH TO ANALYZING HST SPATIAL SCANS: THE TRANSMISSION SPECTRUM OF HD 209458 b,https://iopscience.iop.org/article/10.3847/0004-637X/832/2/202/pdf
+S2420,2,G20,A Decade of Hα Transits for HD 189733 b: Stellar Activity versus Absorption in the Extended Atmosphere,https://iopscience.iop.org/article/10.3847/1538-3881/aa6a15/pdf
+S2421,3,,Near-IR Transmission Spectrum of HAT-P-32b using HST/WFC3,https://iopscience.iop.org/article/10.3847/1538-3881/aa738b/pdf
+S2422,3,,"HELIOS–RETRIEVAL: An Open-source, Nested Sampling Atmospheric Retrieval Code; Application to the HR 8799 Exoplanets and Inferred Constraints for Planet Formation",https://iopscience.iop.org/article/10.3847/1538-3881/aa7ed8/pdf
+S2424,5,,Average Albedos of Close-in Super-Earths and Super-Neptunes from Statistical Analysis of Long-cadence Kepler Secondary Eclipse Data,https://arxiv.org/pdf/1708.08459
+S2426,4,G31,A Case for an Atmosphere on Super-Earth 55 Cancri e,https://arxiv.org/pdf/1710.03342
+S2427,3,,Model-independent Exoplanet Transit Spectroscopy,https://arxiv.org/pdf/1803.05327
+S2428,6,G31,Confirming Variability in the Secondary Eclipse Depth of the Super-Earth 55 Cancri e,https://arxiv.org/pdf/1804.03735
+S2435,4,,Detecting Water in the Atmosphere of HR 8799 c with L-band High-dispersion Spectroscopy Aided by Adaptive Optics,https://arxiv.org/pdf/1809.09080
+S2436,3,G33 G49,A More Informative Map: Inverting Thermal Orbital Phase and Eclipse Light Curves of Exoplanets,https://arxiv.org/pdf/1806.05700
+S2438,4,,Retrieving Temperatures and Abundances of Exoplanet Atmospheres with High-resolution Cross-correlation Spectroscopy,https://arxiv.org/pdf/1811.01681
+S2439,4,G34,The High-resolution Transmission Spectrum of HD 189733b Interpreted with Atmospheric Doppler Shifts from Three-dimensional General Circulation Models,https://arxiv.org/pdf/1810.06099
+S2442,4,,Cloud Atlas: High-precision HST/WFC3/IR Time-resolved Observations of Directly Imaged Exoplanet HD 106906b,https://arxiv.org/pdf/2001.08304
+S2443,3,,Interpreting High-resolution Spectroscopy of Exoplanets using Cross-correlations and Supervised Machine Learning,https://arxiv.org/pdf/1910.11627
+S2445,3,,"Simultaneous Optical Transmission Spectroscopy of a Terrestrial, Habitable-zone Exoplanet with Two Ground-based Multiobject Spectrographs",https://arxiv.org/pdf/1909.09104
+S2446,2,,Search for TiO and Optical Nightside Emission from the Exoplanet WASP-33b,https://arxiv.org/pdf/2006.10743
+S2448,4,,Optical Transmission Spectroscopy of the Terrestrial Exoplanet LHS 3844b from 13 Ground-based Transit Observations,https://arxiv.org/pdf/2008.05444
+S2451,4,,Hubble WFC3 Spectroscopy of the Habitable-zone Super-Earth LHS 1140 b,https://arxiv.org/pdf/2011.08815
+S2458,4,,Detection of Aerosols at Microbar Pressures in an Exoplanet Atmosphere,https://arxiv.org/pdf/2106.10292
+S2460,4,,"Deep Exploration of the Planets HR 8799 b, c, and d with Moderate-resolution Spectroscopy",https://arxiv.org/pdf/2109.07614
+S2463,5,,A Mid-infrared Study of Directly Imaged Planetary-mass Companions Using Archival Spitzer/IRAC Images,https://arxiv.org/pdf/2111.03087
+S2464,2,,"Revisiting KELT-19Ab, WASP-156b, and WASP-121b in the TESS Era",https://arxiv.org/pdf/2012.08744
+S2466,2,,On Spectroscopic Phase-curve Retrievals: H2 Dissociation and Thermal Inversion in the Atmosphere of the Ultrahot Jupiter WASP-103 b,https://arxiv.org/pdf/2112.09973
+S2467,2,,L-band Integral Field Spectroscopy of the HR 8799 Planetary System,https://arxiv.org/pdf/2203.08165
+S2469,3,,"Dayside Fe i Emission, Day–Night Brightness Contrast and Phase Offset of the Exoplanet WASP-33b",https://arxiv.org/pdf/2203.11188
+S2470,2,,SPORK That Spectrum: Increasing Detection Significances from High-resolution Exoplanet Spectroscopy with Novel Smoothing Algorithms,https://arxiv.org/pdf/2108.12057
+S2473,2,,The GAPS Programme at TNG XXXIX. Multiple Molecular Species in the Atmosphere of the Warm Giant Planet WASP-80 b Unveiled at High Resolution with GIANO-B ∗,https://arxiv.org/pdf/2207.09761
+S2474,2,,Moderate-resolution K-band Spectroscopy of the Substellar Companion VHS 1256 b,https://arxiv.org/pdf/2207.03819
+S2475,2,,Atmospheric Monitoring and Precise Spectroscopy of the HR 8799 Planets with SCExAO/CHARIS*,https://arxiv.org/pdf/2208.05594
+S2476,3,,A Mirage or an Oasis? Water Vapor in the Atmosphere of the Warm Neptune TOI-674 b,https://arxiv.org/pdf/2201.04197
+S2477,2,,Roaring Storms in the Planetary-mass Companion VHS 1256-1257 b: Hubble Space Telescope Multiepoch Monitoring Reveals Vigorous Evolution in an Ultracool Atmosphere,https://arxiv.org/pdf/2210.02464
+S2481,3,G39,A Lack of Variability between Repeated Spitzer Phase Curves of WASP-43b,https://arxiv.org/pdf/2212.03240
+S2482,2,,High-resolution Transmission Spectroscopy of the Terrestrial Exoplanet GJ 486b,https://arxiv.org/pdf/2212.11816
+S2483,2,,Ground-based Optical Transmission Spectroscopy of the Nearby Terrestrial Exoplanet LTT 1445Ab,https://arxiv.org/pdf/2210.11809
+S2484,2,,"Retrieval Survey of Metals in Six Ultrahot Jupiters: Trends in Chemistry, Rain-out, Ionization, and Atmospheric Dynamics",https://arxiv.org/pdf/2305.17228
+S2486,3,,Nondetection of Helium in the Hot Jupiter WASP-48b,https://arxiv.org/pdf/2305.02465
+S2488,2,,Atmospheric Metallicity and C/O of HD 189733 b from High-resolution Spectroscopy,https://arxiv.org/pdf/2312.00141
+S2490,3,G43,A Formally Motivated Retrieval Framework Applied to the High-resolution Transmission Spectrum of HD 189733 b,https://arxiv.org/html/2402.14001v1#S7
+S2491,2,,The Importance of Optical Wavelength Data on Atmospheric Retrievals of Exoplanet Transmission Spectra,https://arxiv.org/pdf/2403.07801
+S2494,2,,Helium in Exoplanet Exospheres: Orbital and Stellar Influences,https://arxiv.org/pdf/2403.15575
+S2497,2,G44,"An Absolute Mass, Precise Age, and Hints of Planetary Winds for WASP-121A and b from a JWST NIRSpec Phase Curve",https://arxiv.org/pdf/2501.03844
+S2499,2,,"Retrievals on NIRCam Transmission and Emission Spectra of HD 189733b with PLATON 6, a GPU Code for the JWST Era",https://arxiv.org/pdf/2410.22398
+S2500,3,G02,A Comprehensive Analysis of Spitzer 4.5 μm Phase Curves of Hot Jupiters,https://arxiv.org/pdf/2408.13308
+S2501,2,,A Measurement of the Water Abundance in the Atmosphere of the Hot Jupiter WASP-43b with High-resolution Cross-correlation Spectroscopy,https://arxiv.org/pdf/2411.17923
+S2502,2,G44 G55,WASP-121 b’s Transmission Spectrum Observed with JWST/NIRSpec G395H Reveals Thermal Dissociation and SiO in the Atmosphere,https://arxiv.org/pdf/2506.02199
+S2503,2,,"JWST-TST High Contrast: Living on the Wedge, or, NIRCam Bar Coronagraphy Reveals CO2 in the HR 8799 and 51 Eri Exoplanets’ Atmospheres",https://arxiv.org/pdf/2503.13608
+S2505,4,,An Analysis of Spitzer Phase Curves for WASP-121b and WASP-77Ab,https://arxiv.org/pdf/2503.12521
+S2506,2,G12,The Thermal Emission Spectrum of the Nearby Rocky Exoplanet LTT 1445A b from JWST MIRI/LRS,https://arxiv.org/pdf/2410.10987
+S2507,2,,Open-source High-resolution Exoplanet Atmosphere Retrievals with POSEIDON,https://arxiv.org/pdf/2505.09933
+S2508,2,,Unveiling the Atmosphere of the Super-Jupiter HAT-P-14 b with JWST NIRISS and NIRSpec,https://arxiv.org/pdf/2504.08903
+S2509,2,,Stringent Limits on H 3 + Emission from the Hot Jupiters WASP-80b and WASP-69b,https://arxiv.org/pdf/2504.15393
+S2511,2,,"A Dark, Bare Rock for TOI-1685 b from a JWST NIRSpec G395H Phase Curve",https://arxiv.org/pdf/2412.03411
+S2512,3,,A Detailed Investigation of HD 209458 b HST and JWST Transmission Spectra with SANSAR,https://arxiv.org/pdf/2505.04413
+S2513,2,,ELemental Abundances of Planets and Brown Dwarfs Imaged around Stars (ELPIS). II. The Jupiter-like Inhomogeneous Atmosphere of the First Directly Imaged Planetary-mass Companion 2MASS 1207 b,https://arxiv.org/pdf/2502.18559
+S2514,2,G50,JWST COMPASS: A NIRSpec G395H Transmission Spectrum of the Super-Earth GJ 357 b,https://arxiv.org/pdf/2507.07165
+S2515,2,,The Effect of Offsets from True Orbital Parameters on Exoplanet High-resolution Transmission Spectra,https://arxiv.org/pdf/2507.11708
+S2517,3,,JWST-TST DREAMS: Sulfur Dioxide in the Atmosphere of the Neptune-mass Planet HAT-P-26 b from NIRSpec G395H Transmission Spectroscopy,https://arxiv.org/pdf/2509.16082
+S2519,2,G51,Precise Constraints on the Energy Budget of WASP-121 b from Its JWST NIRISS/SOSS Phase Curve,https://arxiv.org/pdf/2509.09760
+S2520,3,,Direct Spectroscopy of 51 Eridani b with JWST NIRSpec,https://arxiv.org/pdf/2510.08327
+S2522,2,,"PEPSI Investigation, Retrieval, and Atlas of Numerous Giant Atmospheres (PIRANGA). IV. High-resolution Phased-resolved Spectroscopy of the Ultra-hot-Jupiter KELT-20 b",https://arxiv.org/pdf/2511.09720
+S2523,3,,JWST TRAPPIST-1 e/b Program: Motivation and First Observations,https://arxiv.org/pdf/2512.07695
+S2526,3,,JWST Spectral Retrieval of Cold Directly Imaged Planet WD 0806 b and the First Measurement of Altitude-dependent K zz in Exoplanet Atmospheres,https://arxiv.org/pdf/2602.08200
+S2529,2,G52,The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems. VII. Molecular Mapping Performance with JWST/MIRI MRS: VHS 1256 b as a Case Study,https://arxiv.org/pdf/2603.13543
+S2530,3,,Uniform Reinterpretation of Rocky Exoplanet Secondary Eclipse Observations and the Impact of Stellar and Orbital Uncertainties,https://arxiv.org/html/2604.15421v1
+S2531,2,,WASP-43b TESS Phase Curve Mapping: Evidence for a Hot Interior,https://arxiv.org/html/2609.10719v1
+S2533,2,,"A Clearer View of HAT-P-1 b: JWST NIRSpec G395H Reveals Water, Carbon Dioxide, and Possibly Hydrogen Sulfide",https://arxiv.org/html/2608.28538v1
+S2535,2,,Mitigating Charge Migration in JWST NIRISS Reveals That KELT-7 b is a Metal-enriched Ultra-hot Jupiter Orbiting a Young Metal-rich Star,https://arxiv.org/html/2607.06708v1
+S2564,2,,The Hazy and Metal-rich Atmosphere of GJ 1214 b Constrained by Near- and Mid-infrared Transmission Spectroscopy,https://arxiv.org/pdf/2305.05697
+S2576,3,G15,"A Next-generation Exoplanet Atmospheric Retrieval Framework for Transmission Spectroscopy (NEXOTRANS): Comparative Characterization for WASP-39 b Using JWST NIRISS, NIRSpec PRISM, and MIRI Observations",https://arxiv.org/html/2504.18815v1
+S2578,3,,A Multispecies Atmospheric Escape Model with Excited Hydrogen and Helium: Application to HD209458b,https://arxiv.org/html/2506.08232v1
+S2582,3,,A Next-generation Exoplanet Atmospheric Retrieval Framework NEXOTRANS for Emission Spectroscopy: New Constraints and Atmospheric Characterization of WASP-69 b Using JWST NIRCam and MIRI Observations,https://arxiv.org/html/2510.27223v1
+S2585,2,,Helium Escape in Context: Comparative Signatures of Four Close-in Exoplanets,https://arxiv.org/html/2602.02289v1
+S2586,3,,The Compositions of the HR 8799 Planets Reflect Accretion of Both Solids and Metal-enriched Gas,https://arxiv.org/html/2602.09422v1
+S2587,3,G15,A New Look into the Atmospheric Composition of WASP-39 b,https://arxiv.org/html/2504.07823v1
+S2589,3,G03,Reinterpreting the JWST Observations of 55 Cancri e with a Nongray General Circulation Model,https://arxiv.org/html/2606.12116v1
+S2590,2,G44 G55,A Physically Driven Parameterization of Multidimensional Atmospheres: Application to the JWST Phase Curve of WASP-121b,https://arxiv.org/html/2607.29057v1
+S2594,3,,Is the Atmosphere of the Ultra-hot Jupiter WASP-121 b Variable?,https://arxiv.org/html/2401.01465v1
+S2597,2,,An Observational Diagnostic for Distinguishing between Clouds and Haze in Hot Exoplanet Atmospheres,https://arxiv.org/pdf/1705.05847
+S2598,2,,Statistical Analysis of Hubble/WFC3 Transit Spectroscopy of Extrasolar Planets,https://arxiv.org/pdf/1709.07385
+S2604,2,,The Hubble WFC3 Emission Spectrum of the Extremely Hot Jupiter KELT-9b,https://arxiv.org/pdf/2101.00469
+S2605,2,,A Heavy Molecular Weight Atmosphere for the Super-Earth π Men c,https://arxiv.org/pdf/2102.00203
+S2611,2,G15,Early Insights for Atmospheric Retrievals of Exoplanets Using JWST Transit Spectroscopy,https://arxiv.org/pdf/2301.02564
+S2612,2,,The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems I: High-contrast Imaging of the Exoplanet HIP 65426 b from 2 to 16 μm,https://arxiv.org/pdf/2208.14990
+S2613,2,,Constraining the Thickness of TRAPPIST-1 b’s Atmosphere from Its JWST Secondary Eclipse Observation at 15 μm,https://arxiv.org/pdf/2305.10414
+S2616,2,,The Transient Outgassed Atmosphere of 55 Cancri e,https://arxiv.org/pdf/2308.06066
+S2618,2,,"JWST Measurements of 13C, 18O, and 17O in the Atmosphere of Super-Jupiter VHS 1256 b",https://arxiv.org/pdf/2311.05349
+S2620,2,,"JWST Transmission Spectroscopy of HD 209458b: A Supersolar Metallicity, a Very Low C/O, and No Evidence of CH4, HCN, or C2H2",https://arxiv.org/pdf/2310.03245
+S2623,2,,Sulfur Dioxide and Other Molecular Species in the Atmosphere of the Sub-Neptune GJ 3470 b,https://arxiv.org/html/2406.04450v1
+S2626,2,,JWST/NIRISS Reveals the Water-rich “Steam World” Atmosphere of GJ 9827 d,https://arxiv.org/html/2410.03527v1
+S2627,2,,Quartz Clouds in the Dayside Atmosphere of the Quintessential Hot Jupiter HD 189733 b,https://arxiv.org/html/2409.11395v1
+S2629,2,,Hints of a Sulfur-rich Atmosphere around the 1.6 R ⊕ Super-Earth L98-59 d from JWST NIRspec G395H Transmission Spectroscopy,https://arxiv.org/html/2408.15855v1
+S2632,2,,A Possible Metal-dominated Atmosphere below the Thick Aerosols of GJ 1214 b Suggested by Its JWST Panchromatic Transmission Spectrum,https://arxiv.org/html/2410.10186v1
+S2634,2,,Promise and Peril: Stellar Contamination and Strict Limits on the Atmosphere Composition of TRAPPIST-1 c from JWST NIRISS Transmission Spectra,https://arxiv.org/html/2409.19333v1
+S2635,2,,The Influence of Stellar Chromospheres and Coronae on Exoplanet Transmission Spectroscopy,https://arxiv.org/html/2502.00553v1
+S2636,2,,A Time-resolved High-resolution Spectroscopic Analysis of Ionized Calcium and Dynamical Processes in the Ultra-hot Jupiter HAT-P-70 b,https://arxiv.org/html/2503.03814v1
+S2640,2,,Helium Atmospheres May Hide in Current Exoplanet Analysis Frameworks,https://arxiv.org/html/2506.22537v1
+S2641,2,,Reanalysis of the Eclipses of LHS 1140 c: No Evidence of an Atmosphere and Implications for the Internal Structure of the Planet,https://arxiv.org/html/2510.11397v1
+S2643,2,G12,A Climate-constrained Bayesian Inverse Method for JWST Rocky Exoplanet Eclipse Spectra: Case Study of LTT 1445A b,https://arxiv.org/html/2605.14997v1
+S2645,3,G11,Strict Limits on Helium Absorption from LHS 1140 b from Four JWST NIRISS Transits,https://arxiv.org/html/2608.13470v1
+S2646,2,,Variable X-Ray Flux May Explain Variable Helium Escape from the Habitable-zone Exoplanet LHS 1140b,https://arxiv.org/html/2609.31859v1
+S2647,2,,The First Hubble Detection of a Secondary Eclipse from a Rocky Exoplanet: The 5.4 hr Planet TOI-2431 b,https://arxiv.org/html/2609.31966v1
+S2648,2,G11 G19 G54,No Persistent Helium Absorption in LHS 1140 b: Four JWST/NIRISS SOSS Transits and Multiepoch Stellar He I Variability,https://arxiv.org/html/2608.19120v1
+S2649,2,G11 G19 G54,No Helium Detected in LHS 1140 b from Four JWST NIRISS/SOSS Transits,https://arxiv.org/html/2608.13473v1
+S2651,2,,Exoplanet Atmosphere Forecast: Observers Should Expect Spectroscopic Transmission Features to be Muted to 33%,https://arxiv.org/pdf/1908.10669
+S2652,2,,An Upper Limit on He Absorption in GJ 1214b,https://iopscience.iop.org/article/10.3847/2515-5172/ab01b8
+S2659,2,,Are There Spectral Features in the MIRI/LRS Transmission Spectrum of K2-18b?,https://arxiv.org/html/2504.15916v1
+S2663,2,,The Secondary Eclipse of the Inflated Super-Neptune WASP-107b,https://iopscience.iop.org/article/10.3847/2515-5172/ae6661
+S2664,2,,MMT/MMIRS Photometric Variability Monitoring of the Brown Dwarf VHS 1256 b in Coordination with the JWST Early Release Science Program for Direct Observations of Exoplanetary Systems,https://iopscience.iop.org/article/10.3847/2515-5172/aeca0b
+S2667,2,,TESS Unveils the Full Phase Curve of WASP-19b,https://arxiv.org/pdf/2301.07772
+S2672,2,G13,"JWST Reveals CH₄, CO₂, and H₂O in a Metal-rich Miscible Atmosphere on a Two-Earth-Radius Exoplanet",https://arxiv.org/html/2403.03325v1
+S2697,2,,Looking for TRAPPIST-1 external planets' emission in JWST archival data,https://arxiv.org/html/2608.18626v1
+S2700,2,G15,NEXONN: Advancing the NEXOTRANS Exoplanet Atmospheric Retrieval Framework with Transformer-Based Neural Posterior Estimation for JWST Transmission Spectroscopy of WASP-39b,https://arxiv.org/pdf/2611.23818
+S2701,1,,Chromatic Doppler tomography: Exploring HD 209458 b and HD 189733 b,https://arxiv.org/pdf/2612.02146
+S2702,2,,Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity,https://arxiv.org/pdf/2612.17311
+S2926,2,,On the Impact of Stellar Contamination and Limb Darkening Prescriptions on JWST Transit Transmission Spectroscopy of TRAPPIST-1 Planets,https://zenodo.org/records/20507208/files/Poster-CoolStars23_FD-.pdf
+S2964,1,,Secondary eclipse and day-night modulation of exoplanets observed by transiting exoplanet survey satellite,https://tns.ewaoa.com/article/view/11798.pdf
+S2994,2,,Glimpses of Far Away Places: Intensive Atmosphere Characterization of Extrasolar Planets,https://knowledge.uchicago.edu/records/m72pq-he996/files/Kreidberg_uchicago_0330D_13425.pdf
+S3014,2,,Multi-Epoch Photometric Survey of Exoplanet Atmospheric Variability Using TESS and K2 Archival Data,https://www.oxfordjss.org/_files/ugd/a9c49e_dc451359e7d643b99cb81c0010784192.pdf
+S3024,1,,A study of the thermal emission of rocky planets with JWST : The case of the TRAPPIST-1 planets,https://theses.hal.science/tel-05770537/document
+S3025,3,G18,Étude de l'impact de l'activité stellaire sur la caractérisation des exoplanètes du système TRAPPIST-1,https://umontreal.scholaris.ca/bitstreams/3c158dd9-a269-4823-8d4a-3cfeab3e169f/download
+S3035,2,G04,MODELING OF TRANSIT ABSORPTIONS OF WARM NEPTUNE WASP-69b IN THE METASTABLE HELIUM LINE,https://journals.rcsi.science/0004-6299/article/download/301725/277108
+S3036,2,,CHARACTERISTICS OF EXOPLANETS IN TRANSITING SYSTEMS HD 189733 AND HD 209458: TAKING INTO ACCOUNT THE FOUR-PARAMETER LAW OF STAR DARKENING WITHIN THE FRAMEWORK OF A THREE-DIMENSIONAL MODEL OF ITS ATMOSPHERE,https://journals.eco-vector.com/0004-6299/article/download/695914/211868
+S3037,2,,Optical transmission spectroscopy of hot Jupiter atmospheres,https://ndownloader.figshare.com/files/68594389
+S3049,2,,Lessons Learned from Ground-based Transmission Spectroscopy of Extrasolar Planets,https://articles.adsabs.harvard.edu/pdf/2011ASPC..450...39S
+S3050,1,,Transit Spectroscopy of the Extrasolar Planet HD 209458b,https://articles.adsabs.harvard.edu/pdf/2009ASPC..420..321R
+S3059,2,G38,From Hot Jupiters to Super-Earths,https://research-information.bris.ac.uk/ws/portalfiles/portal/406026041/Final_Copy_2024_06_18_Alderson_L_PhD.pdf
+S3062,2,G18,Constraining Starspot Sizes on TRAPPIST-1 with JWSTObservations of TRAPPIST-1 b and c,https://dspace.mit.edu/server/api/core/bitstreams/0a13a4de-18f7-412d-af91-4a315363001b/content
+S3063,2,,Transmission Spectroscopy used for Probing the Exoplanets’ Atmosphere and their Characterization,https://repositorio.ulisboa.pt/server/api/core/bitstreams/4e47b1c1-f974-4e45-8905-f94c42adaecb/content
