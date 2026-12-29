@@ -81,3 +81,22 @@ def test_broken_trace_is_rejected(field):
     validate_links([entry], [group], sources, sources)
     with pytest.raises(AssertionError):
         validate_links([{**entry, field: "other" if field == "citation" else ""}], [group], sources, sources)
+
+
+def test_companion_figures_and_accessibility():
+    source = ROOT.parents[1] / "docs" / "exoplanets"
+    manuscript = (source / "paper.md").read_text(encoding="utf-8")
+    figures = re.findall(r"\]\((figures/[\w-]+\.svg)\)\{#(fig:[\w-]+)", manuscript)
+    labels = {label for _, label in figures}
+    assert len(figures) == len(labels) == 8
+    assert labels == set(re.findall(r"@(fig:[\w-]+)", manuscript))
+    html = (PAPER / "index.html").read_text(encoding="utf-8")
+    for path, label in figures:
+        assert (source / path).is_file()
+        assert (source / path).with_suffix(".pdf").is_file()
+        assert html.count(f'id="{label}"') == 1
+    images = re.findall(r"<img\b[^>]*>", html)
+    assert len(images) == len(figures) + 4
+    for tag in images:
+        description = re.search(r'\balt="([^"]+)"', tag)
+        assert description and description[1].strip()

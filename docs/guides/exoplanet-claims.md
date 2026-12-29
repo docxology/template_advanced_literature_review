@@ -68,7 +68,7 @@ a specific result to a group. A single paper can use several datasets.
 For example, compare S1190 and S1206 for the four WASP-76 b ESPRESSO
 sequences. Separate the TNG observations before interpreting the velocity
 difference. For LHS 1140, compare the program numbers and dates in the
-[visit table](../manuscript/exoplanets/figures/visit-log.csv) with S2645,
+[visit table](../exoplanets/figures/visit-log.csv) with S2645,
 S2648 and S2649. A program assignment cannot prove which exposures were
 loaded. An unlinked record has unknown independence.
 
@@ -86,8 +86,8 @@ measurements and different definitions of significance preclude a pooled
 detection rate. PDF hashes bind files where available. No third-party paper
 collection, private working logs or credentials are distributed.
 
-The [manuscript source](../manuscript/exoplanets/paper.md) and
-[rebuild guide](../manuscript/exoplanets/README.md) cover the frozen edition.
+The [manuscript source](../exoplanets/paper.md) and
+[rebuild guide](../exoplanets/README.md) cover the frozen edition.
 The [verification guide](../verification.md) documents the tests.
 Rebuilding demonstrates consistency with the frozen evidence, without
 rerunning discovery or independently repeating the authors' reductions.

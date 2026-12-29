@@ -1,10 +1,15 @@
 # Rebuild the atmospheric evidence paper
 
-The [review guide](../../guides/exoplanet-claims.md) explains the evidence units.
+The [review guide](../guides/exoplanet-claims.md) explains the evidence units.
 This directory supplies a separate frozen manuscript, its references, original
 figures and renderers. The tracked publication under `output/exoplanets`
 includes the matching review data and readers. The default pipeline does not
 regenerate this companion or depend on it.
+
+Keep these sources outside the demonstration manuscript directory. Its
+recursive figure registry covers the example pipeline. The companion test
+checks the paper’s cross-references, print and web assets, and rendered
+alternative text for every figure and introductory page.
 
 ## Offline render
 
@@ -17,7 +22,7 @@ the rendering libraries can be selected with FRONT_MATTER_PYTHON.
 set -eu
 RUN=$(mktemp -d)
 cp -R output/exoplanets/. "$RUN/"
-cp -R docs/manuscript/exoplanets "$RUN/source"
+cp -R docs/exoplanets "$RUN/source"
 cd "$RUN"
 python3 -B source/claim_figures.py
 python3 -B source/claims.py

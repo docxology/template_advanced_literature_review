@@ -1,3 +1,3 @@
 # Preserve the bytes covered by the edition manifests, including CSV record terminators.
 output/exoplanets/** -text
-docs/manuscript/exoplanets/** -text
+docs/exoplanets/** -text
