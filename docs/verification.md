@@ -13,6 +13,15 @@ python -m pytest -q
 | Documentation | `docs/` pages and local links resolve |
 | Versioning | version `0.2.0` is consistent across metadata files |
 
+## Installed deep-research replay
+
+`deep_research/fixtures/recorded_report.json` is declared as package data in
+`pyproject.toml`. `tests/test_deep_research_dispatch.py` checks that
+declaration, and `tests/test_installed_deep_research_replay.py` runs the default
+offline replay from outside a checkout against an installed wheel using only
+the standard library `unittest` runner. The wheel build and replay need the
+declared SDK provider available; no live provider or network call is used.
+
 ## Expected results
 
 Tests pass and the repository satisfies the required checks of
