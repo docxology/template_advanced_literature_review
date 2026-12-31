@@ -62,6 +62,18 @@ def test_default_fixture_is_tracked_exoplanet_evidence() -> None:
     assert payload["output_text"]
 
 
+def test_pyproject_declares_recorded_report_as_package_data() -> None:
+    import fnmatch
+    import tomllib
+
+    project = tomllib.loads((PROJECT_ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+    patterns = project["tool"]["setuptools"]["package-data"]["deep_research"]
+    fixture_relative = "fixtures/recorded_report.json"
+
+    assert any(fnmatch.fnmatch(fixture_relative, pattern) for pattern in patterns)
+    assert (SRC / "deep_research" / fixture_relative).is_file()
+
+
 def test_dispatch_accepts_explicit_recorded_report(tmp_path: Path) -> None:
     fixture = tmp_path / "recorded.json"
     fixture.write_text(

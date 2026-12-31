@@ -74,6 +74,9 @@ py-modules = ["__init__", "config", "config_loader", "config_validation"]
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+deep_research = ["fixtures/*.json"]
+
 [tool.pytest.ini_options]
 minversion = "7.0"
 testpaths = ["tests"]

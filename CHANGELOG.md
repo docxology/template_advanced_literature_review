@@ -19,6 +19,9 @@ All notable changes to `template_advanced_literature_review` are documented here
 
 ### Fixed
 
+- Ship `deep_research/fixtures/recorded_report.json` as package data so the
+  default offline deep-research replay works from an installed wheel outside
+  the source checkout.
 - Retain LLM verdicts on first discovery without admitting rejected papers.
 - Fail publication validation when the required figure registry is absent.
 - Resolve contributor and backlog links from standalone checkouts.

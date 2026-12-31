@@ -11,6 +11,9 @@ artifact path. The default fixture is under `fixtures/` and contains a synthetic
 demonstration summary with real, metadata-only primary-paper citations. Its
 provider is explicitly `curated-fixture`, its job ID is blank, and its trace
 labels curation rather than implying a paid provider generated the report.
+`pyproject.toml` declares `fixtures/*.json` as `deep_research` package data, so
+`default_fixture_path()` resolves the recorded report inside an installed wheel
+as well as in a source checkout.
 
 Run from the template repository root:
 
