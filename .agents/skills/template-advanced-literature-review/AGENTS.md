@@ -9,4 +9,4 @@ Cross-references:
 
 - Project contract: [`../../../AGENTS.md`](../../../AGENTS.md)
 - Project overview: [`../../../README.md`](../../../README.md)
-- Repository workflow hub: [`../../../../../../docs/prompts/SKILL.md`](../../../../../../docs/prompts/SKILL.md)
+- Repository workflow hub: [`docs/prompts/SKILL.md`](https://github.com/docxology/template/blob/main/docs/prompts/SKILL.md)

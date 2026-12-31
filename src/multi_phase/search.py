@@ -175,10 +175,14 @@ class MultiPhaseSearchRunner:
                     keep_paper = False
                     break
 
-            # Store LLM results
+            # Only retained papers may enter the cross-phase corpus.
             canonical_id = paper.canonical_id
-            if canonical_id in self.all_phased_papers:
-                self.all_phased_papers[canonical_id].llm_filters_passed.update(llm_results)
+            phased = self.all_phased_papers.get(canonical_id)
+            if phased is None and keep_paper and llm_results:
+                phased = PhasedPaper(paper=paper, discovered_in_phase=phase_id)
+                self.all_phased_papers[canonical_id] = phased
+            if phased is not None:
+                phased.llm_filters_passed.update(llm_results)
 
             if keep_paper:
                 filtered.append(paper)
