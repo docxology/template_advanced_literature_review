@@ -471,10 +471,7 @@ def test_llm_phase_filter_records_retained_provenance(
     assert runner.llm_engine is not None
     runner.llm_engine.base_url = llm_server
     paper = sample_papers[0]
-    runner.all_phased_papers[paper.canonical_id] = PhasedPaper(
-        paper=paper,
-        discovered_in_phase="phase_1_foundation",
-    )
+    assert runner.all_phased_papers == {}
     kept = runner.apply_llm_filters([paper], "phase_1_foundation")
     assert kept == [paper]
     assert runner.all_phased_papers[paper.canonical_id].llm_filters_passed == {"test_filter": "yes"}
@@ -485,6 +482,36 @@ def test_llm_phase_filter_records_retained_provenance(
     runner.llm_filters["test_filter"]["keep_categories"] = ["yes"]
     assert runner.apply_llm_filters([paper], "phase_1_foundation") == [paper]
     assert runner.apply_llm_filters([paper], "unconfigured_phase") == [paper]
+
+
+def test_execute_phase_records_only_retained_first_discoveries(
+    config_path: Path, llm_server: str, httpserver: HTTPServer, tmp_path: Path
+) -> None:
+    httpserver.expect_request("/arxiv").respond_with_data(
+        '<feed xmlns="http://www.w3.org/2005/Atom">'
+        "<entry><id>https://arxiv.org/abs/2401.00001v1</id><title>Exoplanet one</title>"
+        "<summary>Exoplanet atmosphere</summary></entry>"
+        "<entry><id>https://arxiv.org/abs/2401.00002v1</id><title>Exoplanet two</title></entry>"
+        "</feed>",
+        content_type="application/atom+xml",
+    )
+    runner = MultiPhaseSearchRunner(
+        config_path,
+        output_dir=tmp_path / "run",
+        engine_endpoints={"arxiv_base_url": httpserver.url_for("/arxiv")},
+    )
+    assert runner.llm_engine is not None
+    runner.llm_engine.base_url = llm_server
+    runner.project_config["search"] = {"relevance_keywords": ["exoplanet"]}
+    phase = {"queries": ["exoplanet"], "max_results_per_query": 2, "engines": {"arxiv": True}}
+    kept = runner.execute_phase("phase_1_foundation", phase)
+    assert runner.phase_metadata["phase_1_foundation"].papers_discovered == 2
+    assert [paper.title for paper in kept] == ["Exoplanet one"]
+    assert set(runner.all_phased_papers) == {kept[0].canonical_id}
+    entry = runner.all_phased_papers[kept[0].canonical_id]
+    assert entry.discovered_in_phase == "phase_1_foundation"
+    assert entry.phases_found_in == ["phase_1_foundation"]
+    assert entry.llm_filters_passed == {"test_filter": "yes"}
 
 
 def test_no_llm_configuration_returns_original_list(tmp_path: Path) -> None:

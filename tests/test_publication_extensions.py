@@ -197,6 +197,68 @@ def test_manuscript_citations_resolve_to_bibliography() -> None:
     assert "friston2010free" not in bibliography_keys
 
 
+def test_standalone_contributor_links_resolve_inside_the_repository() -> None:
+    skill = PROJECT_ROOT / ".agents" / "skills" / "template-advanced-literature-review"
+    archive = PROJECT_ROOT / "docs" / "archive"
+    for guide in (
+        PROJECT_ROOT / "AGENTS.md",
+        PROJECT_ROOT / "TODO.md",
+        skill / "SKILL.md",
+        skill / "AGENTS.md",
+        archive / "TODO.md",
+        archive / "README.md",
+    ):
+        for target in re.findall(r"\]\(([^)]+)\)", guide.read_text(encoding="utf-8")):
+            if "://" not in target:
+                path = (guide.parent / target.partition("#")[0]).resolve()
+                assert path.is_relative_to(PROJECT_ROOT) and path.exists(), (guide, target)
+
+
+def test_publication_cli_fails_when_figure_registry_is_missing(tmp_path: Path) -> None:
+    import shutil
+    import subprocess
+    import sys
+
+    project = tmp_path / "review"
+    scripts = project / "scripts"
+    scripts.mkdir(parents=True)
+    for name in ("11_validate_outputs.py", "_bootstrap.py"):
+        shutil.copy2(PROJECT_ROOT / "scripts" / name, scripts)
+    shutil.copy2(PROJECT_ROOT / "pyproject.toml", project)
+    shutil.copytree(PROJECT_ROOT / "src", project / "src", ignore=shutil.ignore_patterns("__pycache__", "*.egg-info"))
+    source = project / "docs" / "manuscript"
+    source.mkdir(parents=True)
+    (source / "config.yaml").write_text("project_config:\n  search:\n    term: exoplanet\n", encoding="utf-8")
+    output = project / "output"
+    shutil.copytree(source, output / "manuscript")
+    (output / "data").mkdir()
+    shutil.copy2(PROJECT_ROOT / "output" / "data" / "cross_phase_analysis.json", output / "data")
+
+    reports = output / "reports"
+
+    def validate(expected_exit: int) -> dict:
+        result = subprocess.run(
+            [sys.executable, "-IB", str(scripts / "11_validate_outputs.py")],
+            cwd=project,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+        assert result.returncode == expected_exit, result.stderr or result.stdout
+        return json.loads((reports / "validation_report.json").read_text(encoding="utf-8"))
+
+    registry = output / "figures" / "figure_registry.json"
+    registry.parent.mkdir()
+    registry.write_text("{}\n", encoding="utf-8")  # This minimal manuscript references no figures.
+    assert validate(0)["checks"]["figure_registry"] is True
+    registry.unlink()
+    report = validate(1)
+    assert report["status"] == "fail"
+    assert report["checks"]["figure_registry"] is False
+    assert any("output/figures/figure_registry.json" in issue for issue in report["figure_issues"])
+    assert "figure_registry: `False`" in (reports / "validation_report.md").read_text(encoding="utf-8")
+
+
 def test_committed_referenced_figures_have_explicit_alt_text() -> None:
     from infrastructure.validation.content.figure_validator import validate_figure_registry
 

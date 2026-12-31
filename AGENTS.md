@@ -31,10 +31,10 @@ or config and regenerate.
 | Retarget the review topic | `docs/manuscript/config.yaml` | Change phase definitions, queries, keywords, hypotheses, and subfields together. |
 | Multi-phase search configuration | `src/multi_phase/AGENTS.md` | Phase-aware search with iterative refinement and filtering. |
 | Literature engines | `src/literature/AGENTS.md` | Project-owned routing and sampling preserve phase policy. |
-| Bibliometric or NLP metrics | [`Meta analysis`](../template_literature_meta_analysis/src/analysis/AGENTS.md) | Shared implementation supplied by the declared Meta distribution. |
-| Knowledge graph / LLM extraction | [`Meta knowledge graph`](../template_literature_meta_analysis/src/knowledge_graph/AGENTS.md) | Optional, resumable, network/local-model gated provider. |
-| Reproducibility scoring | [`Meta reproducibility`](../template_literature_meta_analysis/src/reproducibility/AGENTS.md) | Shared workflow-graph assessment. |
-| Figures and visualization | [`Meta visualization`](../template_literature_meta_analysis/src/visualization/AGENTS.md) | Shared headless figure generation. |
+| Bibliometric or NLP metrics | [`Meta analysis`](https://github.com/docxology/template_literature_meta_analysis/blob/13745acaf0344dc5b1785dfaf5ee7415381f9652/src/analysis/AGENTS.md) | Shared implementation supplied by the declared Meta distribution. |
+| Knowledge graph / LLM extraction | [`Meta knowledge graph`](https://github.com/docxology/template_literature_meta_analysis/blob/13745acaf0344dc5b1785dfaf5ee7415381f9652/src/knowledge_graph/AGENTS.md) | Optional, resumable, network/local-model gated provider. |
+| Reproducibility scoring | [`Meta reproducibility`](https://github.com/docxology/template_literature_meta_analysis/blob/13745acaf0344dc5b1785dfaf5ee7415381f9652/src/reproducibility/AGENTS.md) | Shared workflow-graph assessment. |
+| Figures and visualization | [`Meta visualization`](https://github.com/docxology/template_literature_meta_analysis/blob/13745acaf0344dc5b1785dfaf5ee7415381f9652/src/visualization/AGENTS.md) | Shared headless figure generation. |
 | Multi-phase manuscript tokens | `src/manuscript/AGENTS.md` and `docs/manuscript/AGENTS.md` | Phase-aware variables from generated JSON outputs and config. |
 | Project scripts (11-stage pipeline) | `scripts/AGENTS.md` | Orchestrators for stages 01-11; dependency order is explicit. |
 | Tests | `tests/AGENTS.md` | Real data, temp files, multi-phase fixtures, no mocks. |
@@ -76,7 +76,7 @@ Stage 01 (`01_multi_phase_search.py`) replays the fixture by default; only expli
 Prefer MCP connectors and direct retrieval API keys before Monid. The shared
 gateway (`infrastructure/search/monid/`) fills web-search endpoint gaps with
 wallet pricing — see
-[`infrastructure/search/monid/PRICING.md`](../../../infrastructure/search/monid/PRICING.md).
+[`infrastructure/search/monid/PRICING.md`](https://github.com/docxology/template/blob/main/infrastructure/search/monid/PRICING.md).
 This exemplar does not import Monid from `src/`; opt-in live use requires
 `MONID_API_KEY`. Offline `deep_research` replay
 (`scripts/08_deep_research_dispatch.py`) remains the default long-form path.

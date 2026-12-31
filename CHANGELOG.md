@@ -19,6 +19,10 @@ All notable changes to `template_advanced_literature_review` are documented here
 
 ### Fixed
 
+- Retain LLM verdicts on first discovery without admitting rejected papers.
+- Fail publication validation when the required figure registry is absent.
+- Resolve contributor and backlog links from standalone checkouts.
+
 - Count distinct citation targets across dependency phases and report reference
   coverage explicitly.
 - Account for planned retrieval, retain partial query results, and require a

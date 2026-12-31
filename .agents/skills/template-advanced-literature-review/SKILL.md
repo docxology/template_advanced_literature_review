@@ -39,5 +39,5 @@ uv run python scripts/pipeline/stage_04_validate.py --project templates/template
 
 Prefer MCP connectors and configured retrieval keys first. Monid
 (`infrastructure/search/monid/`) is infrastructure-only gap filler — see
-[`PRICING.md`](../../../../../infrastructure/search/monid/PRICING.md). Offline
+[`PRICING.md`](https://github.com/docxology/template/blob/main/infrastructure/search/monid/PRICING.md). Offline
 `deep_research` replay remains the exemplar default for long-form synthesis.

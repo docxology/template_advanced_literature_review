@@ -88,10 +88,11 @@ def main() -> int:
     evidence_path = write_evidence_registry_report(output_dir, registry)
 
     figure_path = output_dir / "figures" / "figure_registry.json"
-    figure_ok = True
-    figure_issues: list[str] = []
-    if figure_path.exists():
+    if figure_path.is_file():
         figure_ok, figure_issues = validate_figure_registry(figure_path, project_root / "docs" / "manuscript")
+    else:
+        figure_ok = False
+        figure_issues = ["output/figures/figure_registry.json is missing or is not a file"]
 
     cross_phase_path = output_dir / "data" / "cross_phase_analysis.json"
     cross_phase_ok = False
